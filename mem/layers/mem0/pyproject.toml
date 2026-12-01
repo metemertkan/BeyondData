@@ -1,0 +1,9 @@
+[project]
+name = "ep07-mem0"
+version = "0.1.0"
+description = "Episode 7: Mem0 as shipped, in its own environment"
+requires-python = ">=3.12,<3.14"
+dependencies = ["mem0ai==2.2.1", "ollama>=0.6", "qdrant-client>=1.15"]
+
+[tool.uv]
+package = false

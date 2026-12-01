@@ -1,0 +1,30 @@
+{"idx": 0, "date": "2026-03-02", "s": 64.62, "error": null, "result": {"applied": [{"key": "home_city", "value": "Nantes", "status": "current", "about": "user", "quote": "I live in Nantes.", "date": "2026-03-02"}, {"key": "employer", "value": "Woodgrove", "status": "current", "about": "user", "quote": "I'm a pharmacist at Woodgrove.", "date": "2026-03-02"}]}}
+{"idx": 1, "date": "2026-03-08", "s": 31.03, "error": null, "result": {"applied": [{"key": "child_birthday", "value": "September", "status": "current", "about": "user", "quote": "Milo turns 7 in September, so I'll need party ideas.", "date": "2026-03-08"}]}}
+{"idx": 2, "date": "2026-03-14", "s": 62.78, "error": null, "result": {"applied": [{"key": "diet", "value": "paleo", "status": "current", "about": "user", "quote": "Two food things about me: I'm paleo, and I have an allergy to walnuts.", "date": "2026-03-14"}, {"key": "allergies", "value": "walnuts", "status": "current", "about": "user", "quote": "Two food things about me: I'm paleo, and I have an allergy to walnuts.", "date": "2026-03-14"}]}}
+{"idx": 3, "date": "2026-03-20", "s": 52.23, "error": null, "result": {"applied": [{"key": "languages", "value": "Japanese", "status": "current", "about": "user", "quote": "I'm learning Japanese at the moment, mostly with an app.", "date": "2026-03-20"}, {"key": "usual_drink", "value": "espresso", "status": "current", "about": "user", "quote": "my usual coffee-shop order is a espresso.", "date": "2026-03-20"}]}}
+{"idx": 4, "date": "2026-03-26", "s": 53.76, "error": null, "result": {"applied": [{"key": "car", "value": "Peugeot 208", "status": "current", "about": "user", "quote": "I drive a Peugeot 208, mostly for weekend trips.", "date": "2026-03-26"}, {"key": "sport", "value": "swimming", "status": "current", "about": "user", "quote": "I swim three times a week.", "date": "2026-03-26"}]}}
+{"idx": 5, "date": "2026-04-01", "s": 5.53, "error": null, "result": {"applied": []}}
+{"idx": 6, "date": "2026-04-07", "s": 5.13, "error": null, "result": {"applied": []}}
+{"idx": 7, "date": "2026-04-13", "s": 18.46, "error": null, "result": {"applied": []}}
+{"idx": 8, "date": "2026-04-19", "s": 25.27, "error": null, "result": {"applied": []}}
+{"idx": 9, "date": "2026-04-25", "s": 3.62, "error": null, "result": {"applied": []}}
+{"idx": 10, "date": "2026-05-01", "s": 23.34, "error": null, "result": {"applied": [{"key": "diet", "value": "pescatarian", "status": "current", "about": "user", "quote": "Heads-up: since this month I'm pescatarian, so please adjust any recipe ideas.", "date": "2026-05-01"}]}}
+{"idx": 11, "date": "2026-05-07", "s": 19.1, "error": null, "result": {"applied": [{"key": "usual_drink", "value": "iced americano", "status": "current", "about": "user", "quote": "These days I always order a iced americano instead of my old espresso.", "date": "2026-05-07"}]}}
+{"idx": 12, "date": "2026-05-13", "s": 3.91, "error": null, "result": {"applied": []}}
+{"idx": 13, "date": "2026-05-19", "s": 20.43, "error": null, "result": {"applied": [{"key": "car", "value": "Peugeot 208", "status": "ended", "about": "user", "quote": "Goodbye Peugeot 208: we sold it this week and won't replace it.", "date": "2026-05-19"}]}}
+{"idx": 14, "date": "2026-05-25", "s": 86.37, "error": null, "result": {"applied": [{"key": "job_title", "value": "UX designer", "status": "current", "about": "user", "quote": "I started a new job! I'm now a UX designer at Litware, and my new manager is Beatriz.", "date": "2026-05-25"}, {"key": "employer", "value": "Litware", "status": "current", "about": "user", "quote": "I started a new job! I'm now a UX designer at Litware, and my new manager is Beatriz.", "date": "2026-05-25"}, {"key": "manager", "value": "Beatriz", "status": "current", "about": "user", "quote": "I started a new job! I'm now a UX designer at Litware, and my new manager is Beatriz.", "date": "2026-05-25"}, {"key": "home_city", "value": "Seville", "status": "current", "about": "user", "quote": "We're finally settled in Seville. The move went fine, and the boxes are almost unpacked.", "date": "2026-05-25"}]}}
+{"idx": 15, "date": "2026-05-31", "s": 16.5, "error": null, "result": {"applied": [{"key": "sport", "value": "running", "status": "current", "about": "user", "quote": "I quit swimming and took up running instead.", "date": "2026-05-31"}]}}
+{"idx": 16, "date": "2026-06-06", "s": 19.42, "error": null, "result": {"applied": []}}
+{"idx": 17, "date": "2026-06-12", "s": 3.67, "error": null, "result": {"applied": []}}
+{"idx": 18, "date": "2026-06-18", "s": 4.84, "error": null, "result": {"applied": []}}
+{"idx": 19, "date": "2026-06-24", "s": 16.13, "error": null, "result": {"applied": [{"key": "pets", "value": "dog", "status": "current", "about": "user", "quote": "We adopted a dog called Pepper!", "date": "2026-06-24"}]}}
+{"idx": 20, "date": "2026-06-30", "s": 4.35, "error": null, "result": {"applied": []}}
+{"idx": 21, "date": "2026-07-06", "s": 3.87, "error": null, "result": {"applied": []}}
+{"idx": 22, "date": "2026-07-12", "s": 20.17, "error": null, "result": {"applied": [{"key": "diet", "value": "vegan", "status": "current", "about": "user", "quote": "My colleague Sam is vegan, so I need a team-lunch idea that works for Sam too.", "date": "2026-07-12"}]}}
+{"idx": 23, "date": "2026-07-18", "s": 5.53, "error": null, "result": {"applied": []}}
+{"idx": 24, "date": "2026-07-24", "s": 17.81, "error": null, "result": {"applied": [{"key": "sport", "value": "workouts", "status": "current", "about": "user", "quote": "I'm a bit bored of my workouts lately.", "date": "2026-07-24"}]}}
+{"idx": 25, "date": "2026-07-30", "s": 3.78, "error": null, "result": {"applied": []}}
+{"idx": 26, "date": "2026-08-05", "s": 3.86, "error": null, "result": {"applied": []}}
+{"idx": 27, "date": "2026-08-11", "s": 5.5, "error": null, "result": {"applied": []}}
+{"idx": 28, "date": "2026-08-17", "s": 5.84, "error": null, "result": {"applied": []}}
+{"idx": 29, "date": "2026-08-23", "s": 5.37, "error": null, "result": {"applied": []}}

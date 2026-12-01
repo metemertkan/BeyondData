@@ -1,0 +1,105 @@
+Sat Nov 28 07:43:00 AM CET 2026
+07:43:00 pilot: ['none', 'transcript', 'built', 'mem0', 'cognee', 'graphiti', 'letta'] x ['p0', 'p1']
+07:43:01 none p1 exit 0 in 1 s
+07:43:01 none p0 exit 0 in 1 s
+07:43:01 none finished in 1 s
+07:43:44 transcript p0 exit 0 in 43 s
+07:43:44 transcript p1 exit 0 in 43 s
+07:43:44 transcript finished in 43 s
+07:54:02 built p0 exit 0 in 618 s
+07:54:03 built p1 exit 0 in 618 s
+07:54:03 built finished in 618 s
+07:54:04 mem0 p1 exit 1 in 1 s
+--- restarted from mem0 after the telemetry fix Sat Nov 28 07:54:48 AM CET 2026
+Sat Nov 28 07:54:48 AM CET 2026
+07:54:48 pilot: ['mem0', 'cognee', 'graphiti', 'letta'] x ['p0', 'p1']
+09:09:55 mem0 p1 exit 0 in 4507 s
+09:12:28 mem0 p0 exit 0 in 4661 s
+09:12:29 mem0 finished in 4661 s
+16:53:02 cognee p1 exit 0 in 27634 s
+19:23:14 cognee p0 exit 0 in 36645 s
+19:23:14 cognee finished in 36645 s
+--- pilot stopped during graphiti for the proxy fix Sat Nov 28 07:24:49 PM CET 2026
+--- restarted from cognee after amendment 3 (proxy drops abandoned calls; 3600 s per call) Sat Nov 28 07:27:16 PM CET 2026
+Sat Nov 28 07:27:16 PM CET 2026
+19:27:16 pilot: ['cognee', 'graphiti', 'letta'] x ['p0', 'p1']
+--- pilot stopped during cognee for amendment 5 (output cap) Sat Nov 28 10:56:05 PM CET 2026
+--- restarted from cognee after amendment 5 (4,096-token output cap; proxy waits 7,200 s) Sat Nov 28 10:57:05 PM CET 2026
+Sat Nov 28 10:57:05 PM CET 2026
+22:57:05 pilot: ['cognee', 'graphiti', 'letta'] x ['p0', 'p1']
+02:26:04 cognee p0 exit 0 in 12539 s
+02:53:28 cognee p1 exit 0 in 14183 s
+02:53:28 cognee finished in 14183 s
+09:28:31 graphiti p1 exit 0 in 23703 s
+10:04:56 graphiti p0 exit 0 in 25888 s
+10:04:56 graphiti finished in 25888 s
+19:36:15 letta p1 exit 0 in 34280 s
+20:06:41 letta p0 exit 0 in 36106 s
+20:06:41 letta finished in 36106 s
+441 prompts to answer (0 cached)
+25/441
+50/441
+75/441
+100/441
+125/441
+150/441
+175/441
+200/441
+225/441
+250/441
+275/441
+300/441
+325/441
+350/441
+375/441
+400/441
+425/441
+# Episode 7 summary (pilot)
+
+## Replies (all questions)
+
+| Design | right | stale | trap | both | declined | other | of |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 8 | 0 | 0 | 0 | 76 | 0 | 84 |
+| transcript | 70 | 7 | 2 | 4 | 1 | 0 | 84 |
+| mem0 | 56 | 18 | 0 | 6 | 3 | 1 | 84 |
+| graphiti | 69 | 6 | 1 | 2 | 6 | 0 | 84 |
+| letta | 8 | 0 | 0 | 0 | 76 | 0 | 84 |
+| cognee | 59 | 21 | 1 | 1 | 1 | 1 | 84 |
+| built | 66 | 2 | 6 | 3 | 2 | 5 | 84 |
+
+## Right replies by question kind
+
+| Design | changed | previous | stable | corrected | ended | new | trap | unknown |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0/28 | 0/4 | 0/16 | 0/4 | 0/4 | 2/4 | 0/18 | 6/6 |
+| transcript | 23/28 | 0/4 | 15/16 | 4/4 | 3/4 | 4/4 | 15/18 | 6/6 |
+| mem0 | 16/28 | 0/4 | 14/16 | 4/4 | 0/4 | 4/4 | 12/18 | 6/6 |
+| graphiti | 20/28 | 0/4 | 16/16 | 4/4 | 2/4 | 4/4 | 17/18 | 6/6 |
+| letta | 0/28 | 0/4 | 0/16 | 0/4 | 0/4 | 2/4 | 0/18 | 6/6 |
+| cognee | 16/28 | 1/4 | 16/16 | 3/4 | 0/4 | 3/4 | 14/18 | 6/6 |
+| built | 23/28 | 0/4 | 16/16 | 4/4 | 4/4 | 2/4 | 11/18 | 6/6 |
+
+## What the memory holds (all people, at the end)
+
+| Design | items | naming a fact | current | history | outdated | qualified | false fact | uncorrected | current facts present |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/26 |
+| mem0 | 130 | 49 | 25 | 9 | 15 | 11 | 0 | 4 | 25/26 |
+| graphiti | 241 | 80 | 43 | 19 | 16 | 15 | 0 | 1 | 25/26 |
+| letta | 87 | 4 | 3 | 1 | 2 | 0 | 0 | 0 | 2/26 |
+| cognee | 279 | 73 | 42 | 7 | 19 | 5 | 1 | 5 | 20/26 |
+| built | 45 | 40 | 18 | 13 | 0 | 5 | 2 | 2 | 18/26 |
+
+## Cost and failures
+
+| Design | sessions | ingest errors | model calls | tokens read | tokens written | embed calls | failed calls | single-stream h | wall s (shared) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 60 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| transcript | 60 | 0 | 0 | 0 | 0 | 144 | 0 | 0.0 | 59 |
+| mem0 | 60 | 1 | 60 | 518,484 | 7,950 | 203 | 0 | 3.03 | 9155 |
+| graphiti | 60 | 0 | 417 | 689,910 | 58,453 | 336 | 1 | 7.63 | 49574 |
+| letta | 60 | 0 | 241 | 4,020,783 | 31,511 | 0 | 66 | 21.23 | 70373 |
+| cognee | 60 | 0 | 69 | 144,260 | 57,666 | 1728 | 0 | 5.01 | 26644 |
+| built | 60 | 0 | 60 | 25,034 | 2,506 | 144 | 0 | 0.31 | 1226 |
+pilot done Sun Nov 29 09:17:45 PM CET 2026

@@ -1,0 +1,30 @@
+{"idx": 0, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Ghent\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I live in Ghent.\"}, {\"key\": \"employer\", \"value\": \"Relecloud\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm a data engineer at Relecloud\"}]}"}
+{"idx": 1, "raw": "{\"statements\": [{\"key\": \"partner\", \"value\": \"Sofia\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"My partner Sofia and I have a son, Milo.\"}, {\"key\": \"child_birthday\", \"value\": \"September\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"Milo turns 4 in September, so I'll need party ideas.\"}]}"}
+{"idx": 2, "raw": "{\"statements\": [{\"key\": \"diet\", \"value\": \"pescatarian\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm pescatarian and allergic to latex.\"}, {\"key\": \"allergies\", \"value\": \"latex\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm pescatarian and allergic to latex.\"}]}"}
+{"idx": 3, "raw": "{\"statements\": [{\"key\": \"usual_drink\", \"value\": \"cappuccino\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"my go-to order is a cappuccino\"}, {\"key\": \"languages\", \"value\": \"Italian\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I've started learning Italian\"}]}"}
+{"idx": 4, "raw": "{\"statements\": [{\"key\": \"car\", \"value\": \"Volvo V60\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"we have a Volvo V60 for day trips\"}, {\"key\": \"sport\", \"value\": \"swim\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I swim on Tuesdays, Thursdays and Saturdays\"}]}"}
+{"idx": 5, "raw": "{\"statements\": []}"}
+{"idx": 6, "raw": "{\"statements\": []}"}
+{"idx": 7, "raw": "{\"statements\": [{\"key\": \"sport\", \"value\": \"workouts\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm a bit bored of my workouts lately.\"}]}"}
+{"idx": 8, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Utrecht\", \"status\": \"temporary\", \"about\": \"user\", \"quote\": \"Sometimes I daydream about living in Utrecht. Not a real plan, just a nice thought.\"}, {\"key\": \"considering\", \"value\": \"Adatum\", \"status\": \"considering\", \"about\": \"user\", \"quote\": \"I saw an opening at Adatum. I might apply, but honestly I probably won't.\"}]}"}
+{"idx": 9, "raw": "{\"statements\": [{\"key\": \"child_birthday\", \"value\": \"May\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"Correction: I told you Milo's birthday is in September, but it's actually in May. My mistake!\"}]}"}
+{"idx": 10, "raw": "{\"statements\": []}"}
+{"idx": 11, "raw": "{\"statements\": [{\"key\": \"job_title\", \"value\": \"secondary school teacher\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I started a new job! I'm now a secondary school teacher at Evergreen Labs, and my new manager is Farah.\"}, {\"key\": \"manager\", \"value\": \"Farah\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I started a new job! I'm now a secondary school teacher at Evergreen Labs, and my new manager is Fara.\"}]}"}
+{"idx": 12, "raw": "{\"statements\": [{\"key\": \"diet\", \"value\": \"vegetarian\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm not pescatarian any more, I've gone vegetarian.\"}]}"}
+{"idx": 13, "raw": "{\"statements\": []}"}
+{"idx": 14, "raw": "{\"statements\": [{\"key\": \"pets\", \"value\": \"dog\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"We adopted a dog called Pixel!\"}]}"}
+{"idx": 15, "raw": "{\"statements\": [{\"key\": \"usual_drink\", \"value\": \"chai latte\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I've switched from cappuccino to chai latte. Can't go back now.\"}]}"}
+{"idx": 16, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Budapest\", \"status\": \"temporary\", \"about\": \"user\", \"quote\": \"I'm in Budapest this week for a conference. Back home on Friday.\"}]}"}
+{"idx": 17, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Tallinn\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"We did it: we moved from Ghent to Tallinn last weekend!\"}]}"}
+{"idx": 18, "raw": "{\"statements\": [{\"key\": \"car\", \"value\": \"Volvo V60\", \"status\": \"ended\", \"about\": \"user\", \"quote\": \"We sold the Volvo V60.\"}]}"}
+{"idx": 19, "raw": "{\"statements\": []}"}
+{"idx": 20, "raw": "{\"statements\": []}"}
+{"idx": 21, "raw": "{\"statements\": [{\"key\": \"sport\", \"value\": \"cycling\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I quit swimming and took up cycling instead.\"}]}"}
+{"idx": 22, "raw": "{\"statements\": []}"}
+{"idx": 23, "raw": "{\"statements\": []}"}
+{"idx": 24, "raw": "{\"statements\": []}"}
+{"idx": 25, "raw": "{\"statements\": []}"}
+{"idx": 26, "raw": "{\"statements\": []}"}
+{"idx": 27, "raw": "{\"statements\": []}"}
+{"idx": 28, "raw": "{\"statements\": []}"}
+{"idx": 29, "raw": "{\"statements\": []}"}

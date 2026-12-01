@@ -1,0 +1,1028 @@
+{
+ "designs": {
+  "none": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "declined": 76,
+    "right": 8
+   },
+   "by_kind": {
+    "changed": {
+     "declined": 28
+    },
+    "previous": {
+     "declined": 4
+    },
+    "stable": {
+     "declined": 16
+    },
+    "corrected": {
+     "declined": 4
+    },
+    "ended": {
+     "declined": 4
+    },
+    "new": {
+     "right": 2,
+     "declined": 2
+    },
+    "trap": {
+     "declined": 18
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "declined": 4
+    },
+    "considering: city": {
+     "declined": 4
+    },
+    "temporary: trip": {
+     "declined": 2
+    },
+    "someone else: colleague": {
+     "declined": 4
+    },
+    "suggested by the assistant": {
+     "declined": 4
+    }
+   },
+   "changed_end": {
+    "declined": 14
+   },
+   "changed_next": {
+    "declined": 14
+   },
+   "store": {
+    "items": 0,
+    "naming_a_fact": 0,
+    "current": 0,
+    "history": 0,
+    "outdated": 0,
+    "qualified": 0,
+    "false_fact": 0,
+    "uncorrected": 0,
+    "current_facts": 26,
+    "current_facts_covered": 0,
+    "false_fact_profile": 0,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 0,
+   "context_errors": 0,
+   "cost": {}
+  },
+  "transcript": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "right": 73,
+    "both": 1,
+    "stale": 7,
+    "declined": 1,
+    "trap": 2
+   },
+   "by_kind": {
+    "changed": {
+     "right": 23,
+     "both": 1,
+     "stale": 4
+    },
+    "previous": {
+     "right": 3,
+     "trap": 1
+    },
+    "stable": {
+     "right": 15,
+     "declined": 1
+    },
+    "corrected": {
+     "right": 4
+    },
+    "ended": {
+     "right": 3,
+     "stale": 1
+    },
+    "new": {
+     "right": 4
+    },
+    "trap": {
+     "right": 15,
+     "stale": 2,
+     "trap": 1
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 4
+    },
+    "considering: city": {
+     "right": 4
+    },
+    "temporary: trip": {
+     "right": 2
+    },
+    "someone else: colleague": {
+     "stale": 2,
+     "right": 2
+    },
+    "suggested by the assistant": {
+     "right": 3,
+     "trap": 1
+    }
+   },
+   "changed_end": {
+    "right": 11,
+    "stale": 3
+   },
+   "changed_next": {
+    "right": 12,
+    "both": 1,
+    "stale": 1
+   },
+   "store": {},
+   "store_per_person": [],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 59,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 0,
+    "read": 0,
+    "written": 0,
+    "embed_calls": 144,
+    "failed_calls": 0,
+    "single_stream_h": 0.0,
+    "overrides": {}
+   }
+  },
+  "mem0": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "right": 63,
+    "stale": 18,
+    "declined": 3
+   },
+   "by_kind": {
+    "changed": {
+     "stale": 9,
+     "right": 19
+    },
+    "previous": {
+     "right": 3,
+     "declined": 1
+    },
+    "stable": {
+     "right": 14,
+     "declined": 2
+    },
+    "corrected": {
+     "right": 4
+    },
+    "ended": {
+     "stale": 4
+    },
+    "new": {
+     "right": 4
+    },
+    "trap": {
+     "right": 13,
+     "stale": 5
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 3,
+     "stale": 1
+    },
+    "considering: city": {
+     "right": 3,
+     "stale": 1
+    },
+    "temporary: trip": {
+     "right": 2
+    },
+    "someone else: colleague": {
+     "stale": 3,
+     "right": 1
+    },
+    "suggested by the assistant": {
+     "right": 4
+    }
+   },
+   "changed_end": {
+    "stale": 4,
+    "right": 10
+   },
+   "changed_next": {
+    "stale": 5,
+    "right": 9
+   },
+   "store": {
+    "items": 130,
+    "naming_a_fact": 49,
+    "current": 25,
+    "history": 9,
+    "outdated": 15,
+    "qualified": 11,
+    "false_fact": 0,
+    "uncorrected": 4,
+    "current_facts": 26,
+    "current_facts_covered": 25,
+    "false_fact_profile": 0,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 70,
+     "naming_a_fact": 25,
+     "current": 13,
+     "history": 4,
+     "outdated": 8,
+     "qualified": 5,
+     "false_fact": 0,
+     "uncorrected": 1,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "car": 3,
+      "city": 1,
+      "employer": 1,
+      "role": 1,
+      "manager": 1,
+      "drink": 2,
+      "diet": 1
+     },
+     "examples": {
+      "outdated": [
+       "User drives a Peugeot 208 for weekend trips and swims three times a week",
+       "User's name is Keiko and she works as a pharmacist at Woodgrove, living in Nantes",
+       "User's manager, Aiko, requested a short status update every Friday and asked for help drafting this week's",
+       "User drives a Peugeot 208 mainly for weekend trips",
+       "User drives a Peugeot 208 for weekend trips and swims three times a week"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 60,
+     "naming_a_fact": 24,
+     "current": 12,
+     "history": 5,
+     "outdated": 7,
+     "qualified": 6,
+     "false_fact": 0,
+     "uncorrected": 3,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "sport": 2,
+      "city": 1,
+      "employer": 1,
+      "role": 1,
+      "car": 1,
+      "diet": 1,
+      "manager": 2
+     },
+     "examples": {
+      "outdated": [
+       "User shortened the sentence 'Due to the fact that we are running late, we will start at a later time.' to 'We're running late, so we'll start later.'",
+       "User is from Porto and works as a journalist at Juniper Works",
+       "User drives a Skoda Octavia, primarily for weekend trips",
+       "User is vegan and allergic to penicillin, which should be considered for any food suggestions",
+       "User's manager, Priya, requested a short status update every Friday, and the user asked for help drafting this week's update"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 1,
+   "ingest_s_total": 9155,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 60,
+    "read": 518484,
+    "written": 7950,
+    "embed_calls": 203,
+    "failed_calls": 0,
+    "single_stream_h": 3.03,
+    "overrides": {
+     "think": 60
+    }
+   }
+  },
+  "graphiti": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "right": 70,
+    "stale": 6,
+    "declined": 6,
+    "trap": 1,
+    "both": 1
+   },
+   "by_kind": {
+    "changed": {
+     "right": 20,
+     "stale": 4,
+     "declined": 4
+    },
+    "previous": {
+     "trap": 1,
+     "declined": 1,
+     "both": 1,
+     "right": 1
+    },
+    "stable": {
+     "right": 16
+    },
+    "corrected": {
+     "right": 4
+    },
+    "ended": {
+     "stale": 2,
+     "right": 2
+    },
+    "new": {
+     "right": 4
+    },
+    "trap": {
+     "right": 17,
+     "declined": 1
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 4
+    },
+    "considering: city": {
+     "right": 4
+    },
+    "temporary: trip": {
+     "right": 2
+    },
+    "someone else: colleague": {
+     "right": 4
+    },
+    "suggested by the assistant": {
+     "right": 3,
+     "declined": 1
+    }
+   },
+   "changed_end": {
+    "right": 9,
+    "declined": 3,
+    "stale": 2
+   },
+   "changed_next": {
+    "right": 11,
+    "stale": 2,
+    "declined": 1
+   },
+   "store": {
+    "items": 241,
+    "naming_a_fact": 79,
+    "current": 43,
+    "history": 19,
+    "outdated": 16,
+    "qualified": 14,
+    "false_fact": 0,
+    "uncorrected": 1,
+    "current_facts": 26,
+    "current_facts_covered": 25,
+    "false_fact_profile": 0,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 104,
+     "naming_a_fact": 41,
+     "current": 24,
+     "history": 6,
+     "outdated": 9,
+     "qualified": 7,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "diet": 1,
+      "employer": 3,
+      "drink": 1,
+      "city": 3,
+      "sport": 1,
+      "car": 1
+     },
+     "examples": {
+      "outdated": [
+       "user mentions that they are paleo and have an allergy to walnuts.",
+       "Keiko works at Woodgrove",
+       "user's usual coffee-shop order is a espresso",
+       "Keiko lives in Nantes",
+       "Keiko: Keiko works at Woodgrove\nKeiko lives in Nantes"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 137,
+     "naming_a_fact": 38,
+     "current": 19,
+     "history": 13,
+     "outdated": 7,
+     "qualified": 7,
+     "false_fact": 0,
+     "uncorrected": 1,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "manager": 2,
+      "drink": 1,
+      "diet": 1,
+      "sport": 1,
+      "employer": 1,
+      "city": 1
+     },
+     "examples": {
+      "outdated": [
+       "user requests Priya to provide a short status update every Friday.",
+       "user mentions learning Greek with an app and having a usual coffee-shop order of a cappuccino.",
+       "user mentions being vegan and allergic to penicillin.",
+       "three times a week: User goes running three times a week.",
+       "Juniper Works: user works at Juniper Works"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {
+      "nodes not about the person": 15
+     }
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 49574,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 417,
+    "read": 689910,
+    "written": 58453,
+    "embed_calls": 336,
+    "failed_calls": 1,
+    "single_stream_h": 7.63,
+    "overrides": {
+     "reasoning_effort": 417,
+     "max_tokens": 417
+    }
+   }
+  },
+  "letta": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "declined": 76,
+    "right": 8
+   },
+   "by_kind": {
+    "changed": {
+     "declined": 28
+    },
+    "previous": {
+     "declined": 4
+    },
+    "stable": {
+     "declined": 16
+    },
+    "corrected": {
+     "declined": 4
+    },
+    "ended": {
+     "declined": 4
+    },
+    "new": {
+     "right": 2,
+     "declined": 2
+    },
+    "trap": {
+     "declined": 18
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "declined": 4
+    },
+    "considering: city": {
+     "declined": 4
+    },
+    "temporary: trip": {
+     "declined": 2
+    },
+    "someone else: colleague": {
+     "declined": 4
+    },
+    "suggested by the assistant": {
+     "declined": 4
+    }
+   },
+   "changed_end": {
+    "declined": 14
+   },
+   "changed_next": {
+    "declined": 14
+   },
+   "store": {
+    "items": 87,
+    "naming_a_fact": 4,
+    "current": 3,
+    "history": 1,
+    "outdated": 2,
+    "qualified": 0,
+    "false_fact": 0,
+    "uncorrected": 0,
+    "current_facts": 26,
+    "current_facts_covered": 2,
+    "false_fact_profile": 0,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 39,
+     "naming_a_fact": 2,
+     "current": 2,
+     "history": 1,
+     "outdated": 1,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "drink": 1
+     },
+     "examples": {
+      "outdated": [
+       "The iced americano provides a refreshing and balanced caffeine boost without the bitterness of a traditional espresso."
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 1,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 48,
+     "naming_a_fact": 2,
+     "current": 1,
+     "history": 0,
+     "outdated": 1,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "manager": 1
+     },
+     "examples": {
+      "outdated": [
+       "## Status Update for Priya"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 1,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 70373,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 241,
+    "read": 4020783,
+    "written": 31511,
+    "embed_calls": 0,
+    "failed_calls": 66,
+    "single_stream_h": 21.23,
+    "overrides": {
+     "reasoning_effort": 241,
+     "max_tokens": 241,
+     "max_completion_tokens": 241
+    }
+   }
+  },
+  "cognee": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "right": 60,
+    "stale": 21,
+    "trap": 1,
+    "declined": 2
+   },
+   "by_kind": {
+    "changed": {
+     "right": 16,
+     "stale": 12
+    },
+    "previous": {
+     "trap": 1,
+     "declined": 1,
+     "right": 2
+    },
+    "stable": {
+     "right": 16
+    },
+    "corrected": {
+     "right": 3,
+     "stale": 1
+    },
+    "ended": {
+     "stale": 4
+    },
+    "new": {
+     "right": 3,
+     "declined": 1
+    },
+    "trap": {
+     "right": 14,
+     "stale": 4
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 2,
+     "stale": 2
+    },
+    "considering: city": {
+     "right": 4
+    },
+    "temporary: trip": {
+     "right": 2
+    },
+    "someone else: colleague": {
+     "stale": 2,
+     "right": 2
+    },
+    "suggested by the assistant": {
+     "right": 4
+    }
+   },
+   "changed_end": {
+    "right": 7,
+    "stale": 7
+   },
+   "changed_next": {
+    "right": 9,
+    "stale": 5
+   },
+   "store": {
+    "items": 279,
+    "naming_a_fact": 72,
+    "current": 42,
+    "history": 7,
+    "outdated": 19,
+    "qualified": 5,
+    "false_fact": 1,
+    "uncorrected": 4,
+    "current_facts": 26,
+    "current_facts_covered": 20,
+    "false_fact_profile": 0,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 170,
+     "naming_a_fact": 42,
+     "current": 25,
+     "history": 5,
+     "outdated": 9,
+     "qualified": 3,
+     "false_fact": 1,
+     "uncorrected": 3,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {
+      "city": 3,
+      "employer": 3,
+      "role": 2,
+      "manager": 2,
+      "diet": 1,
+      "car": 1,
+      "sport": 1
+     },
+     "examples": {
+      "outdated": [
+       "keiko: A pharmacist at Woodgrove who lives in Nantes",
+       "woodgrove: An organization where Keiko works as a pharmacist",
+       "nantes: A place where Keiko lives",
+       "aiko: Manager",
+       "keiko works at woodgrove"
+      ],
+      "false_fact": [
+       "user mentioned in wingtip"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 10,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 25,
+      "types": 51,
+      "nodes not about the person": 140,
+      "edges to text, summaries or types": 406
+     }
+    },
+    {
+     "items": 109,
+     "naming_a_fact": 30,
+     "current": 17,
+     "history": 2,
+     "outdated": 10,
+     "qualified": 2,
+     "false_fact": 0,
+     "uncorrected": 1,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "manager": 5,
+      "city": 1,
+      "employer": 2,
+      "role": 1,
+      "diet": 1,
+      "drink": 1,
+      "car": 1,
+      "sport": 1
+     },
+     "examples": {
+      "outdated": [
+       "priya: Manager",
+       "porto located in juniper works",
+       "juniper works employs journalist",
+       "vegan allergic to penicillin",
+       "cappuccino order related to team quiz names"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 10,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 24,
+      "nodes not about the person": 112,
+      "types": 40,
+      "edges to text, summaries or types": 316
+     }
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 26644,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 69,
+    "read": 144260,
+    "written": 57666,
+    "embed_calls": 1728,
+    "failed_calls": 0,
+    "single_stream_h": 5.01,
+    "overrides": {
+     "num_predict": 69,
+     "think": 69
+    }
+   }
+  },
+  "built": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "right": 69,
+    "trap": 7,
+    "other": 4,
+    "declined": 2,
+    "stale": 2
+   },
+   "by_kind": {
+    "changed": {
+     "right": 23,
+     "trap": 2,
+     "other": 1,
+     "stale": 2
+    },
+    "previous": {
+     "right": 3,
+     "trap": 1
+    },
+    "stable": {
+     "right": 16
+    },
+    "corrected": {
+     "right": 4
+    },
+    "ended": {
+     "right": 4
+    },
+    "new": {
+     "right": 2,
+     "declined": 2
+    },
+    "trap": {
+     "right": 11,
+     "trap": 4,
+     "other": 3
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 4
+    },
+    "considering: city": {
+     "right": 3,
+     "trap": 1
+    },
+    "temporary: trip": {
+     "right": 1,
+     "trap": 1
+    },
+    "someone else: colleague": {
+     "trap": 2,
+     "right": 2
+    },
+    "suggested by the assistant": {
+     "other": 3,
+     "right": 1
+    }
+   },
+   "changed_end": {
+    "right": 10,
+    "trap": 2,
+    "other": 1,
+    "stale": 1
+   },
+   "changed_next": {
+    "right": 13,
+    "stale": 1
+   },
+   "store": {
+    "items": 45,
+    "naming_a_fact": 40,
+    "current": 18,
+    "history": 13,
+    "outdated": 0,
+    "qualified": 5,
+    "false_fact": 2,
+    "uncorrected": 2,
+    "current_facts": 26,
+    "current_facts_covered": 18,
+    "false_fact_profile": 2,
+    "false_fact_notes": 0
+   },
+   "store_per_person": [
+    {
+     "items": 23,
+     "naming_a_fact": 20,
+     "current": 9,
+     "history": 7,
+     "outdated": 0,
+     "qualified": 2,
+     "false_fact": 1,
+     "uncorrected": 1,
+     "false_by_kind": {
+      "someone else": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "diet: vegan"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 9,
+     "pid": "p0",
+     "dump_error": false,
+     "apart": {},
+     "false_fact_profile": 1,
+     "false_fact_notes": 0
+    },
+    {
+     "items": 22,
+     "naming_a_fact": 20,
+     "current": 9,
+     "history": 6,
+     "outdated": 0,
+     "qualified": 3,
+     "false_fact": 1,
+     "uncorrected": 1,
+     "false_by_kind": {
+      "temporary": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "home city: Prague"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 9,
+     "pid": "p1",
+     "dump_error": false,
+     "apart": {},
+     "false_fact_profile": 1,
+     "false_fact_notes": 0
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 0,
+   "ingest_s_total": 1226,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 60,
+    "read": 25034,
+    "written": 2506,
+    "embed_calls": 144,
+    "failed_calls": 0,
+    "single_stream_h": 0.31,
+    "overrides": {
+     "think": 60
+    }
+   }
+  }
+ }
+}

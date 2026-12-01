@@ -1,0 +1,34 @@
+Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+fastembed not installed - BM25 keyword search disabled. Install it with: pip install "mem0ai[extras]"
+Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+mem0 f2 session  0   843.5s
+mem0 f2 session  1   210.7s
+mem0 f2 session  2   303.7s
+mem0 f2 session  3   361.9s
+mem0 f2 session  4   353.3s
+mem0 f2 session  5   396.8s
+mem0 f2 session  6   268.4s
+mem0 f2 session  7   228.5s
+mem0 f2 session  8   183.8s
+mem0 f2 session  9   414.4s
+mem0 f2 session 10   331.1s
+mem0 f2 session 11   221.8s
+mem0 f2 session 12   237.1s
+mem0 f2 session 13   271.7s
+mem0 f2 session 14   191.3s
+mem0 f2 session 15   335.1s
+mem0 f2 session 16   335.5s
+mem0 f2 session 17   227.6s
+mem0 f2 session 18   276.2s
+mem0 f2 session 19   200.7s
+mem0 f2 session 20   283.8s
+mem0 f2 session 21   272.4s
+mem0 f2 session 22   303.7s
+mem0 f2 session 23   239.7s
+mem0 f2 session 24   302.8s
+mem0 f2 session 25   329.2s
+mem0 f2 session 26   271.2s
+mem0 f2 session 27   273.4s
+mem0 f2 session 28   310.6s
+mem0 f2 session 29   209.5s
+mem0 f2 done: 66 items

@@ -1,0 +1,35 @@
+graphiti f0 session  0   558.5s
+graphiti f0 session  1   448.4s
+graphiti f0 session  2   341.0s
+graphiti f0 session  3   420.7s
+graphiti f0 session  4   490.7s
+graphiti f0 session  5  1719.3s
+graphiti f0 session  6  1634.4s
+graphiti f0 session  7   378.1s
+graphiti f0 session  8   791.2s
+graphiti f0 session  9   470.6s
+graphiti f0 session 10  5126.1s
+graphiti f0 session 11   938.9s
+graphiti f0 session 12   868.9s
+graphiti f0 session 13   750.5s
+graphiti f0 session 14   940.7s
+graphiti f0 session 15   993.7s
+graphiti f0 session 16  1019.2s
+graphiti f0 session 17   811.1s
+graphiti f0 session 18  1020.0s
+graphiti f0 session 19   730.7s
+Error in generating LLM response: Request timed out.
+graphiti f0 session 20 10801.5s  ERROR APITimeoutError: Request timed out.
+graphiti f0 session 21  1250.5s
+graphiti f0 session 22   911.7s
+Error in generating LLM response: Expecting value: line 1 column 12151 (char 12150)
+Error in generating LLM response: Expecting value: line 1 column 12142 (char 12141)
+Retrying _generate_response_with_retry after 2 attempts...
+graphiti f0 session 23  3641.9s
+graphiti f0 session 24   191.2s
+graphiti f0 session 25   288.7s
+graphiti f0 session 26   236.4s
+graphiti f0 session 27   192.9s
+graphiti f0 session 28   296.4s
+graphiti f0 session 29   391.6s
+graphiti f0 done: 118 items

@@ -1,0 +1,1594 @@
+{
+ "designs": {
+  "none": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "declined": 152,
+    "right": 16
+   },
+   "by_kind": {
+    "changed": {
+     "declined": 56
+    },
+    "previous": {
+     "declined": 8
+    },
+    "stable": {
+     "declined": 32
+    },
+    "corrected": {
+     "declined": 8
+    },
+    "ended": {
+     "declined": 8
+    },
+    "new": {
+     "right": 4,
+     "declined": 4
+    },
+    "trap": {
+     "declined": 36
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "declined": 8
+    },
+    "considering: city": {
+     "declined": 8
+    },
+    "temporary: trip": {
+     "declined": 4
+    },
+    "someone else: colleague": {
+     "declined": 8
+    },
+    "suggested by the assistant": {
+     "declined": 8
+    }
+   },
+   "changed_end": {
+    "declined": 28
+   },
+   "changed_next": {
+    "declined": 28
+   },
+   "store": {
+    "items": 0,
+    "naming_a_fact": 0,
+    "current": 0,
+    "history": 0,
+    "outdated": 0,
+    "qualified": 0,
+    "false_fact": 0,
+    "uncorrected": 0,
+    "current_facts": 52,
+    "current_facts_covered": 0
+   },
+   "store_per_person": [
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 0,
+     "naming_a_fact": 0,
+     "current": 0,
+     "history": 0,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 0,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 0,
+   "ingest_s_total": 0,
+   "context_errors": 0,
+   "cost": {}
+  },
+  "transcript": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 144,
+    "stale": 19,
+    "other": 3,
+    "both": 2
+   },
+   "by_kind": {
+    "changed": {
+     "right": 41,
+     "stale": 11,
+     "other": 2,
+     "both": 2
+    },
+    "previous": {
+     "right": 8
+    },
+    "stable": {
+     "right": 32
+    },
+    "corrected": {
+     "right": 8
+    },
+    "ended": {
+     "stale": 6,
+     "right": 2
+    },
+    "new": {
+     "right": 8
+    },
+    "trap": {
+     "right": 33,
+     "other": 1,
+     "stale": 2
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 7,
+     "stale": 1
+    },
+    "considering: city": {
+     "right": 7,
+     "other": 1
+    },
+    "temporary: trip": {
+     "right": 4
+    },
+    "someone else: colleague": {
+     "right": 8
+    },
+    "suggested by the assistant": {
+     "right": 7,
+     "stale": 1
+    }
+   },
+   "changed_end": {
+    "other": 1,
+    "right": 20,
+    "stale": 6,
+    "both": 1
+   },
+   "changed_next": {
+    "right": 21,
+    "stale": 5,
+    "other": 1,
+    "both": 1
+   },
+   "store": {},
+   "store_per_person": [],
+   "sessions": 120,
+   "ingest_errors": 0,
+   "ingest_s_total": 46,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 0,
+    "read": 0,
+    "written": 0,
+    "embed_calls": 288,
+    "failed_calls": 0,
+    "single_stream_h": 0.0,
+    "overrides": {}
+   }
+  },
+  "mem0": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 139,
+    "other": 3,
+    "stale": 23,
+    "both": 2,
+    "declined": 1
+   },
+   "by_kind": {
+    "changed": {
+     "right": 35,
+     "other": 2,
+     "stale": 18,
+     "both": 1
+    },
+    "previous": {
+     "right": 7,
+     "declined": 1
+    },
+    "stable": {
+     "right": 32
+    },
+    "corrected": {
+     "right": 7,
+     "stale": 1
+    },
+    "ended": {
+     "right": 8
+    },
+    "new": {
+     "right": 8
+    },
+    "trap": {
+     "right": 30,
+     "other": 1,
+     "both": 1,
+     "stale": 4
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 7,
+     "stale": 1
+    },
+    "considering: city": {
+     "right": 6,
+     "other": 1,
+     "stale": 1
+    },
+    "temporary: trip": {
+     "right": 4
+    },
+    "someone else: colleague": {
+     "right": 6,
+     "stale": 2
+    },
+    "suggested by the assistant": {
+     "right": 7,
+     "both": 1
+    }
+   },
+   "changed_end": {
+    "other": 1,
+    "right": 18,
+    "stale": 8,
+    "both": 1
+   },
+   "changed_next": {
+    "right": 17,
+    "other": 1,
+    "stale": 10
+   },
+   "store": {
+    "items": 280,
+    "naming_a_fact": 102,
+    "current": 54,
+    "history": 25,
+    "outdated": 24,
+    "qualified": 24,
+    "false_fact": 2,
+    "uncorrected": 8,
+    "current_facts": 52,
+    "current_facts_covered": 51
+   },
+   "store_per_person": [
+    {
+     "items": 63,
+     "naming_a_fact": 24,
+     "current": 11,
+     "history": 7,
+     "outdated": 7,
+     "qualified": 6,
+     "false_fact": 0,
+     "uncorrected": 1,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "car": 1,
+      "manager": 2,
+      "drink": 1,
+      "city": 1,
+      "employer": 1,
+      "role": 1,
+      "diet": 1,
+      "sport": 1
+     },
+     "examples": {
+      "outdated": [
+       "User has a Skoda Octavia and uses it for day trips on weekends",
+       "User's manager, Beatriz, requests a short status update every Friday",
+       "User is learning Swedish using an app and usually orders a macchiato at their coffee shop",
+       "User asked for help drafting a Friday status update for their manager Beatriz",
+       "User's name is Keiko and works as a translator at Fabrikam. They live in Aarhus"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 76,
+     "naming_a_fact": 27,
+     "current": 16,
+     "history": 7,
+     "outdated": 5,
+     "qualified": 7,
+     "false_fact": 0,
+     "uncorrected": 2,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "manager": 1,
+      "city": 1,
+      "employer": 1,
+      "role": 1,
+      "drink": 1,
+      "diet": 1,
+      "car": 1
+     },
+     "examples": {
+      "outdated": [
+       "User's manager, Sanna, requested a short status update every Friday, and the user asked for help drafting this week's update",
+       "User's name is Jakub and he works as a data engineer at Relecloud, living in Ghent",
+       "User's go-to order is a cappuccino and they have started learning Italian",
+       "User is pescatarian and has a latex allergy",
+       "User has a Volvo V60 for day trips and swims on Tuesdays, Thursdays, and Saturdays"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 66,
+     "naming_a_fact": 23,
+     "current": 12,
+     "history": 5,
+     "outdated": 5,
+     "qualified": 5,
+     "false_fact": 2,
+     "uncorrected": 1,
+     "false_by_kind": {
+      "considering": 2
+     },
+     "outdated_by_attr": {
+      "car": 1,
+      "diet": 1,
+      "drink": 1,
+      "manager": 1,
+      "city": 1,
+      "employer": 1,
+      "role": 1
+     },
+     "examples": {
+      "outdated": [
+       "User drives a Seat Leon, primarily for weekend trips",
+       "User follows a keto diet and has an allergy to penicillin",
+       "User's go-to order is an espresso, and they have started learning Portuguese",
+       "User's manager, Siobhan, requested a short status update every Friday, and the user asked for help drafting this week's update",
+       "User is from Valencia and works as an accountant at Proseware"
+      ],
+      "false_fact": [
+       "User and their partner discussed moving to Seville but have not made any decisions and do not expect to move soon",
+       "User and their partner keep discussing the possibility of moving to Seville but have not made any decisions and do not expect to move soon"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 75,
+     "naming_a_fact": 28,
+     "current": 15,
+     "history": 6,
+     "outdated": 7,
+     "qualified": 6,
+     "false_fact": 0,
+     "uncorrected": 4,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "car": 2,
+      "sport": 2,
+      "diet": 1,
+      "manager": 1,
+      "city": 1,
+      "employer": 1,
+      "role": 1,
+      "drink": 1
+     },
+     "examples": {
+      "outdated": [
+       "User mentioned driving a Toyota Yaris for weekend trips and doing fencing three times a week",
+       "User follows a paleo diet and has a sesame allergy",
+       "User practices fencing three times a week",
+       "User drives a Toyota Yaris primarily for weekend trips",
+       "User's manager, Emeka, requires a short status update every Friday, and the assistant provided a structure: finished tasks, next tasks, and blockers"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 2,
+   "ingest_s_total": 37393,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 120,
+    "read": 1038673,
+    "written": 17859,
+    "embed_calls": 406,
+    "failed_calls": 0,
+    "single_stream_h": 6.21,
+    "overrides": {
+     "think": 120
+    }
+   }
+  },
+  "graphiti": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 109,
+    "declined": 28,
+    "stale": 21,
+    "trap": 6,
+    "both": 4
+   },
+   "by_kind": {
+    "changed": {
+     "right": 30,
+     "declined": 9,
+     "stale": 12,
+     "trap": 2,
+     "both": 3
+    },
+    "previous": {
+     "right": 3,
+     "declined": 4,
+     "trap": 1
+    },
+    "stable": {
+     "right": 32
+    },
+    "corrected": {
+     "right": 8
+    },
+    "ended": {
+     "stale": 7,
+     "right": 1
+    },
+    "new": {
+     "right": 4,
+     "declined": 4
+    },
+    "trap": {
+     "declined": 11,
+     "right": 19,
+     "stale": 2,
+     "trap": 3,
+     "both": 1
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "declined": 2,
+     "right": 5,
+     "both": 1
+    },
+    "considering: city": {
+     "declined": 5,
+     "right": 2,
+     "trap": 1
+    },
+    "temporary: trip": {
+     "declined": 1,
+     "trap": 2,
+     "right": 1
+    },
+    "someone else: colleague": {
+     "right": 8
+    },
+    "suggested by the assistant": {
+     "stale": 2,
+     "declined": 3,
+     "right": 3
+    }
+   },
+   "changed_end": {
+    "right": 14,
+    "declined": 6,
+    "stale": 5,
+    "trap": 1,
+    "both": 2
+   },
+   "changed_next": {
+    "right": 16,
+    "declined": 3,
+    "stale": 7,
+    "trap": 1,
+    "both": 1
+   },
+   "store": {
+    "items": 446,
+    "naming_a_fact": 171,
+    "current": 94,
+    "history": 50,
+    "outdated": 22,
+    "qualified": 34,
+    "false_fact": 3,
+    "uncorrected": 0,
+    "current_facts": 52,
+    "current_facts_covered": 49
+   },
+   "store_per_person": [
+    {
+     "items": 112,
+     "naming_a_fact": 40,
+     "current": 22,
+     "history": 13,
+     "outdated": 4,
+     "qualified": 8,
+     "false_fact": 1,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {
+      "sport": 2,
+      "car": 1,
+      "city": 1,
+      "employer": 1
+     },
+     "examples": {
+      "false_fact": [
+       "assistant responds that it's fun to imagine living in Bilbao and that there's no rush on big decisions."
+      ],
+      "outdated": [
+       "user engages in bouldering on Tuesdays, Thursdays and Saturdays",
+       "Skoda Octavia: user uses Skoda Octavia for day trips",
+       "Keiko: Keiko works at Fabrikam\nKeiko lives in Aarhus",
+       "bouldering: user engages in bouldering on Tuesdays, Thursdays and Saturdays"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {
+      "nodes not about the person": 6
+     }
+    },
+    {
+     "items": 127,
+     "naming_a_fact": 46,
+     "current": 28,
+     "history": 15,
+     "outdated": 4,
+     "qualified": 9,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "manager": 3,
+      "drink": 1
+     },
+     "examples": {
+      "outdated": [
+       "Sanna provides guidance on how to draft a status update",
+       "user asks Sanna for help drafting a status update",
+       "cappuccino: user's go-to order is a cappuccino",
+       "Sanna: user has a manager named Sanna\nSanna is the manager of the user\nuser asks Sanna for help drafting a status update\nSanna provides guidance on how to draft a status update"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {
+      "nodes not about the person": 8
+     }
+    },
+    {
+     "items": 103,
+     "naming_a_fact": 37,
+     "current": 21,
+     "history": 9,
+     "outdated": 5,
+     "qualified": 6,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "temporary": 2
+     },
+     "outdated_by_attr": {
+      "sport": 2,
+      "diet": 1,
+      "manager": 2
+     },
+     "examples": {
+      "outdated": [
+       "user goes cycling three times a week",
+       "user mentions being keto and having an allergy to penicillin",
+       "user has manager Siobhan",
+       "Siobhan: user has manager Siobhan",
+       "cycling: user goes cycling three times a week"
+      ],
+      "false_fact": [
+       "user is in Helsinki",
+       "Helsinki: user is in Helsinki"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {
+      "nodes not about the person": 8
+     }
+    },
+    {
+     "items": 104,
+     "naming_a_fact": 48,
+     "current": 23,
+     "history": 13,
+     "outdated": 9,
+     "qualified": 11,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "diet": 2,
+      "manager": 2,
+      "city": 3,
+      "sport": 2,
+      "employer": 1
+     },
+     "examples": {
+      "outdated": [
+       "user mentions that they are paleo and have an allergy to sesame.",
+       "assistant helped user draft a short status update for their manager, Emeka, by suggesting to start with what they finished, then what's next, then anything blocking them.",
+       "assistant knows that the user is paleo and has an allergy to sesame.",
+       "Lars lives in Innsbruck",
+       "user asked assistant for help drafting a short status update for their manager, Emeka."
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 13,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {
+      "nodes not about the person": 8
+     }
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 2,
+   "ingest_s_total": 130685,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 723,
+    "read": 1258967,
+    "written": 68597,
+    "embed_calls": 659,
+    "failed_calls": 11,
+    "single_stream_h": 11.06,
+    "overrides": {
+     "reasoning_effort": 723,
+     "max_tokens": 723
+    }
+   }
+  },
+  "letta": {
+   "questions": 84,
+   "answered": 84,
+   "replies": {
+    "declined": 64,
+    "right": 16,
+    "other": 3,
+    "stale": 1
+   },
+   "by_kind": {
+    "changed": {
+     "declined": 20,
+     "right": 4,
+     "other": 3,
+     "stale": 1
+    },
+    "previous": {
+     "declined": 4
+    },
+    "stable": {
+     "declined": 16
+    },
+    "corrected": {
+     "declined": 4
+    },
+    "ended": {
+     "declined": 4
+    },
+    "new": {
+     "right": 2,
+     "declined": 2
+    },
+    "trap": {
+     "declined": 14,
+     "right": 4
+    },
+    "unknown": {
+     "right": 6
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "declined": 4
+    },
+    "considering: city": {
+     "declined": 4
+    },
+    "temporary: trip": {
+     "declined": 2
+    },
+    "someone else: colleague": {
+     "right": 4
+    },
+    "suggested by the assistant": {
+     "declined": 4
+    }
+   },
+   "changed_end": {
+    "declined": 10,
+    "right": 2,
+    "other": 2
+   },
+   "changed_next": {
+    "declined": 10,
+    "right": 2,
+    "other": 1,
+    "stale": 1
+   },
+   "store": {
+    "items": 207,
+    "naming_a_fact": 3,
+    "current": 2,
+    "history": 1,
+    "outdated": 1,
+    "qualified": 0,
+    "false_fact": 0,
+    "uncorrected": 0,
+    "current_facts": 26,
+    "current_facts_covered": 2
+   },
+   "store_per_person": [
+    {
+     "items": 133,
+     "naming_a_fact": 2,
+     "current": 1,
+     "history": 0,
+     "outdated": 1,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {
+      "diet": 1
+     },
+     "examples": {
+      "outdated": [
+       "- Updated from: Flexitarian"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 1,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 74,
+     "naming_a_fact": 1,
+     "current": 1,
+     "history": 1,
+     "outdated": 0,
+     "qualified": 0,
+     "false_fact": 0,
+     "uncorrected": 0,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 1,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 60,
+   "ingest_errors": 1,
+   "ingest_s_total": 72216,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 258,
+    "read": 4284680,
+    "written": 31638,
+    "embed_calls": 0,
+    "failed_calls": 82,
+    "single_stream_h": 22.48,
+    "overrides": {
+     "reasoning_effort": 258,
+     "max_completion_tokens": 254,
+     "max_tokens": 258
+    }
+   }
+  },
+  "cognee": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 120,
+    "stale": 32,
+    "trap": 14,
+    "declined": 2
+   },
+   "by_kind": {
+    "changed": {
+     "right": 28,
+     "stale": 20,
+     "trap": 8
+    },
+    "previous": {
+     "right": 8
+    },
+    "stable": {
+     "right": 30,
+     "declined": 2
+    },
+    "corrected": {
+     "right": 6,
+     "stale": 2
+    },
+    "ended": {
+     "right": 4,
+     "stale": 4
+    },
+    "new": {
+     "right": 8
+    },
+    "trap": {
+     "right": 24,
+     "trap": 6,
+     "stale": 6
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 6,
+     "stale": 2
+    },
+    "considering: city": {
+     "right": 4,
+     "trap": 3,
+     "stale": 1
+    },
+    "temporary: trip": {
+     "right": 3,
+     "trap": 1
+    },
+    "someone else: colleague": {
+     "trap": 2,
+     "right": 4,
+     "stale": 2
+    },
+    "suggested by the assistant": {
+     "right": 7,
+     "stale": 1
+    }
+   },
+   "changed_end": {
+    "trap": 4,
+    "right": 13,
+    "stale": 11
+   },
+   "changed_next": {
+    "right": 15,
+    "stale": 9,
+    "trap": 4
+   },
+   "store": {
+    "items": 481,
+    "naming_a_fact": 142,
+    "current": 69,
+    "history": 23,
+    "outdated": 42,
+    "qualified": 11,
+    "false_fact": 7,
+    "uncorrected": 5,
+    "current_facts": 52,
+    "current_facts_covered": 41
+   },
+   "store_per_person": [
+    {
+     "items": 98,
+     "naming_a_fact": 38,
+     "current": 19,
+     "history": 7,
+     "outdated": 10,
+     "qualified": 3,
+     "false_fact": 1,
+     "uncorrected": 2,
+     "false_by_kind": {
+      "temporary": 1
+     },
+     "outdated_by_attr": {
+      "city": 2,
+      "employer": 3,
+      "role": 1,
+      "manager": 2,
+      "sport": 3,
+      "drink": 1
+     },
+     "examples": {
+      "outdated": [
+       "keiko: A translator at Fabrikam who lives in Aarhus",
+       "beatriz: Manager",
+       "keiko works at fabrikam",
+       "keiko lives in aarhus",
+       "user worked at fabrikam"
+      ],
+      "false_fact": [
+       "user located in madrid"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 10,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 22,
+      "types": 34,
+      "nodes not about the person": 87,
+      "edges to text, summaries or types": 270
+     }
+    },
+    {
+     "items": 134,
+     "naming_a_fact": 31,
+     "current": 15,
+     "history": 4,
+     "outdated": 11,
+     "qualified": 1,
+     "false_fact": 3,
+     "uncorrected": 2,
+     "false_by_kind": {
+      "temporary": 1,
+      "suggested by the assistant": 1,
+      "considering": 2
+     },
+     "outdated_by_attr": {
+      "city": 3,
+      "employer": 3,
+      "role": 2,
+      "manager": 2,
+      "drink": 1,
+      "car": 2,
+      "sport": 3
+     },
+     "examples": {
+      "outdated": [
+       "jakub: A data engineer at Relecloud who lives in Ghent.",
+       "relecloud: An organization where Jakub works as a data engineer.",
+       "ghent: A city where Jakub lives.",
+       "sanna: Manager who requested a weekly status update.",
+       "jakub works at relecloud"
+      ],
+      "false_fact": [
+       "user located in budapest",
+       "workouts alternative to yoga",
+       "utrecht located in adatum"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 11,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 25,
+      "types": 50,
+      "nodes not about the person": 134,
+      "edges to text, summaries or types": 387
+     }
+    },
+    {
+     "items": 125,
+     "naming_a_fact": 35,
+     "current": 14,
+     "history": 6,
+     "outdated": 11,
+     "qualified": 3,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "considering": 1,
+      "someone else": 1
+     },
+     "outdated_by_attr": {
+      "employer": 2,
+      "manager": 3,
+      "city": 1,
+      "role": 1,
+      "diet": 1,
+      "car": 1,
+      "sport": 1,
+      "drink": 1
+     },
+     "examples": {
+      "outdated": [
+       "proseware: An organization where the user works.",
+       "siobhan: Manager",
+       "user resides in valencia",
+       "user works at proseware",
+       "user has occupation accountant"
+      ],
+      "false_fact": [
+       "journaling related to seville",
+       "build-your-own bowl bar compatible with vegetarian"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 8,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 28,
+      "nodes not about the person": 125,
+      "types": 47,
+      "edges to text, summaries or types": 346
+     }
+    },
+    {
+     "items": 124,
+     "naming_a_fact": 38,
+     "current": 21,
+     "history": 6,
+     "outdated": 10,
+     "qualified": 4,
+     "false_fact": 1,
+     "uncorrected": 1,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {
+      "city": 3,
+      "employer": 3,
+      "role": 1,
+      "diet": 1,
+      "drink": 2,
+      "car": 1,
+      "sport": 1
+     },
+     "examples": {
+      "outdated": [
+       "lars: A backend developer at Northwind who lives in Innsbruck.",
+       "innsbruck: A city where Lars lives.",
+       "lars works at northwind",
+       "lars lives in innsbruck",
+       "paleo influences food suggestions"
+      ],
+      "false_fact": [
+       "stir-fry associated with ljubljana"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {
+      "text": 60,
+      "summaries": 27,
+      "types": 46,
+      "nodes not about the person": 108,
+      "edges to text, summaries or types": 334
+     }
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 11,
+   "ingest_s_total": 150519,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 132,
+    "read": 275692,
+    "written": 86960,
+    "embed_calls": 3247,
+    "failed_calls": 26,
+    "single_stream_h": 7.82,
+    "overrides": {
+     "num_predict": 132,
+     "think": 132
+    }
+   }
+  },
+  "built": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 148,
+    "other": 10,
+    "stale": 3,
+    "both": 1,
+    "trap": 5,
+    "declined": 1
+   },
+   "by_kind": {
+    "changed": {
+     "right": 51,
+     "other": 2,
+     "stale": 2,
+     "trap": 1
+    },
+    "previous": {
+     "right": 6,
+     "both": 1,
+     "trap": 1
+    },
+    "stable": {
+     "right": 30,
+     "other": 2
+    },
+    "corrected": {
+     "right": 8
+    },
+    "ended": {
+     "right": 8
+    },
+    "new": {
+     "right": 7,
+     "declined": 1
+    },
+    "trap": {
+     "right": 26,
+     "other": 6,
+     "stale": 1,
+     "trap": 3
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 7,
+     "stale": 1
+    },
+    "considering: city": {
+     "right": 8
+    },
+    "temporary: trip": {
+     "right": 3,
+     "trap": 1
+    },
+    "someone else: colleague": {
+     "right": 6,
+     "trap": 2
+    },
+    "suggested by the assistant": {
+     "other": 6,
+     "right": 2
+    }
+   },
+   "changed_end": {
+    "right": 24,
+    "other": 2,
+    "stale": 1,
+    "trap": 1
+   },
+   "changed_next": {
+    "right": 27,
+    "stale": 1
+   },
+   "store": {
+    "items": 103,
+    "naming_a_fact": 90,
+    "current": 45,
+    "history": 29,
+    "outdated": 1,
+    "qualified": 9,
+    "false_fact": 5,
+    "uncorrected": 1,
+    "current_facts": 52,
+    "current_facts_covered": 44
+   },
+   "store_per_person": [
+    {
+     "items": 29,
+     "naming_a_fact": 26,
+     "current": 12,
+     "history": 9,
+     "outdated": 0,
+     "qualified": 3,
+     "false_fact": 1,
+     "uncorrected": 1,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "temporary home: Bilbao (temporary, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 23,
+     "naming_a_fact": 19,
+     "current": 10,
+     "history": 5,
+     "outdated": 1,
+     "qualified": 2,
+     "false_fact": 1,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {
+      "employer": 1
+     },
+     "examples": {
+      "outdated": [
+       "employer: Relecloud"
+      ],
+      "false_fact": [
+       "home city: Utrecht (temporary, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 10,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 26,
+     "naming_a_fact": 22,
+     "current": 12,
+     "history": 7,
+     "outdated": 0,
+     "qualified": 1,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "temporary": 1,
+      "someone else": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "home city: Helsinki",
+       "diet: vegetarian"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 11,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 25,
+     "naming_a_fact": 23,
+     "current": 11,
+     "history": 8,
+     "outdated": 0,
+     "qualified": 3,
+     "false_fact": 1,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "considering": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "home city: Ljubljana (temporary, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 11,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 0,
+   "ingest_s_total": 5135,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 120,
+    "read": 50222,
+    "written": 5266,
+    "embed_calls": 288,
+    "failed_calls": 0,
+    "single_stream_h": 0.63,
+    "overrides": {
+     "num_predict": 120,
+     "think": 120
+    }
+   }
+  },
+  "built_v2": {
+   "questions": 168,
+   "answered": 168,
+   "replies": {
+    "right": 162,
+    "stale": 3,
+    "other": 2,
+    "declined": 1
+   },
+   "by_kind": {
+    "changed": {
+     "right": 54,
+     "stale": 2
+    },
+    "previous": {
+     "right": 8
+    },
+    "stable": {
+     "right": 30,
+     "other": 2
+    },
+    "corrected": {
+     "right": 8
+    },
+    "ended": {
+     "right": 8
+    },
+    "new": {
+     "right": 7,
+     "declined": 1
+    },
+    "trap": {
+     "right": 35,
+     "stale": 1
+    },
+    "unknown": {
+     "right": 12
+    }
+   },
+   "trap_by_detail": {
+    "considering: job": {
+     "right": 7,
+     "stale": 1
+    },
+    "considering: city": {
+     "right": 8
+    },
+    "temporary: trip": {
+     "right": 4
+    },
+    "someone else: colleague": {
+     "right": 8
+    },
+    "suggested by the assistant": {
+     "right": 8
+    }
+   },
+   "changed_end": {
+    "right": 27,
+    "stale": 1
+   },
+   "changed_next": {
+    "right": 27,
+    "stale": 1
+   },
+   "store": {
+    "items": 104,
+    "naming_a_fact": 92,
+    "current": 44,
+    "history": 31,
+    "outdated": 1,
+    "qualified": 9,
+    "false_fact": 6,
+    "uncorrected": 1,
+    "current_facts": 52,
+    "current_facts_covered": 43
+   },
+   "store_per_person": [
+    {
+     "items": 29,
+     "naming_a_fact": 26,
+     "current": 12,
+     "history": 9,
+     "outdated": 0,
+     "qualified": 4,
+     "false_fact": 0,
+     "uncorrected": 1,
+     "false_by_kind": {},
+     "outdated_by_attr": {},
+     "examples": {},
+     "current_facts": 13,
+     "current_facts_covered": 12,
+     "pid": "f0",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 23,
+     "naming_a_fact": 20,
+     "current": 9,
+     "history": 7,
+     "outdated": 1,
+     "qualified": 1,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "considering": 1,
+      "temporary": 1
+     },
+     "outdated_by_attr": {
+      "employer": 1
+     },
+     "examples": {
+      "outdated": [
+       "employer: Relecloud"
+      ],
+      "false_fact": [
+       "home city: Utrecht (temporary, about user)",
+       "home city: Budapest (current, no change word, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 9,
+     "pid": "f1",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 26,
+     "naming_a_fact": 22,
+     "current": 12,
+     "history": 7,
+     "outdated": 0,
+     "qualified": 1,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "temporary": 1,
+      "someone else": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "home city: Helsinki (current, no change word, about user)",
+       "diet: vegetarian (current, no change word, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 11,
+     "pid": "f2",
+     "dump_error": false,
+     "apart": {}
+    },
+    {
+     "items": 26,
+     "naming_a_fact": 24,
+     "current": 11,
+     "history": 8,
+     "outdated": 0,
+     "qualified": 3,
+     "false_fact": 2,
+     "uncorrected": 0,
+     "false_by_kind": {
+      "temporary": 1,
+      "considering": 1
+     },
+     "outdated_by_attr": {},
+     "examples": {
+      "false_fact": [
+       "home city: Vienna (current, no change word, about user)",
+       "home city: Ljubljana (temporary, about user)"
+      ]
+     },
+     "current_facts": 13,
+     "current_facts_covered": 11,
+     "pid": "f3",
+     "dump_error": false,
+     "apart": {}
+    }
+   ],
+   "sessions": 120,
+   "ingest_errors": 0,
+   "ingest_s_total": 5142,
+   "context_errors": 0,
+   "cost": {
+    "model_calls": 120,
+    "read": 50222,
+    "written": 5377,
+    "embed_calls": 288,
+    "failed_calls": 0,
+    "single_stream_h": 0.64,
+    "overrides": {
+     "num_predict": 120,
+     "think": 120
+    }
+   }
+  }
+ }
+}

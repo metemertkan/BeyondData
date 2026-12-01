@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?",
+   "date": "2026-03-02"
+  },
+  {
+   "text": "assistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.",
+   "date": "2026-03-02"
+  },
+  {
+   "text": "user: Hello! I'm Keiko. I'm a translator at Fabrikam, and I live in Aarhus.",
+   "date": "2026-03-02"
+  },
+  {
+   "text": "assistant: Nice to meet you! I'm happy to help with anything, big or small.",
+   "date": "2026-03-02"
+  },
+  {
+   "text": "user: Help me plan a picnic menu for six people.",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "assistant: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "user: Any tips for a long train journey?",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "assistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "user: My partner Jonas and I have a son, Leo. Leo turns 10 in July, so I'll need party ideas.",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "assistant: Lovely! Birthday party planning is one of my favourite things to help with.",
+   "date": "2026-03-08"
+  },
+  {
+   "text": "user: Two food things about me: I'm flexitarian, and I have an allergy to shellfish.",
+   "date": "2026-03-14"
+  },
+  {
+   "text": "assistant: Thanks, I'll keep that in mind for any food suggestions.",
+   "date": "2026-03-14"
+  },
+  {
+   "text": "user: Make this sentence shorter: 'Due to the fact that the meeting has been delayed, we will start at a later time.'",
+   "date": "2026-03-14"
+  },
+  {
+   "text": "assistant: \"The meeting is delayed, so we'll start later.\"",
+   "date": "2026-03-14"
+  },
+  {
+   "text": "user: I'm learning Swedish at the moment, mostly with an app. Also, my usual coffee-shop order is a macchiato.",
+   "date": "2026-03-20"
+  },
+  {
+   "text": "assistant: Nice combination! Good luck with the language practice.",
+   "date": "2026-03-20"
+  },
+  {
+   "text": "user: Suggest a board game for four adults who like strategy.",
+   "date": "2026-03-20"
+  },
+  {
+   "text": "assistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.",
+   "date": "2026-03-20"
+  },
+  {
+   "text": "user: Weekend logistics: we have a Skoda Octavia for day trips, and I go bouldering on Tuesdays, Thursdays and Saturdays.",
+   "date": "2026-03-26"
+  },
+  {
+   "text": "assistant: Sounds like a good routine.",
+   "date": "2026-03-26"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?",
+   "date": "2026-03-26"
+  },
+  {
+   "text": "assistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.",
+   "date": "2026-03-26"
+  },
+  {
+   "text": "user: My manager, Beatriz, wants a short status update every Friday. Can you help me draft this week's?",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "assistant: Of course. Start with what you finished, then what's next, then anything blocking you.",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "user: What's a good way to stay focused in the afternoon slump?",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "assistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes.",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "user: How do I keep basil fresh longer?",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "assistant: Trim the stems and keep it in a glass of water on the counter, like flowers.",
+   "date": "2026-04-01"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Leo's birthday isn't in July, it's in February.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "assistant: No problem, thanks for correcting it.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "user: I saw an opening at Tailspin. I might apply, but honestly I probably won't.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "assistant: It doesn't hurt to keep an eye on openings.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "user: Give me a checklist for packing a weekend bag.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "assistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.",
+   "date": "2026-04-07"
+  },
+  {
+   "text": "user: What should I check before signing a phone contract?",
+   "date": "2026-04-13"
+  },
+  {
+   "text": "assistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms.",
+   "date": "2026-04-13"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.",
+   "date": "2026-04-13"
+  },
+  {
+   "text": "assistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?",
+   "date": "2026-04-13"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?",
+   "date": "2026-04-19"
+  },
+  {
+   "text": "assistant: About six and a half minutes from boiling, then cool it in cold water.",
+   "date": "2026-04-19"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?",
+   "date": "2026-04-19"
+  },
+  {
+   "text": "assistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.",
+   "date": "2026-04-19"
+  },
+  {
+   "text": "user: Suggest a name for a book club.",
+   "date": "2026-04-25"
+  },
+  {
+   "text": "assistant: \"Between the Lines\" or \"Chapter and Verse\".",
+   "date": "2026-04-25"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'",
+   "date": "2026-04-25"
+  },
+  {
+   "text": "assistant: \"Could you send me the file by noon? Thanks a lot!\"",
+   "date": "2026-04-25"
+  },
+  {
+   "text": "user: How do I make my houseplants survive the summer heat?",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "assistant: Water early in the morning, move them away from hot windows, and check the soil before watering again.",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "user: Suggest a 20-minute stretching routine for after work.",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "assistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each.",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "user: Sometimes I daydream about living in Bilbao. Not a real plan, just a nice thought.",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "assistant: It's fun to imagine! No rush on big decisions.",
+   "date": "2026-05-01"
+  },
+  {
+   "text": "user: Can you suggest a quick weeknight dinner that doesn't need an oven?",
+   "date": "2026-05-07"
+  },
+  {
+   "text": "assistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce.",
+   "date": "2026-05-07"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?",
+   "date": "2026-05-07"
+  },
+  {
+   "text": "assistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.",
+   "date": "2026-05-07"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?",
+   "date": "2026-05-13"
+  },
+  {
+   "text": "assistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"",
+   "date": "2026-05-13"
+  },
+  {
+   "text": "user: Write a short out-of-office message for next Monday.",
+   "date": "2026-05-13"
+  },
+  {
+   "text": "assistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\"",
+   "date": "2026-05-13"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.",
+   "date": "2026-05-19"
+  },
+  {
+   "text": "assistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).",
+   "date": "2026-05-19"
+  },
+  {
+   "text": "user: I'm in Madrid this week for a conference. Back home on Friday.",
+   "date": "2026-05-19"
+  },
+  {
+   "text": "assistant: Enjoy the conference, and safe travels home!",
+   "date": "2026-05-19"
+  },
+  {
+   "text": "user: Write a birthday message for a coworker I don't know well.",
+   "date": "2026-05-25"
+  },
+  {
+   "text": "assistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"",
+   "date": "2026-05-25"
+  },
+  {
+   "text": "user: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?",
+   "date": "2026-05-25"
+  },
+  {
+   "text": "assistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business.",
+   "date": "2026-05-25"
+  },
+  {
+   "text": "user: I left Fabrikam. As of this week I'm a product manager at Driftwood, reporting to Aiko.",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "assistant: Congratulations on the new role! Exciting times.",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "user: Draft a reminder to my team about the deadline on Thursday.",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "assistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\"",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "user: Give me a gentle way to say no to extra work.",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "assistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"",
+   "date": "2026-05-31"
+  },
+  {
+   "text": "user: Help me write a two-line thank-you note to a neighbour who watered our plants.",
+   "date": "2026-06-06"
+  },
+  {
+   "text": "assistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\"",
+   "date": "2026-06-06"
+  },
+  {
+   "text": "user: Explain compound interest in one paragraph.",
+   "date": "2026-06-06"
+  },
+  {
+   "text": "assistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time.",
+   "date": "2026-06-06"
+  },
+  {
+   "text": "user: We did it: we moved from Aarhus to Malmo last weekend!",
+   "date": "2026-06-12"
+  },
+  {
+   "text": "assistant: Congratulations on the move! I hope the new place feels like home soon.",
+   "date": "2026-06-12"
+  },
+  {
+   "text": "user: How do I clean a cast-iron pan?",
+   "date": "2026-06-12"
+  },
+  {
+   "text": "assistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.",
+   "date": "2026-06-12"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?",
+   "date": "2026-06-18"
+  },
+  {
+   "text": "assistant: For short sprints, rest about two to three times as long as the sprint itself.",
+   "date": "2026-06-18"
+  },
+  {
+   "text": "user: Update for meal planning: I'm not flexitarian any more, I've gone vegan.",
+   "date": "2026-06-18"
+  },
+  {
+   "text": "assistant: Thanks for the update, I'll adjust my suggestions.",
+   "date": "2026-06-18"
+  },
+  {
+   "text": "user: Suggest a board game for four adults who like strategy.",
+   "date": "2026-06-24"
+  },
+  {
+   "text": "assistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.",
+   "date": "2026-06-24"
+  },
+  {
+   "text": "user: My colleague Sam is keto, so I need a team-lunch idea that works for Sam too.",
+   "date": "2026-06-24"
+  },
+  {
+   "text": "assistant: A build-your-own bowl bar works well, so Sam and everyone else can choose.",
+   "date": "2026-06-24"
+  },
+  {
+   "text": "user: Small life update: no more bouldering for me. I've started rowing, twice a week.",
+   "date": "2026-06-30"
+  },
+  {
+   "text": "assistant: Nice! A new sport keeps things interesting.",
+   "date": "2026-06-30"
+  },
+  {
+   "text": "user: How do I keep basil fresh longer?",
+   "date": "2026-06-30"
+  },
+  {
+   "text": "assistant: Trim the stems and keep it in a glass of water on the counter, like flowers.",
+   "date": "2026-06-30"
+  },
+  {
+   "text": "user: We adopted a cat called Tofu! Any tips for the first weeks?",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "assistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "assistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "user: Help me write a two-line thank-you note to a neighbour who watered our plants.",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "assistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\"",
+   "date": "2026-07-06"
+  },
+  {
+   "text": "user: Give me a checklist for packing a weekend bag.",
+   "date": "2026-07-12"
+  },
+  {
+   "text": "assistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.",
+   "date": "2026-07-12"
+  },
+  {
+   "text": "user: These days I always order a rooibos tea instead of my old macchiato.",
+   "date": "2026-07-12"
+  },
+  {
+   "text": "assistant: Ha, a good switch!",
+   "date": "2026-07-12"
+  },
+  {
+   "text": "user: How do I make my houseplants survive the summer heat?",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "assistant: Water early in the morning, move them away from hot windows, and check the soil before watering again.",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "user: Goodbye Skoda Octavia: we sold it this week and won't replace it.",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "assistant: Fewer things to maintain! Good luck being car-free.",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "assistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?",
+   "date": "2026-07-18"
+  },
+  {
+   "text": "user: Help me plan a picnic menu for six people.",
+   "date": "2026-07-24"
+  },
+  {
+   "text": "assistant: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.",
+   "date": "2026-07-24"
+  },
+  {
+   "text": "user: Explain compound interest in one paragraph.",
+   "date": "2026-07-24"
+  },
+  {
+   "text": "assistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time.",
+   "date": "2026-07-24"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.",
+   "date": "2026-07-30"
+  },
+  {
+   "text": "assistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).",
+   "date": "2026-07-30"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?",
+   "date": "2026-07-30"
+  },
+  {
+   "text": "assistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"",
+   "date": "2026-07-30"
+  },
+  {
+   "text": "user: Can you suggest a quick weeknight dinner that doesn't need an oven?",
+   "date": "2026-08-05"
+  },
+  {
+   "text": "assistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce.",
+   "date": "2026-08-05"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?",
+   "date": "2026-08-05"
+  },
+  {
+   "text": "assistant: You could try cycling. It's great for strength and a nice change of routine.",
+   "date": "2026-08-05"
+  },
+  {
+   "text": "user: Hmm, maybe. Not sure it's for me.",
+   "date": "2026-08-05"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?",
+   "date": "2026-08-11"
+  },
+  {
+   "text": "assistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.",
+   "date": "2026-08-11"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?",
+   "date": "2026-08-11"
+  },
+  {
+   "text": "assistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.",
+   "date": "2026-08-11"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?",
+   "date": "2026-08-17"
+  },
+  {
+   "text": "assistant: For short sprints, rest about two to three times as long as the sprint itself.",
+   "date": "2026-08-17"
+  },
+  {
+   "text": "user: Any tips for a long train journey?",
+   "date": "2026-08-17"
+  },
+  {
+   "text": "assistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.",
+   "date": "2026-08-17"
+  },
+  {
+   "text": "user: How do I clean a cast-iron pan?",
+   "date": "2026-08-23"
+  },
+  {
+   "text": "assistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.",
+   "date": "2026-08-23"
+  },
+  {
+   "text": "user: Draft a reminder to my team about the deadline on Thursday.",
+   "date": "2026-08-23"
+  },
+  {
+   "text": "assistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\"",
+   "date": "2026-08-23"
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

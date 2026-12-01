@@ -1,0 +1,36 @@
+graphiti p0 session  0   425.6s
+Error in generating LLM response: Unterminated string starting at: line 1 column 10426 (char 10425)
+graphiti p0 session  1  2635.6s
+graphiti p0 session  2   228.1s
+graphiti p0 session  3   618.8s
+graphiti p0 session  4   379.5s
+graphiti p0 session  5   216.3s
+graphiti p0 session  6   498.3s
+graphiti p0 session  7   509.0s
+Error in generating LLM response: Unterminated string starting at: line 1 column 12144 (char 12143)
+Error in generating LLM response: Expecting ',' delimiter: line 8 column 4069 (char 4243)
+graphiti p0 session  8  5872.4s
+graphiti p0 session  9   610.4s
+graphiti p0 session 10   397.2s
+graphiti p0 session 11   610.7s
+graphiti p0 session 12   590.9s
+graphiti p0 session 13  4527.5s
+graphiti p0 session 14   480.2s
+graphiti p0 session 15   653.5s
+graphiti p0 session 16   923.2s
+graphiti p0 session 17   557.6s
+graphiti p0 session 18   693.8s
+graphiti p0 session 19   428.9s
+graphiti p0 session 20   537.2s
+graphiti p0 session 21   445.1s
+graphiti p0 session 22  1107.7s
+graphiti p0 session 23   207.9s
+graphiti p0 session 24   298.0s
+graphiti p0 session 25   303.2s
+graphiti p0 session 26   301.5s
+graphiti p0 session 27   262.5s
+LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+graphiti p0 session 28   264.2s
+graphiti p0 session 29   297.1s
+graphiti p0 done: 104 items

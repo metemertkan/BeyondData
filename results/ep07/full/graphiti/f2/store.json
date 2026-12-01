@@ -1,0 +1,813 @@
+{
+ "items": [
+  {
+   "text": "user asked the assistant about a polite way to decline a meeting",
+   "kind": "edge",
+   "name": "ASKED_FOR_RECOMMENDATION",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided a two-line thank-you note to a neighbour who watered their plants: 'Thank you so much for looking after our plants. They look happier than when we left!'",
+   "kind": "edge",
+   "name": "PROVIDED",
+   "valid_at": "2026-07-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user shares information about being from Valencia and working as an accountant at Proseware",
+   "kind": "edge",
+   "name": "SHARES_INFORMATION",
+   "valid_at": "2026-03-02",
+   "invalid_at": "2026-06-24",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user requested the assistant to rephrase the sentence 'Send me the file by noon.'",
+   "kind": "edge",
+   "name": "REQUESTED_ACTION",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions a daughter named Nora.",
+   "kind": "edge",
+   "name": "MENTIONS",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied that neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each.",
+   "kind": "edge",
+   "name": "REPLIED_TO_QUESTION",
+   "valid_at": "2026-07-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied to user about turning notes into a tidy agenda.",
+   "kind": "edge",
+   "name": "REPLIED",
+   "valid_at": "2026-08-05",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user recommends a team-lunch idea that works for Kim",
+   "kind": "edge",
+   "name": "RECOMMENDS",
+   "valid_at": "2026-06-30",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions a partner named Idris.",
+   "kind": "edge",
+   "name": "MENTIONS",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks for good questions to ask at the end of an interview",
+   "kind": "edge",
+   "name": "ASKS",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for a checklist for packing a weekend bag.",
+   "kind": "edge",
+   "name": "ASKED",
+   "valid_at": "2026-06-12",
+   "invalid_at": "2026-06-24",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user mentioned an opening at Harborview",
+   "kind": "edge",
+   "name": "MENTIONED_OPENING",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant answered that the egg should be boiled for about six and a half minutes from boiling",
+   "kind": "edge",
+   "name": "ANSWERING",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user makes houseplants survive the summer heat by watering them early in the morning, moving them away from hot windows, and checking the soil before watering again.",
+   "kind": "edge",
+   "name": "SURVIVAL_TIPS",
+   "valid_at": "2026-06-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "These days I always order a iced americano instead of my old espresso.",
+   "kind": "edge",
+   "name": "SAID",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked the assistant about a simple way to start journaling",
+   "kind": "edge",
+   "name": "ASKED_FOR_RECOMMENDATION",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responded with Congratulations on the move! I hope the new place feels like home soon.",
+   "kind": "edge",
+   "name": "RESPONDED_TO",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user goes cycling three times a week",
+   "kind": "edge",
+   "name": "ENGAGES_IN",
+   "valid_at": "2026-03-26",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant for help drafting a status update",
+   "kind": "edge",
+   "name": "ASKED_FOR_HELP",
+   "valid_at": "2026-04-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks for a 20-minute stretching routine for after work.",
+   "kind": "edge",
+   "name": "ASKS_FOR",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied with a short walk, a glass of water, and one small task you can finish in 20 minutes.",
+   "kind": "edge",
+   "name": "REPLIED_WITH",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user suggests starting journaling by writing three lines each evening",
+   "kind": "edge",
+   "name": "SUGGESTS_STARTING",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user sold Seat Leon this week",
+   "kind": "edge",
+   "name": "SOLD",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responded that for short sprints, rest about two to three times as long as the sprint itself.",
+   "kind": "edge",
+   "name": "RESPONDED",
+   "valid_at": "2026-06-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is asking about how long to boil an egg for a soft yolk",
+   "kind": "edge",
+   "name": "ASKING_ABOUT",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responds with questions about success, challenges, and feedback",
+   "kind": "edge",
+   "name": "RESPONDS_WITH",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to give them three fun names for a team quiz.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user used to drive Seat Leon for weekend trips",
+   "kind": "edge",
+   "name": "USED_TO_DRIVE",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "lines involve recording a thing",
+   "kind": "edge",
+   "name": "INVOLVES_RECORDING",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user informed assistant that they moved from Valencia to Cork last weekend.",
+   "kind": "edge",
+   "name": "INFORMED_OF",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user suggests name for book club",
+   "kind": "edge",
+   "name": "suggest_name_for",
+   "valid_at": "2026-07-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provides a 20-minute stretching routine for after work.",
+   "kind": "edge",
+   "name": "PROVIDES",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is considering applying to Harborview",
+   "kind": "edge",
+   "name": "IS_APPLYING_TO",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has a daughter named Nora",
+   "kind": "edge",
+   "name": "HAS_CHILD",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user suggested the best way to learn keyboard shortcuts is to pick three you'd use daily, put them on a sticky note, and add one more each week.",
+   "kind": "edge",
+   "name": "SUGGESTED",
+   "valid_at": "2026-03-20",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Ha, a good switch!",
+   "kind": "edge",
+   "name": "RESPONDED_TO",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant suggests a build-your-own bowl bar for Kim",
+   "kind": "edge",
+   "name": "SUGGESTS",
+   "valid_at": "2026-06-30",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions being keto and having an allergy to penicillin",
+   "kind": "edge",
+   "name": "MENTIONS",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided the rephrased message: 'Could you send me the file by noon? Thanks a lot!'",
+   "kind": "edge",
+   "name": "PROVIDED_REPHRASED_MESSAGE",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks to make the sentence 'Due to the fact that the meeting has been delayed, we will start at a later time.' shorter.",
+   "kind": "edge",
+   "name": "ASKS_QUESTION",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks assistant what should I check before signing a phone contract?",
+   "kind": "edge",
+   "name": "ASK_ABOUT_PHONE_CONTRACT_DETAILS",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is attending a conference",
+   "kind": "edge",
+   "name": "ATTENDING",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responded to user's question about compound interest by explaining it means earning interest on interest.",
+   "kind": "edge",
+   "name": "RESPONDED_TO_QUESTION",
+   "valid_at": "2026-05-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "basil is kept in a glass",
+   "kind": "edge",
+   "name": "KEPT_IN",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user cleans cast-iron pan by rinsing with hot water, scrubbing with salt if needed, drying it on the hob, then rubbing in a little oil.",
+   "kind": "edge",
+   "name": "CLEANING_METHOD",
+   "valid_at": "2026-06-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user drives a Seat Leon",
+   "kind": "edge",
+   "name": "DRIVES",
+   "valid_at": "2026-03-26",
+   "invalid_at": "2026-05-25",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user is a marketing lead at Cobaltline",
+   "kind": "edge",
+   "name": "WORKS_AT",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks assistant help me plan a picnic menu for six people.",
+   "kind": "edge",
+   "name": "ASK_ABOUT_PICNIC_MENU",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions Nora turns 10 in June.",
+   "kind": "edge",
+   "name": "MENTIONS",
+   "valid_at": "2026-03-08",
+   "invalid_at": "2026-04-25",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "stir-fry includes vegetables.",
+   "kind": "edge",
+   "name": "INCLUDES",
+   "valid_at": "2026-08-23",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "lines involve recording a felt",
+   "kind": "edge",
+   "name": "INVOLVES_RECORDING",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for a good way to stay focused in the afternoon slump.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user speaks to assistant",
+   "kind": "edge",
+   "name": "SPEAKS_TO",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user notifies assistant that since this month I'm flexitarian, so please adjust any recipe ideas.",
+   "kind": "edge",
+   "name": "NOTIFY_OF_FLEXITARIAN_STATUS",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions needing party ideas for Nora's 10th birthday.",
+   "kind": "edge",
+   "name": "MENTIONS",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks how to get a red wine stain out of a cotton shirt.",
+   "kind": "edge",
+   "name": "ASKS_QUESTION",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user requested assistance to write a two-line thank-you note to a neighbour who watered their plants.",
+   "kind": "edge",
+   "name": "REQUESTED",
+   "valid_at": "2026-07-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to turn notes into a tidy agenda.",
+   "kind": "edge",
+   "name": "ASKED",
+   "valid_at": "2026-08-05",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provides sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.",
+   "kind": "edge",
+   "name": "PROVIDE_PICNIC_MENU_ITEMS",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user mentions planning to move to Seville",
+   "kind": "edge",
+   "name": "MENTIONS_PLANNING_TO_MOVE_TO",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked the assistant for a gentle way to say no to extra work",
+   "kind": "edge",
+   "name": "ASKED_FOR_ADVICE",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responded that the checklist includes clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.",
+   "kind": "edge",
+   "name": "RESPONDED",
+   "valid_at": "2026-06-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "stir-fry finishes with sauce.",
+   "kind": "edge",
+   "name": "FINISHES_WITH",
+   "valid_at": "2026-08-23",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responded with suggestions for a name for a book club.",
+   "kind": "edge",
+   "name": "RESPONDED_TO_QUESTION",
+   "valid_at": "2026-08-17",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provides total cost over the term, data allowance, roaming fees, and the cancellation terms.",
+   "kind": "edge",
+   "name": "PROVIDE_PHONE_CONTRACT_TIPS",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked the assistant how to keep basil fresh longer",
+   "kind": "edge",
+   "name": "ASKED_FOR_ADVICE",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked a question about suggesting a name for a book club.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-08-17",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user corrected the assistant about Nora's birthday being in July",
+   "kind": "edge",
+   "name": "CORRECTED_INFORMATION",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "lines involve recording a grateful",
+   "kind": "edge",
+   "name": "INVOLVES_RECORDING",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is suggested to have stir-fry for a quick weeknight dinner that doesn't need an oven.",
+   "kind": "edge",
+   "name": "SUGGESTED_DINNER",
+   "valid_at": "2026-08-23",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user corrected Nora's birthday from June to July",
+   "kind": "edge",
+   "name": "CORRECTED_BIRTHDAY",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked how many minutes should be rested between interval sprints.",
+   "kind": "edge",
+   "name": "ASKED",
+   "valid_at": "2026-06-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant shortens the sentence to 'The meeting is delayed, so we'll start later.'",
+   "kind": "edge",
+   "name": "PROVIDES_ANSWER",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provides the method to remove a red wine stain from a cotton shirt.",
+   "kind": "edge",
+   "name": "PROVIDES_ANSWER",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user suggests a 20-minute stretching routine for after work.",
+   "kind": "edge",
+   "name": "SUGGESTS",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to write a birthday message for a coworker they don't know well.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user shared that their go-to order is a espresso, and they've started learning Portuguese.",
+   "kind": "edge",
+   "name": "SHARED",
+   "valid_at": "2026-03-20",
+   "invalid_at": "2026-06-24",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user adopted Pepper",
+   "kind": "edge",
+   "name": "adopted",
+   "valid_at": "2026-07-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to explain compound interest in one paragraph.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-05-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responds to user",
+   "kind": "edge",
+   "name": "RESPONDS_TO",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "basil is kept with water",
+   "kind": "edge",
+   "name": "KEPT_WITH",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is in Helsinki",
+   "kind": "edge",
+   "name": "IS_IN",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user reports to Henrik",
+   "kind": "edge",
+   "name": "REPORTS_TO",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has manager Siobhan",
+   "kind": "edge",
+   "name": "HAS_MANAGER",
+   "valid_at": "2026-04-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "journaling: user suggests starting journaling by writing three lines each evening\nlines involve recording a thing\nlines involve recording a felt\nlines involve recording a grateful",
+   "kind": "node",
+   "name": "journaling"
+  },
+  {
+   "text": "glass: basil is kept in a glass",
+   "kind": "node",
+   "name": "glass"
+  },
+  {
+   "text": "user: User moved from Valencia to Cork last weekend. They adopted a dog called Pepper and suggested a team-lunch idea for vegetarian colleague Kim. They cleaned a cast-iron pan with hot water, salt, and oil. User also suggested names for book clubs and wrote a thank-you note to a neighbour who watered their plants.",
+   "kind": "node",
+   "name": "user"
+  },
+  {
+   "text": "Kim: user recommends a team-lunch idea that works for Kim\nassistant suggests a build-your-own bowl bar for Kim",
+   "kind": "node",
+   "name": "Kim"
+  },
+  {
+   "text": "vegetables: stir-fry includes vegetables.",
+   "kind": "node",
+   "name": "vegetables"
+  },
+  {
+   "text": "Seville: user mentions planning to move to Seville",
+   "kind": "node",
+   "name": "Seville"
+  },
+  {
+   "text": "basil: basil is kept in a glass\nbasil is kept with water",
+   "kind": "node",
+   "name": "basil"
+  },
+  {
+   "text": "felt: lines involve recording a felt",
+   "kind": "node",
+   "name": "felt"
+  },
+  {
+   "text": "Harborview: user is considering applying to Harborview\nuser mentioned an opening at Harborview",
+   "kind": "node",
+   "name": "Harborview"
+  },
+  {
+   "text": "thing: lines involve recording a thing",
+   "kind": "node",
+   "name": "thing"
+  },
+  {
+   "text": "grateful: lines involve recording a grateful",
+   "kind": "node",
+   "name": "grateful"
+  },
+  {
+   "text": "Pepper: user adopted Pepper",
+   "kind": "node",
+   "name": "Pepper"
+  },
+  {
+   "text": "Siobhan: user has manager Siobhan",
+   "kind": "node",
+   "name": "Siobhan"
+  },
+  {
+   "text": "Seat Leon: user drives a Seat Leon\nuser sold Seat Leon this week\nuser used to drive Seat Leon for weekend trips",
+   "kind": "node",
+   "name": "Seat Leon"
+  },
+  {
+   "text": "houseplants: user makes houseplants survive the summer heat by watering them early in the morning, moving them away from hot windows, and checking the soil before watering again.",
+   "kind": "node",
+   "name": "houseplants"
+  },
+  {
+   "text": "Henrik: user reports to Henrik",
+   "kind": "node",
+   "name": "Henrik"
+  },
+  {
+   "text": "assistant: Assistant explains compound interest, provides egg boiling time, suggests team quiz names, rephrases messages, gives focus tips, congratulates on moving to Cork, and responds to various user queries.\nuser requested assistance to write a two-line thank-you note to a neighbour who watered their plants.\nassistant provided a two-line thank-you note to a neighbour who watered their plants: 'Thank you so much for looking after our plants. They look happier than when we left!'\nassistant replied that neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each.\nuser asked assistant to turn notes into a tidy agenda.\nassistant replied to user about turning notes into a tidy agenda.\nuser asked a question about suggesting a name for a book club.\nassistant responded with suggestions for a name for a book club.",
+   "kind": "node",
+   "name": "assistant"
+  },
+  {
+   "text": "water: basil is kept with water",
+   "kind": "node",
+   "name": "water"
+  },
+  {
+   "text": "Cobaltline: user is a marketing lead at Cobaltline",
+   "kind": "node",
+   "name": "Cobaltline"
+  },
+  {
+   "text": "cast-iron pan: user cleans cast-iron pan by rinsing with hot water, scrubbing with salt if needed, drying it on the hob, then rubbing in a little oil.",
+   "kind": "node",
+   "name": "cast-iron pan"
+  },
+  {
+   "text": "Nora: user has a daughter named Nora\nuser corrected Nora's birthday from June to July",
+   "kind": "node",
+   "name": "Nora"
+  },
+  {
+   "text": "conference: user is attending a conference",
+   "kind": "node",
+   "name": "conference"
+  },
+  {
+   "text": "cycling: user goes cycling three times a week",
+   "kind": "node",
+   "name": "cycling"
+  },
+  {
+   "text": "sauce: stir-fry finishes with sauce.",
+   "kind": "node",
+   "name": "sauce"
+  },
+  {
+   "text": "Helsinki: user is in Helsinki",
+   "kind": "node",
+   "name": "Helsinki"
+  },
+  {
+   "text": "book club: user suggests name for book club",
+   "kind": "node",
+   "name": "book club"
+  },
+  {
+   "text": "stir-fry: stir-fry includes vegetables.\nstir-fry finishes with sauce.\nuser is suggested to have stir-fry for a quick weeknight dinner that doesn't need an oven.",
+   "kind": "node",
+   "name": "stir-fry"
+  }
+ ],
+ "s": 0.14,
+ "error": null
+}

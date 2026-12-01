@@ -1,0 +1,36 @@
+graphiti f1 session  0   681.5s
+graphiti f1 session  1   880.1s
+graphiti f1 session  2   665.7s
+graphiti f1 session  3   817.4s
+graphiti f1 session  4   471.2s
+graphiti f1 session  5   743.5s
+graphiti f1 session  6   561.3s
+graphiti f1 session  7  1138.4s
+graphiti f1 session  8   474.2s
+graphiti f1 session  9   486.6s
+graphiti f1 session 10   573.7s
+graphiti f1 session 11   442.5s
+graphiti f1 session 12   958.5s
+graphiti f1 session 13   787.9s
+graphiti f1 session 14  1434.8s
+graphiti f1 session 15   797.1s
+graphiti f1 session 16   644.9s
+graphiti f1 session 17   586.5s
+graphiti f1 session 18   555.2s
+graphiti f1 session 19   586.2s
+graphiti f1 session 20   584.6s
+LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [0, 1] (valid range: 0--1 for EXISTING FACTS)
+graphiti f1 session 21  1638.8s
+LLM returned invalid duplicate_facts idx values [2] (valid range: 0--1 for EXISTING FACTS)
+graphiti f1 session 22  1521.5s
+LLM returned invalid duplicate_facts idx values [10] (valid range: 0-9 for EXISTING FACTS)
+graphiti f1 session 23   989.6s
+graphiti f1 session 24  1235.4s
+graphiti f1 session 25   430.0s
+graphiti f1 session 26   599.3s
+graphiti f1 session 27   830.2s
+graphiti f1 session 28   674.0s
+LLM returned invalid duplicate_facts idx values [12] (valid range: 0-9 for EXISTING FACTS)
+graphiti f1 session 29   853.4s
+graphiti f1 done: 135 items

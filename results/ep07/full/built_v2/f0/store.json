@@ -1,0 +1,214 @@
+{
+ "items": [
+  {
+   "text": "home_city: Aarhus",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-03-02",
+   "to": "2026-06-12",
+   "current": false
+  },
+  {
+   "text": "home_city: Malmo",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-06-12",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "job_title: translator",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-03-02",
+   "to": "2026-05-31",
+   "current": false
+  },
+  {
+   "text": "job_title: product manager",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-05-31",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "employer: Fabrikam",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-03-02",
+   "to": "2026-05-31",
+   "current": false
+  },
+  {
+   "text": "employer: Driftwood",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-05-31",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "partner: Jonas",
+   "kind": "profile",
+   "key": "partner",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "children: Leo",
+   "kind": "profile",
+   "key": "children",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "child_birthday: July",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "diet: flexitarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-03-14",
+   "to": "2026-06-18",
+   "current": false
+  },
+  {
+   "text": "diet: vegan",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-06-18",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "allergies: shellfish",
+   "kind": "profile",
+   "key": "allergies",
+   "from": "2026-03-14",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "languages: Swedish",
+   "kind": "profile",
+   "key": "languages",
+   "from": "2026-03-20",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "usual_drink: macchiato",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-03-20",
+   "to": "2026-07-12",
+   "current": false
+  },
+  {
+   "text": "usual_drink: rooibos tea",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-07-12",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "car: Skoda Octavia",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-03-26",
+   "to": "2026-07-18",
+   "current": false
+  },
+  {
+   "text": "car: none (Skoda Octavia ended)",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-07-18",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "sport: bouldering",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-03-26",
+   "to": "2026-06-30",
+   "current": false
+  },
+  {
+   "text": "sport: rowing",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-06-30",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "manager: Beatriz",
+   "kind": "profile",
+   "key": "manager",
+   "from": "2026-04-01",
+   "to": "2026-05-31",
+   "current": false
+  },
+  {
+   "text": "manager: Aiko",
+   "kind": "profile",
+   "key": "manager",
+   "from": "2026-05-31",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "correction: Leo's birthday in February",
+   "kind": "profile",
+   "key": "correction",
+   "from": "2026-04-07",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "pets: cat",
+   "kind": "profile",
+   "key": "pets",
+   "from": "2026-07-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "considering: apply to Tailspin (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "considering: Bilbao (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Madrid (temporary, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "partner: someone_else (someone_else, about someone_else)",
+   "kind": "note"
+  },
+  {
+   "text": "diet: keto (current, about sam)",
+   "kind": "note"
+  },
+  {
+   "text": "sport: workouts (current, no change word, about user)",
+   "kind": "note"
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

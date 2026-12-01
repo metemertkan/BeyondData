@@ -1,0 +1,169 @@
+{
+ "items": [
+  {
+   "text": "# Memory",
+   "file": "./MEMORY.md"
+  },
+  {
+   "text": "# Focus Techniques",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 1. The Pomodoro Technique",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Work for 25 minutes, then take a 5-minute break. After four cycles, take a longer break of 15-30 minutes.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 2. Prioritize Tasks",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Focus on the most important task first. This helps you make progress and maintain focus.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 2. Time Blocking",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Allocate specific time slots for tasks throughout your day. This helps you stay focused and manage your time more effectively.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 3. The Two-Minute Rule",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "If a task takes less than two minutes to complete, do it immediately. This prevents small tasks from piling up and distracting you.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 4. Minimize Distractions",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Turn off notifications, close unnecessary tabs, and create a dedicated workspace to minimize distractions and help you stay focused.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 5. Take Short Walks",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Standing up and walking around can help refresh your mind and increase focus. Try taking a 5-10 minute walk every hour to stay energized and focused.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 6. Practice Mindfulness",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Spending a few minutes each day practicing mindfulness or meditation can help improve your focus and reduce stress.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 7. Use the 5-Second Rule",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Commit to a task within 5 seconds of deciding to do it. This helps overcome procrastination and keeps you focused on the task at hand.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 8. Break Tasks into Smaller Steps",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Breaking large tasks into smaller, manageable steps can make them less overwhelming and help you stay focused on the task at hand.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 9. Use a Focus Track",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Listening to instrumental music or white noise can help you stay focused and reduce distractions.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "## 10. Get Enough Sleep",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "Getting enough sleep is essential for maintaining focus and concentration throughout the day.",
+   "file": "./focus-techniques/focus-techniques.md"
+  },
+  {
+   "text": "I haven't gotten to know this person yet.",
+   "file": "./human.md"
+  },
+  {
+   "text": "I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them?",
+   "file": "./human.md"
+  },
+  {
+   "text": "As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./human.md"
+  },
+  {
+   "text": "```markdown",
+   "file": "./persona.md"
+  },
+  {
+   "text": "# persona",
+   "file": "./persona.md"
+  },
+  {
+   "text": "<description>Blank starter personality — awaiting user-provided personality prompt.</description>",
+   "file": "./persona.md"
+  },
+  {
+   "text": "This is a blank starter personality. You must ask the user to provide a personality prompt or preference.",
+   "file": "./persona.md"
+  },
+  {
+   "text": "```",
+   "file": "./persona.md"
+  },
+  {
+   "text": "# User Preference: Caffeine",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "## Preference",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "I always order an iced americano instead of my old espresso.",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "## Reason",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "The iced americano provides a refreshing and balanced caffeine boost without the bitterness of a traditional espresso.",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "## Last Updated",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "Sunday, November 29, 2026 at 01:24 PM UTC",
+   "file": "./user-preference/caffeine.md"
+  },
+  {
+   "text": "",
+   "file": "",
+   "kind": "meta",
+   "commits": "1",
+   "agent": "agent-local-614c89c0-2947-4900-ad15-c61150b9ee64"
+  }
+ ],
+ "s": 0.41,
+ "error": null
+}

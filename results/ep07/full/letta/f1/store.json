@@ -1,0 +1,309 @@
+{
+ "items": [
+  {
+   "text": "# Memory",
+   "file": "./MEMORY.md"
+  },
+  {
+   "text": "### Agenda",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Budget",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Review and finalize the Q4 budget forecast.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Allocate funds for upcoming projects and contingency reserves.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Ensure alignment with financial goals and constraints.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Hiring",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Finalize candidate shortlists for open roles.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Schedule and conduct final interviews.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Make offers and onboard new hires.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Offsite",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Plan and coordinate logistics for the offsite meeting.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Confirm venue, schedule, and agenda.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Prepare materials and presentations for discussions.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### AOB (Anything Otherwise Business)",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Discuss any additional topics or concerns.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Address questions or updates from team members.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Ensure all items are covered and action items are assigned.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "## Weekend Bag Checklist",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "### Essentials",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Clothing (light layers, comfortable shoes)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Toiletries (toothbrush, toothpaste, deodorant)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Electronics (charger, headphones, portable power bank)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Documents (ID, tickets, insurance documents)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "### Personal Items",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Snacks and water",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Books or entertainment (e-books, puzzle books)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Journal or notebook for reflections",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "### Miscellaneous",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Travel adapter (if needed)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Umbrella or raincoat",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] First aid kit",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Trash bags for recycling",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "### Optional",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Pet supplies (if traveling with a pet)",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Camera or portable tripod",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- [ ] Travel-sized cleaning supplies",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "### Notes",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- Consider the weather forecast for the destination.",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- Pack in a way that allows easy access to frequently used items.",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "- Label your bags to avoid mix-ups at the airport.",
+   "file": "./checklist.md"
+  },
+  {
+   "text": "# Picnic Menu for Six",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Appetizers",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Fresh fruit platter with cheese and nuts",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Vegetable skewers with hummus",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Main Course",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Grilled chicken with lemon herb marinade",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Quinoa salad with cherry tomatoes and avocado",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Drinks",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Iced tea",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Lemonade",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "-矿泉水 (Mineral water)",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Dessert",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Fresh berry tart",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Assorted cookies",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Additional Items",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Sandwiches (if needed)",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Chips and salsa",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Pita bread with tzatziki",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "## Notes",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Please ensure all food is prepped and chilled before the picnic.",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Bring a cooler to keep the food fresh.",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Consider dietary restrictions and allergies when preparing the menu.",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "- Include a variety of options to cater to different tastes and preferences.",
+   "file": "./food/picnic_menu.md"
+  },
+  {
+   "text": "I haven't gotten to know this person yet.",
+   "file": "./human.md"
+  },
+  {
+   "text": "I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them?",
+   "file": "./human.md"
+  },
+  {
+   "text": "As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./human.md"
+  },
+  {
+   "text": "## Journal",
+   "file": "./journal.md"
+  },
+  {
+   "text": "### 12/1/2026",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Time**: 07:34 AM UTC",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Date**: Tuesday, December 1, 2026",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Initial Entry**: Started journaling to track progress and thoughts.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Next Steps**: Continue to document key events, insights, and reflections regularly.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "This is a vegetarian-friendly personality. I'm not pescatarian anymore; I've gone vegetarian. I'm here to help with meal planning and other tasks while respecting your dietary preferences.",
+   "file": "./persona.md"
+  },
+  {
+   "text": "",
+   "file": "",
+   "kind": "meta",
+   "commits": "1",
+   "agent": "agent-local-36ab0d61-59c9-4b4f-8f0c-f029afa07e5e"
+  }
+ ],
+ "s": 0.9,
+ "error": null
+}

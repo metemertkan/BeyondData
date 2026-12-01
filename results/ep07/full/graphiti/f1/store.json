@@ -1,0 +1,966 @@
+{
+ "items": [
+  {
+   "text": "assistant replied that houseplants should be watered early in the morning, moved away from hot windows, and checked for soil before watering again.",
+   "kind": "edge",
+   "name": "REPLIED_TO_QUESTION",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Sanna provides guidance on how to draft a status update",
+   "kind": "edge",
+   "name": "PROVIDES",
+   "valid_at": "2026-04-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks assistant to turn the notes into a tidy agenda: budget, hiring, offsite, AOB",
+   "kind": "edge",
+   "name": "mentions",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user requests a 20-minute stretching routine for after work from assistant.",
+   "kind": "edge",
+   "name": "REQUEST",
+   "valid_at": "2026-05-31",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provides an agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business",
+   "kind": "edge",
+   "name": "provides",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant answers user what's a good way to stay focused in the afternoon slump",
+   "kind": "edge",
+   "name": "ANSWERS_QUESTION",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "An egg should be boiled for about six and a half minutes from boiling to achieve a soft yolk.",
+   "kind": "edge",
+   "name": "BOILING_TIME",
+   "valid_at": "2026-04-25",
+   "invalid_at": "2026-08-23",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "assistant answered that about six and a half minutes from boiling, then cool it in cold water.",
+   "kind": "edge",
+   "name": "ANSWERED",
+   "valid_at": "2026-08-23",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user moved from Ghent to Tallinn last weekend.",
+   "kind": "edge",
+   "name": "MOVED_FROM",
+   "valid_at": "2026-06-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant for a quick weeknight dinner that doesn't need an oven.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant what should be checked before signing a phone contract",
+   "kind": "edge",
+   "name": "asked_question",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user sold Volvo V60",
+   "kind": "edge",
+   "name": "SOLD",
+   "valid_at": "2026-06-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "checklist includes clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication",
+   "kind": "edge",
+   "name": "INCLUDES",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant for a polite way to decline a meeting they don't need to attend.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user's go-to order is a cappuccino",
+   "kind": "edge",
+   "name": "ORDER",
+   "valid_at": "2026-03-20",
+   "invalid_at": "2026-05-31",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "basil is kept in a glass of water on the counter, like flowers.",
+   "kind": "edge",
+   "name": "KEPT_IN",
+   "valid_at": "2026-07-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided the answer 'You could try yoga. It's great for strength and a nice change of routine.' to user's question about overcoming boredom with workouts.",
+   "kind": "edge",
+   "name": "PROVIDED_ANSWER",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user rejects extra work with a gentle way to say no.",
+   "kind": "edge",
+   "name": "REJECTS",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Milo's birthday month was corrected from September to May.",
+   "kind": "edge",
+   "name": "CORRECTED_BIRTHDAY_MONTH",
+   "valid_at": "2026-04-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "checklist contains items for weekend bag",
+   "kind": "edge",
+   "name": "CONTAINS_ITEMS_FOR",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user works at Evergreen Labs",
+   "kind": "edge",
+   "name": "WORKS_AT",
+   "valid_at": "2026-05-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided a picnic menu for six people: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water",
+   "kind": "edge",
+   "name": "PROVIDED_ANSWER",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant adjusted suggestions based on the user's update to vegetarian meal planning.",
+   "kind": "edge",
+   "name": "ADJUSTED_SUGGESTIONS",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has started learning Italian",
+   "kind": "edge",
+   "name": "LEARNING",
+   "valid_at": "2026-03-20",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for tips for a long train journey.",
+   "kind": "edge",
+   "name": "ASKED_FOR_TIPS",
+   "valid_at": "2026-08-17",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for the best way to learn keyboard shortcuts.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-07-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user issued a reminder to their team about the deadline on Thursday.",
+   "kind": "edge",
+   "name": "ISSUED_REMINDER",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant suggested trying a cooperative game for a relaxed night, or an engine-building game if they like competition.",
+   "kind": "edge",
+   "name": "REPLIED_TO_QUESTION",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user is car-free now",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-06-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided tips for a long train journey: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.",
+   "kind": "edge",
+   "name": "PROVIDED_TIPS",
+   "valid_at": "2026-08-17",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied to user's question about a quick weeknight dinner that doesn't need an oven, suggesting a stir-fry.",
+   "kind": "edge",
+   "name": "REPLIED_TO_QUESTION",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant answers user what are some good questions to ask at the end of an interview",
+   "kind": "edge",
+   "name": "ANSWERS_QUESTION",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user requests help writing a two-line thank-you note to a neighbour who watered their plants from assistant.",
+   "kind": "edge",
+   "name": "REQUEST",
+   "valid_at": "2026-05-31",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant responds to user by saying they will keep the food suggestions in mind",
+   "kind": "edge",
+   "name": "responds_to",
+   "valid_at": "2026-03-14",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided a friendly reminder: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\".",
+   "kind": "edge",
+   "name": "PROVIDED",
+   "valid_at": "2026-07-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks assistant what's a good way to stay focused in the afternoon slump",
+   "kind": "edge",
+   "name": "ASKS_QUESTION",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has a manager named Sanna",
+   "kind": "edge",
+   "name": "REPORTS_TO",
+   "valid_at": "2026-04-01",
+   "invalid_at": "2026-05-07",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user mentions that they are pescatarian and allergic to latex",
+   "kind": "edge",
+   "name": "mentions",
+   "valid_at": "2026-03-14",
+   "invalid_at": "2026-05-13",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user started participating in cycling.",
+   "kind": "edge",
+   "name": "started_participating_in",
+   "valid_at": "2026-07-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user reports to Farah",
+   "kind": "edge",
+   "name": "REPORTS_TO",
+   "valid_at": "2026-05-07",
+   "invalid_at": "2026-06-18",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user uses a downloaded show for a long train journey.",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user discusses switching from cappuccino to chai latte with assistant.",
+   "kind": "edge",
+   "name": "DISCUSS",
+   "valid_at": "2026-05-31",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user cleans a cast-iron pan by rinsing with hot water, scrubbing with salt if needed, drying it on the hob, then rubbing in a little oil",
+   "kind": "edge",
+   "name": "CLEANING_METHOD",
+   "valid_at": "2026-03-20",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user uses a power bank for a long train journey.",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant for ideas on overcoming boredom with workouts.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant answered that trim the stems and keep it in a glass of water on the counter, like flowers",
+   "kind": "edge",
+   "name": "received_answer",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks Sanna for help drafting a status update",
+   "kind": "edge",
+   "name": "REQUESTS",
+   "valid_at": "2026-04-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "basil is treated with dish soap and a little white vinegar before washing.",
+   "kind": "edge",
+   "name": "TREATED_WITH",
+   "valid_at": "2026-07-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked how to clean a cast-iron pan.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-07-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to shorten the sentence 'Due to the fact that the meeting has been delayed, we will start at a later time.'",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant for a gentle way to say no to extra work.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-07-30",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied that to clean a cast-iron pan, rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.",
+   "kind": "edge",
+   "name": "REPLIED_WITH_ANSWER",
+   "valid_at": "2026-07-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for a team-lunch idea that works for Taylor, who is vegan.",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-07-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided the answer 'Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.' to user's question about politely declining a meeting.",
+   "kind": "edge",
+   "name": "PROVIDED_ANSWER",
+   "valid_at": "2026-04-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user writes birthday message for coworker",
+   "kind": "edge",
+   "name": "writes_birthday_message_for",
+   "valid_at": "2026-04-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked about making houseplants survive the summer heat.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asks assistant what are some good questions to ask at the end of an interview",
+   "kind": "edge",
+   "name": "ASKS_QUESTION",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user uses a layer for a long train journey.",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user considers applying to Adatum",
+   "kind": "edge",
+   "name": "considers_applying_to",
+   "valid_at": "2026-04-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant to help plan a picnic menu for six people",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant how many minutes should be rested between interval sprints.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked how to get a red wine stain out of a cotton shirt",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-06-30",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked the difference between affect and effect",
+   "kind": "edge",
+   "name": "asked_question",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user sends file to assistant by noon",
+   "kind": "edge",
+   "name": "SEND_FILE_TO",
+   "valid_at": "2026-03-26",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user daydreams about living in Utrecht",
+   "kind": "edge",
+   "name": "daydreams_about_living_in",
+   "valid_at": "2026-04-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided a way to stay focused in the afternoon slump: Try a short walk, a glass of water, and one small task you can finish in 20 minutes",
+   "kind": "edge",
+   "name": "PROVIDED_ANSWER",
+   "valid_at": "2026-08-11",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Sanna is the manager of the user",
+   "kind": "edge",
+   "name": "MANAGES",
+   "valid_at": "2026-04-01",
+   "invalid_at": "2026-05-07",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user informed assistant that they are in Budapest this week for a conference and will return home on Friday.",
+   "kind": "edge",
+   "name": "NOTIFIED_OF_TRAVEL_PLAN",
+   "valid_at": "2026-06-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked how to keep basil fresh longer",
+   "kind": "edge",
+   "name": "asked_question",
+   "valid_at": "2026-04-07",
+   "invalid_at": "2026-07-12",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "assistant replied with the birthday message: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"",
+   "kind": "edge",
+   "name": "REPLIED_WITH_ANSWER",
+   "valid_at": "2026-07-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user updated meal planning to no longer be pescatarian and has gone vegetarian.",
+   "kind": "edge",
+   "name": "NOTIFIED_UPDATE",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant recommended picking three daily-used keyboard shortcuts, putting them on a sticky note, and adding one more each week.",
+   "kind": "edge",
+   "name": "RECOMMENDED",
+   "valid_at": "2026-07-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user uses Volvo V60 for day trips",
+   "kind": "edge",
+   "name": "USES_FOR",
+   "valid_at": "2026-03-26",
+   "invalid_at": "2026-06-18",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user asked about phone contract.",
+   "kind": "edge",
+   "name": "asked_about",
+   "valid_at": "2026-07-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has child named Milo",
+   "kind": "edge",
+   "name": "has_child",
+   "valid_at": "2026-03-08",
+   "invalid_at": "2026-04-25",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "assistant recommended a build-your-own bowl bar as a team-lunch idea that works for Taylor, who is vegan.",
+   "kind": "edge",
+   "name": "RECOMMENDED",
+   "valid_at": "2026-07-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user speaks to assistant",
+   "kind": "edge",
+   "name": "SPEAKS_TO",
+   "valid_at": "2026-03-02",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "red wine stain affects cotton shirt",
+   "kind": "edge",
+   "name": "AFFECTS",
+   "valid_at": "2026-05-01",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant answered that 'affect' is usually the verb (to influence); 'effect' is usually the noun (the result)",
+   "kind": "edge",
+   "name": "received_answer",
+   "valid_at": "2026-04-07",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant replied to user's question about resting between interval sprints, suggesting rest about two to three times as long as the sprint itself.",
+   "kind": "edge",
+   "name": "REPLIED_TO_QUESTION",
+   "valid_at": "2026-05-19",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked assistant what's a simple way to start journaling",
+   "kind": "edge",
+   "name": "ASKED_FOR",
+   "valid_at": "2026-06-24",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user will have birthday for Milo in September",
+   "kind": "edge",
+   "name": "will_have_birthday",
+   "valid_at": "2026-03-08",
+   "invalid_at": "2026-04-25",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user asked for a checklist for packing a weekend bag.",
+   "kind": "edge",
+   "name": "ASKED_FOR_CHECKLIST",
+   "valid_at": "2026-08-17",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user uses headphones for a long train journey.",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for a board game suggestion for four adults who like strategy.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-05-13",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user has partner named Sofia",
+   "kind": "edge",
+   "name": "has_partner",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Milo has parent named user",
+   "kind": "edge",
+   "name": "has_parent",
+   "valid_at": "2026-03-08",
+   "invalid_at": "2026-04-25",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "assistant answered user about what should be checked before signing a phone contract",
+   "kind": "edge",
+   "name": "answered_question",
+   "valid_at": "2026-03-08",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked how long should I boil an egg for a soft yolk.",
+   "kind": "edge",
+   "name": "ASKED",
+   "valid_at": "2026-08-23",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user moved from Ghent to Tallinn last weekend.",
+   "kind": "edge",
+   "name": "MOVED_TO",
+   "valid_at": "2026-06-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked to write a birthday message for a coworker they don't know well.",
+   "kind": "edge",
+   "name": "ASKED_QUESTION",
+   "valid_at": "2026-07-18",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant provided the answer 'The meeting is delayed, so we'll start later.' to user's request to shorten the sentence 'Due to the fact that the meeting has been delayed, we will start at a later time.'",
+   "kind": "edge",
+   "name": "PROVIDED_ANSWER",
+   "valid_at": "2026-04-13",
+   "invalid_at": "2026-06-18",
+   "expired_at": "2026-11-30"
+  },
+  {
+   "text": "user uses a dog leash for Pixel.",
+   "kind": "edge",
+   "name": "USES",
+   "valid_at": "2026-05-25",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "assistant recommends trimming the stems and keeping basil in a glass of water on the counter, like flowers.",
+   "kind": "edge",
+   "name": "RECOMMENDS_METHOD_TO_PRESERVE",
+   "valid_at": "2026-07-12",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "user asked for advice on journaling.",
+   "kind": "edge",
+   "name": "asked_for_advice_on",
+   "valid_at": "2026-07-06",
+   "invalid_at": "",
+   "expired_at": ""
+  },
+  {
+   "text": "Adatum: user considers applying to Adatum",
+   "kind": "node",
+   "name": "Adatum"
+  },
+  {
+   "text": "phone contract: user asked about phone contract.",
+   "kind": "node",
+   "name": "phone contract"
+  },
+  {
+   "text": "glass: basil is kept in a glass of water on the counter, like flowers.",
+   "kind": "node",
+   "name": "glass"
+  },
+  {
+   "text": "cancellation terms: User asked to check cancellation terms before signing a phone contract.",
+   "kind": "node",
+   "name": "cancellation terms"
+  },
+  {
+   "text": "journaling: user asked for advice on journaling.",
+   "kind": "node",
+   "name": "journaling"
+  },
+  {
+   "text": "Evergreen Labs: user works at Evergreen Labs",
+   "kind": "node",
+   "name": "Evergreen Labs"
+  },
+  {
+   "text": "Utrecht: user daydreams about living in Utrecht",
+   "kind": "node",
+   "name": "Utrecht"
+  },
+  {
+   "text": "dog leash: user uses a dog leash for Pixel.",
+   "kind": "node",
+   "name": "dog leash"
+  },
+  {
+   "text": "coworker: user writes birthday message for coworker",
+   "kind": "node",
+   "name": "coworker"
+  },
+  {
+   "text": "assistant: Assistant provides practical advice on various topics including meal planning, journaling, stain removal, and team activities. Assistant advises on cleaning cast-iron pans, writing birthday messages, and planning team lunches. Assistant recommends learning keyboard shortcuts by selecting daily-used ones and adding more weekly. Assistant also offers a gentle way to decline extra work and sends friendly reminders about deadlines.\nuser asked for tips for a long train journey.\nassistant provided tips for a long train journey: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.\nuser asked for a checklist for packing a weekend bag.\nuser asked how long should I boil an egg for a soft yolk.\nassistant answered that about six and a half minutes from boiling, then cool it in cold water.",
+   "kind": "node",
+   "name": "assistant"
+  },
+  {
+   "text": "swimming: User quit swimming and took up cycling instead.",
+   "kind": "node",
+   "name": "swimming"
+  },
+  {
+   "text": "water: basil is treated with dish soap and a little white vinegar before washing.",
+   "kind": "node",
+   "name": "water"
+  },
+  {
+   "text": "headphones: user uses headphones for a long train journey.",
+   "kind": "node",
+   "name": "headphones"
+  },
+  {
+   "text": "user: User moved from Ghent to Tallinn last weekend, is car-free now, and uses cycling instead of swimming. User asked for team-lunch ideas, picnic menu planning, journaling tips, red wine stain removal, cast-iron pan cleaning, birthday message writing, and phone contract advice. User is vegetarian, allergic to latex, and has a child named Milo with a birthday in May. User is in Budapest for a conference, returned home on Friday, and issued a deadline reminder to their team.\nuser asked assistant for a gentle way to say no to extra work.\nassistant provided a picnic menu for six people: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water\nassistant provided a way to stay focused in the afternoon slump: Try a short walk, a glass of water, and one small task you can finish in 20 minutes\nuser asked for tips for a long train journey.\nassistant provided tips for a long train journey: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.\nuser asked for a checklist for packing a weekend bag.\nuser asked how long should I boil an egg for a soft yolk.\nassistant answered that about six and a half minutes from boiling, then cool it in cold water.",
+   "kind": "node",
+   "name": "user"
+  },
+  {
+   "text": "cappuccino: user's go-to order is a cappuccino",
+   "kind": "node",
+   "name": "cappuccino"
+  },
+  {
+   "text": "Pixel: Pixel is a dog adopted by the user. The user is seeking advice on the first weeks of ownership, including keeping routines simple, providing a quiet space, and being patient.",
+   "kind": "node",
+   "name": "Pixel"
+  },
+  {
+   "text": "cast-iron pan: user cleans a cast-iron pan by rinsing with hot water, scrubbing with salt if needed, drying it on the hob, then rubbing in a little oil",
+   "kind": "node",
+   "name": "cast-iron pan"
+  },
+  {
+   "text": "Tallinn: user moved from Ghent to Tallinn last weekend.",
+   "kind": "node",
+   "name": "Tallinn"
+  },
+  {
+   "text": "car: user is car-free now",
+   "kind": "node",
+   "name": "car"
+  },
+  {
+   "text": "cotton shirt: red wine stain affects cotton shirt",
+   "kind": "node",
+   "name": "cotton shirt"
+  },
+  {
+   "text": "checklist: checklist contains items for weekend bag\nchecklist includes clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication",
+   "kind": "node",
+   "name": "checklist"
+  },
+  {
+   "text": "roaming fees: User asked to check roaming fees before signing a phone contract.",
+   "kind": "node",
+   "name": "roaming fees"
+  },
+  {
+   "text": "layer: user uses a layer for a long train journey.",
+   "kind": "node",
+   "name": "layer"
+  },
+  {
+   "text": "total cost over the term: User asked to check total cost over the term before signing a phone contract.",
+   "kind": "node",
+   "name": "total cost over the term"
+  },
+  {
+   "text": "Volvo V60: user uses Volvo V60 for day trips\nuser sold Volvo V60",
+   "kind": "node",
+   "name": "Volvo V60"
+  },
+  {
+   "text": "extra work: user rejects extra work with a gentle way to say no.",
+   "kind": "node",
+   "name": "extra work"
+  },
+  {
+   "text": "downloaded show: user uses a downloaded show for a long train journey.",
+   "kind": "node",
+   "name": "downloaded show"
+  },
+  {
+   "text": "weekend bag: checklist contains items for weekend bag\nchecklist includes clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication",
+   "kind": "node",
+   "name": "weekend bag"
+  },
+  {
+   "text": "Sofia: user has partner named Sofia",
+   "kind": "node",
+   "name": "Sofia"
+  },
+  {
+   "text": "red wine stain: red wine stain affects cotton shirt",
+   "kind": "node",
+   "name": "red wine stain"
+  },
+  {
+   "text": "power bank: user uses a power bank for a long train journey.",
+   "kind": "node",
+   "name": "power bank"
+  },
+  {
+   "text": "Italian: user has started learning Italian",
+   "kind": "node",
+   "name": "Italian"
+  },
+  {
+   "text": "Milo: user has child named Milo\nMilo has parent named user\nuser will have birthday for Milo in September\nMilo's birthday month was corrected from September to May.",
+   "kind": "node",
+   "name": "Milo"
+  },
+  {
+   "text": "egg: An egg should be boiled for about six and a half minutes from boiling to achieve a soft yolk.",
+   "kind": "node",
+   "name": "egg"
+  },
+  {
+   "text": "basil: assistant recommends trimming the stems and keeping basil in a glass of water on the counter, like flowers.\nbasil is kept in a glass of water on the counter, like flowers.\nbasil is treated with dish soap and a little white vinegar before washing.",
+   "kind": "node",
+   "name": "basil"
+  },
+  {
+   "text": "cycling: user started participating in cycling.",
+   "kind": "node",
+   "name": "cycling"
+  },
+  {
+   "text": "Sanna: user has a manager named Sanna\nSanna is the manager of the user\nuser asks Sanna for help drafting a status update\nSanna provides guidance on how to draft a status update",
+   "kind": "node",
+   "name": "Sanna"
+  },
+  {
+   "text": "data allowance: User asked to check data allowance before signing a phone contract.",
+   "kind": "node",
+   "name": "data allowance"
+  },
+  {
+   "text": "Ghent: user moved from Ghent to Tallinn last weekend.",
+   "kind": "node",
+   "name": "Ghent"
+  },
+  {
+   "text": "Farah: user reports to Farah",
+   "kind": "node",
+   "name": "Farah"
+  }
+ ],
+ "s": 0.26,
+ "error": null
+}

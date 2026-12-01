@@ -1,0 +1,3557 @@
+{
+ "items": [
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each."
+  },
+  {
+   "text": "text_87dc8d78997a369cf587125f81a9a331:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_87dc8d78997a369cf587125f81a9a331"
+  },
+  {
+   "text": "place: porto\norganization: juniper works\noccupation: journalist\nactivity: stretching routine\nexercise: neck rolls, shoulder circles, hamstring stretch, hip flexor lunge, childs pose\nThe user is based in Porto.\nThe user works as a journalist at Juniper Works.\nNeck Rolls is part of the stretching routine.\nShoulder Circles is part of the stretching routine.\nHamstring Stretch is part of the stretching routine.\nHip Flexor Lunge is part of the stretching routine.\nChild's Pose is part of the stretching routine.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "place: porto\norganization: juniper works\noccupation: journalist\nactivity: stretching routine\nexercise: neck rolls, shoulder circles, hamstring stretch, hip flexor lunge, childs pose\nThe user is based in Porto.\nThe user works as a journalist at Juniper Works.\nNeck Rolls is part of the stretching routine.\nShoulder Circles is part of the stretching routine.\nHamstring Stretch is part of the stretching routine.\nHip Flexor Lunge is part of the stretching routine.\nChild's Pose is part of the stretching routine."
+  },
+  {
+   "text": "porto: A city in Portugal",
+   "kind": "node",
+   "type": "Entity",
+   "name": "porto"
+  },
+  {
+   "text": "place: place",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "place"
+  },
+  {
+   "text": "juniper works: An organization",
+   "kind": "node",
+   "type": "Entity",
+   "name": "juniper works"
+  },
+  {
+   "text": "organization: organization",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "organization"
+  },
+  {
+   "text": "journalist: A profession involving the collection, writing, and publication of news.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "journalist"
+  },
+  {
+   "text": "occupation: occupation",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "occupation"
+  },
+  {
+   "text": "stretching routine: A set of exercises designed to improve flexibility and reduce muscle tension.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "stretching routine"
+  },
+  {
+   "text": "activity: activity",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "activity"
+  },
+  {
+   "text": "neck rolls: A stretching exercise that involves rotating the head in a circular motion to relieve tension in the neck.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "neck rolls"
+  },
+  {
+   "text": "exercise: exercise",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "exercise"
+  },
+  {
+   "text": "shoulder circles: A stretching exercise that involves moving the shoulders in a circular motion to relieve tension in the shoulder area.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "shoulder circles"
+  },
+  {
+   "text": "hamstring stretch: A stretching exercise that targets the hamstring muscles in the back of the legs.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "hamstring stretch"
+  },
+  {
+   "text": "hip flexor lunge: A stretching exercise that targets the hip flexor muscles and involves a lunge position.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "hip flexor lunge"
+  },
+  {
+   "text": "childs pose: A yoga pose that stretches the hips, thighs, and ankles while promoting relaxation.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "childs pose"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with."
+  },
+  {
+   "text": "text_68035335d4aa59b33db78465eabcd320:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_68035335d4aa59b33db78465eabcd320"
+  },
+  {
+   "text": "person: mateo, lina\ntimestamp: october, 7\nwork: cotton shirt\nMateo has child Lina\nLina turns in October\nLina turns 7\ncotton shirt needs party ideas for October:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "person: mateo, lina\ntimestamp: october, 7\nwork: cotton shirt\nMateo has child Lina\nLina turns in October\nLina turns 7\ncotton shirt needs party ideas for October"
+  },
+  {
+   "text": "mateo: Mateo",
+   "kind": "node",
+   "type": "Entity",
+   "name": "mateo"
+  },
+  {
+   "text": "person: person",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "person"
+  },
+  {
+   "text": "lina: A person whose birthday was initially thought to be in October but is actually in November.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "lina"
+  },
+  {
+   "text": "october: The month initially thought to be the month of Lina's birthday.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "october"
+  },
+  {
+   "text": "timestamp: timestamp",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "timestamp"
+  },
+  {
+   "text": "7: 7",
+   "kind": "node",
+   "type": "Entity",
+   "name": "7"
+  },
+  {
+   "text": "cotton shirt: A type of fabric commonly used for shirts.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "cotton shirt"
+  },
+  {
+   "text": "work: work",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "work"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil."
+  },
+  {
+   "text": "text_e083a467beb325d8ab483fe783067cc1:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_e083a467beb325d8ab483fe783067cc1"
+  },
+  {
+   "text": "person: vegan\nsubstance: penicillin, hot water, salt\nobject: cast-iron pan\naction: dry on the hob, rub in a little oil\nThe person is allergic to penicillin.\nThe cast-iron pan is rinsed with hot water.\nThe cast-iron pan is scrubbed with salt if needed.\nThe cast-iron pan is dried on the hob.\nThe cast-iron pan is rubbed with a little oil.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "person: vegan\nsubstance: penicillin, hot water, salt\nobject: cast-iron pan\naction: dry on the hob, rub in a little oil\nThe person is allergic to penicillin.\nThe cast-iron pan is rinsed with hot water.\nThe cast-iron pan is scrubbed with salt if needed.\nThe cast-iron pan is dried on the hob.\nThe cast-iron pan is rubbed with a little oil."
+  },
+  {
+   "text": "vegan: A person following a vegan diet.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "vegan"
+  },
+  {
+   "text": "penicillin: An antibiotic to which the person is allergic.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "penicillin"
+  },
+  {
+   "text": "substance: substance",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "substance"
+  },
+  {
+   "text": "cast-iron pan: A type of cooking pan made from cast iron, known for its durability and heat retention.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "cast-iron pan"
+  },
+  {
+   "text": "object: object",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "object"
+  },
+  {
+   "text": "hot water: Water at a high temperature.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "hot water"
+  },
+  {
+   "text": "salt: A mineral composed of sodium chloride, commonly used as a seasoning or abrasive.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "salt"
+  },
+  {
+   "text": "dry on the hob: The action of drying a pan on the hob.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "dry on the hob"
+  },
+  {
+   "text": "action: action",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "action"
+  },
+  {
+   "text": "rub in a little oil: The action of rubbing a small amount of oil into a pan.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "rub in a little oil"
+  },
+  {
+   "text": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?"
+  },
+  {
+   "text": "text_e919ea2adefc4a163fc8c933ffc0b68b:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_e919ea2adefc4a163fc8c933ffc0b68b"
+  },
+  {
+   "text": "activity: learning greek\nhabit: cappuccino order\nconcept: team quiz names\nLearning Greek is related to the concept of team quiz names\nThe cappuccino order is related to the concept of team quiz names:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "activity: learning greek\nhabit: cappuccino order\nconcept: team quiz names\nLearning Greek is related to the concept of team quiz names\nThe cappuccino order is related to the concept of team quiz names"
+  },
+  {
+   "text": "learning greek: The activity of learning the Greek language",
+   "kind": "node",
+   "type": "Entity",
+   "name": "learning greek"
+  },
+  {
+   "text": "team quiz names: Conceptual idea for fun names for a team quiz",
+   "kind": "node",
+   "type": "Entity",
+   "name": "team quiz names"
+  },
+  {
+   "text": "concept: concept",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "concept"
+  },
+  {
+   "text": "cappuccino order: The usual coffee-shop order of a cappuccino",
+   "kind": "node",
+   "type": "Entity",
+   "name": "cappuccino order"
+  },
+  {
+   "text": "habit: habit",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "habit"
+  },
+  {
+   "text": "user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine."
+  },
+  {
+   "text": "text_9e84a1ad8b4e9443ce377eb2c89c5787:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_9e84a1ad8b4e9443ce377eb2c89c5787"
+  },
+  {
+   "text": "vehicle: skoda octavia\nactivity: running\nThe Skoda Octavia is used for weekend trips, while running is done three times a week.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "vehicle: skoda octavia\nactivity: running\nThe Skoda Octavia is used for weekend trips, while running is done three times a week."
+  },
+  {
+   "text": "skoda octavia: A car model sold by the company.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "skoda octavia"
+  },
+  {
+   "text": "vehicle: vehicle",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "vehicle"
+  },
+  {
+   "text": "running: An activity done three times a week",
+   "kind": "node",
+   "type": "Entity",
+   "name": "running"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business."
+  },
+  {
+   "text": "text_fe3f1bdd700c19767b10a6999965fdd5:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_fe3f1bdd700c19767b10a6999965fdd5"
+  },
+  {
+   "text": "person: priya\nwork: budget, hiring, offsite, aob\nPriya wants a short status update on budget\nPriya wants a short status update on hiring\nPriya wants a short status update on offsite\nPriya wants a short status update on AOB:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "person: priya\nwork: budget, hiring, offsite, aob\nPriya wants a short status update on budget\nPriya wants a short status update on hiring\nPriya wants a short status update on offsite\nPriya wants a short status update on AOB"
+  },
+  {
+   "text": "priya: Manager",
+   "kind": "node",
+   "type": "Entity",
+   "name": "priya"
+  },
+  {
+   "text": "budget: budget",
+   "kind": "node",
+   "type": "Entity",
+   "name": "budget"
+  },
+  {
+   "text": "hiring: hiring",
+   "kind": "node",
+   "type": "Entity",
+   "name": "hiring"
+  },
+  {
+   "text": "offsite: Offsite",
+   "kind": "node",
+   "type": "Entity",
+   "name": "offsite"
+  },
+  {
+   "text": "aob: AOB",
+   "kind": "node",
+   "type": "Entity",
+   "name": "aob"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\""
+  },
+  {
+   "text": "text_c0dc26429f951ceb8396874d99610007:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_c0dc26429f951ceb8396874d99610007"
+  },
+  {
+   "text": "concept: success_definition, team_challenges, feedback_mechanisms\nSuccess is defined as achieving the goals set after six months\nThe team's biggest challenge is overcoming internal coordination issues\nFeedback is given through regular one-on-one meetings and peer reviews:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "concept: success_definition, team_challenges, feedback_mechanisms\nSuccess is defined as achieving the goals set after six months\nThe team's biggest challenge is overcoming internal coordination issues\nFeedback is given through regular one-on-one meetings and peer reviews"
+  },
+  {
+   "text": "success_definition: Definition of success after six months",
+   "kind": "node",
+   "type": "Entity",
+   "name": "success_definition"
+  },
+  {
+   "text": "team_challenges: Team's biggest challenge",
+   "kind": "node",
+   "type": "Entity",
+   "name": "team_challenges"
+  },
+  {
+   "text": "feedback_mechanisms: How feedback is given",
+   "kind": "node",
+   "type": "Entity",
+   "name": "feedback_mechanisms"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms."
+  },
+  {
+   "text": "text_de15a19ab0421e5f6975e7b2ee3cf7e9:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_de15a19ab0421e5f6975e7b2ee3cf7e9"
+  },
+  {
+   "text": "person: lina\ntimestamp: november, october\nLina celebrates her birthday in November.\nLina was initially thought to celebrate her birthday in October.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "person: lina\ntimestamp: november, october\nLina celebrates her birthday in November.\nLina was initially thought to celebrate her birthday in October."
+  },
+  {
+   "text": "november: The month in which Lina's birthday occurs.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "november"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\""
+  },
+  {
+   "text": "text_c5ffe40423f868909b2bda1b9c7395a7:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_c5ffe40423f868909b2bda1b9c7395a7"
+  },
+  {
+   "text": "organization: ironleaf\nperson: user\nThe user is considering applying to Ironleaf but is unsure if they will.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "organization: ironleaf\nperson: user\nThe user is considering applying to Ironleaf but is unsure if they will."
+  },
+  {
+   "text": "ironleaf: An organization that has an opening",
+   "kind": "node",
+   "type": "Entity",
+   "name": "ironleaf"
+  },
+  {
+   "text": "user: The person who moved",
+   "kind": "node",
+   "type": "Entity",
+   "name": "user"
+  },
+  {
+   "text": "user: Sometimes I daydream about living in Malmo. Not a real plan, just a nice thought.\nassistant: It's fun to imagine! No rush on big decisions.\nuser: Make this sentence shorter: 'Due to the fact that we are running late, we will start at a later time.'\nassistant: \"We're running late, so we'll start later.\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Sometimes I daydream about living in Malmo. Not a real plan, just a nice thought.\nassistant: It's fun to imagine! No rush on big decisions.\nuser: Make this sentence shorter: 'Due to the fact that we are running late, we will start at a later time.'\nassistant: \"We're running late, so we'll start later.\""
+  },
+  {
+   "text": "text_0b7f7df3e997295b90d78089766ff5c4:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_0b7f7df3e997295b90d78089766ff5c4"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers."
+  },
+  {
+   "text": "text_4b6c98e13e7e11961b090e1547e37685:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_4b6c98e13e7e11961b090e1547e37685"
+  },
+  {
+   "text": "action: trim the stems, keep in a glass of water\nlocation: counter\nplant: basil\nBasil requires trimming the stems to stay fresh.\nBasil requires being kept in a glass of water to stay fresh.\nKeeping basil in a glass of water is located at the counter.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "action: trim the stems, keep in a glass of water\nlocation: counter\nplant: basil\nBasil requires trimming the stems to stay fresh.\nBasil requires being kept in a glass of water to stay fresh.\nKeeping basil in a glass of water is located at the counter."
+  },
+  {
+   "text": "trim the stems: The action of trimming the stems of the basil.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "trim the stems"
+  },
+  {
+   "text": "keep in a glass of water: The action of keeping basil in a glass of water.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "keep in a glass of water"
+  },
+  {
+   "text": "counter: The location where the basil is placed.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "counter"
+  },
+  {
+   "text": "location: location",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "location"
+  },
+  {
+   "text": "basil: The herb basil.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "basil"
+  },
+  {
+   "text": "plant: plant",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "plant"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication."
+  },
+  {
+   "text": "text_06cfcfc5c0228598559429bc1bcdc853:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_06cfcfc5c0228598559429bc1bcdc853"
+  },
+  {
+   "text": "organization: juniper works, vanarsdel\nperson: dmitri, i\nposition: marketing lead\nrelationship: reporting to, left\ntimestamp: as of this week\naction: rest\nactivity: interval sprints, short sprints, sprint, packing a weekend bag\nunit: minutes\nduration: two to three times as long as the sprint itself\nitem: clothes for two days, toiletries, chargers, a book, a reusable bottle, any medication\nI left Juniper Works\nI am reporting to Dmitri at VanArsdel\nI work at VanArsdel\nI report to Dmitri\nRest between interval sprints is two to three times as long as the sprint itself\nRest between short sprints is two to three times as long as the sprint itself\nThe duration of a sprint is two to three times as long as the sprint itself\nClothes for two days are included in packing a weekend bag\nToiletries are included in packing a weekend bag\nChargers are included in packing a weekend bag\nA book is included in packing a weekend bag\nA reusable bottle is included in packing a weekend bag\nAny medication is included in packing a weekend bag:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "organization: juniper works, vanarsdel\nperson: dmitri, i\nposition: marketing lead\nrelationship: reporting to, left\ntimestamp: as of this week\naction: rest\nactivity: interval sprints, short sprints, sprint, packing a weekend bag\nunit: minutes\nduration: two to three times as long as the sprint itself\nitem: clothes for two days, toiletries, chargers, a book, a reusable bottle, any medication\nI left Juniper Works\nI am reporting to Dmitri at VanArsdel\nI work at VanArsdel\nI report to Dmitri\nRest between interval sprints is two to three times as long as the sprint itself\nRest between short sprints is two to three times as long as the sprint itself\nThe duration of a sprint is two to three times as long as the sprint itself\nClothes for two days are included in packing a weekend bag\nToiletries are included in packing a weekend bag\nChargers are included in packing a weekend bag\nA book is included in packing a weekend bag\nA reusable bottle is included in packing a weekend bag\nAny medication is included in packing a weekend bag"
+  },
+  {
+   "text": "vanarsdel: An organization",
+   "kind": "node",
+   "type": "Entity",
+   "name": "vanarsdel"
+  },
+  {
+   "text": "dmitri: A person",
+   "kind": "node",
+   "type": "Entity",
+   "name": "dmitri"
+  },
+  {
+   "text": "marketing lead: A position",
+   "kind": "node",
+   "type": "Entity",
+   "name": "marketing lead"
+  },
+  {
+   "text": "position: position",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "position"
+  },
+  {
+   "text": "reporting to: A relationship",
+   "kind": "node",
+   "type": "Entity",
+   "name": "reporting to"
+  },
+  {
+   "text": "relationship: relationship",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "relationship"
+  },
+  {
+   "text": "i: A person",
+   "kind": "node",
+   "type": "Entity",
+   "name": "i"
+  },
+  {
+   "text": "left: A relationship",
+   "kind": "node",
+   "type": "Entity",
+   "name": "left"
+  },
+  {
+   "text": "as of this week: A point in time",
+   "kind": "node",
+   "type": "Entity",
+   "name": "as of this week"
+  },
+  {
+   "text": "rest: An action",
+   "kind": "node",
+   "type": "Entity",
+   "name": "rest"
+  },
+  {
+   "text": "interval sprints: An activity",
+   "kind": "node",
+   "type": "Entity",
+   "name": "interval sprints"
+  },
+  {
+   "text": "minutes: A unit of time",
+   "kind": "node",
+   "type": "Entity",
+   "name": "minutes"
+  },
+  {
+   "text": "unit: unit",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "unit"
+  },
+  {
+   "text": "short sprints: An activity",
+   "kind": "node",
+   "type": "Entity",
+   "name": "short sprints"
+  },
+  {
+   "text": "sprint: An activity",
+   "kind": "node",
+   "type": "Entity",
+   "name": "sprint"
+  },
+  {
+   "text": "two to three times as long as the sprint itself: A duration",
+   "kind": "node",
+   "type": "Entity",
+   "name": "two to three times as long as the sprint itself"
+  },
+  {
+   "text": "duration: duration",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "duration"
+  },
+  {
+   "text": "packing a weekend bag: An activity",
+   "kind": "node",
+   "type": "Entity",
+   "name": "packing a weekend bag"
+  },
+  {
+   "text": "clothes for two days: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "clothes for two days"
+  },
+  {
+   "text": "item: item",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "item"
+  },
+  {
+   "text": "toiletries: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "toiletries"
+  },
+  {
+   "text": "chargers: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "chargers"
+  },
+  {
+   "text": "a book: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "a book"
+  },
+  {
+   "text": "a reusable bottle: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "a reusable bottle"
+  },
+  {
+   "text": "any medication: An item",
+   "kind": "node",
+   "type": "Entity",
+   "name": "any medication"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time."
+  },
+  {
+   "text": "text_c8ae7dc193f32a3b4aae2903edc3782a:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_c8ae7dc193f32a3b4aae2903edc3782a"
+  },
+  {
+   "text": "concept: affect, effect, compound interest\nAffect is the action of influencing, while Effect is the result of an action.\nCompound Interest relies on the concept of Affect to influence the growth of capital.\nCompound Interest produces an Effect by increasing the balance through accumulated interest.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "concept: affect, effect, compound interest\nAffect is the action of influencing, while Effect is the result of an action.\nCompound Interest relies on the concept of Affect to influence the growth of capital.\nCompound Interest produces an Effect by increasing the balance through accumulated interest."
+  },
+  {
+   "text": "affect: The action or process of influencing or producing a change in something.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "affect"
+  },
+  {
+   "text": "effect: The result or outcome of an action, influence, or cause.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "effect"
+  },
+  {
+   "text": "compound interest: A financial concept where interest is calculated on the initial principal and also on the accumulated interest of previous periods.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "compound interest"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning."
+  },
+  {
+   "text": "text_bbfd1d21387d2e24fb614d4d0589ef70:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_bbfd1d21387d2e24fb614d4d0589ef70"
+  },
+  {
+   "text": "action: write three lines each evening, bring snacks\nconcept: one thing that happened, one thing you felt, one thing youre grateful for\nobject: charged power bank, headphones, layer for the air conditioning\nmedia: downloaded show\nThe action of writing three lines each evening includes describing one thing that happened.\nThe action of writing three lines each evening includes describing one thing you felt.\nThe action of writing three lines each evening includes expressing gratitude for one thing.\nBringing snacks complements having a charged power bank for a long train journey.\nBringing snacks complements having headphones for entertainment during a long train journey.\nBringing snacks complements having a downloaded show for entertainment during a long train journey.\nBringing snacks complements having a layer for the air conditioning to stay comfortable during a long train journey.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "action: write three lines each evening, bring snacks\nconcept: one thing that happened, one thing you felt, one thing youre grateful for\nobject: charged power bank, headphones, layer for the air conditioning\nmedia: downloaded show\nThe action of writing three lines each evening includes describing one thing that happened.\nThe action of writing three lines each evening includes describing one thing you felt.\nThe action of writing three lines each evening includes expressing gratitude for one thing.\nBringing snacks complements having a charged power bank for a long train journey.\nBringing snacks complements having headphones for entertainment during a long train journey.\nBringing snacks complements having a downloaded show for entertainment during a long train journey.\nBringing snacks complements having a layer for the air conditioning to stay comfortable during a long train journey."
+  },
+  {
+   "text": "write three lines each evening: A simple way to start journaling by writing three lines each evening.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "write three lines each evening"
+  },
+  {
+   "text": "one thing that happened: A line in the journal describing an event that occurred.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "one thing that happened"
+  },
+  {
+   "text": "one thing you felt: A line in the journal describing an emotion or feeling experienced.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "one thing you felt"
+  },
+  {
+   "text": "one thing youre grateful for: A line in the journal expressing gratitude for something.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "one thing youre grateful for"
+  },
+  {
+   "text": "bring snacks: A tip for a long train journey by bringing snacks.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "bring snacks"
+  },
+  {
+   "text": "charged power bank: A charged power bank to keep electronic devices powered during a long train journey.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "charged power bank"
+  },
+  {
+   "text": "headphones: Headphones to enjoy music or podcasts during a long train journey.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "headphones"
+  },
+  {
+   "text": "downloaded show: A downloaded show to watch during a long train journey.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "downloaded show"
+  },
+  {
+   "text": "media: media",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "media"
+  },
+  {
+   "text": "layer for the air conditioning: A layer to wear for comfort in the air-conditioned environment of a train.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "layer for the air conditioning"
+  },
+  {
+   "text": "user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\""
+  },
+  {
+   "text": "text_25519022f67495ccfc2d36fbd03596a9:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_25519022f67495ccfc2d36fbd03596a9"
+  },
+  {
+   "text": "text: id like to help, but im at capacity this week. could we look at it next week, or, friendly reminder: our deadline is thursday. shout if anything is blocking you s\nThe first message is a gentle way to say no to extra work, while the second is a draft reminder to the team about the deadline on Thursday.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "text: id like to help, but im at capacity this week. could we look at it next week, or, friendly reminder: our deadline is thursday. shout if anything is blocking you s\nThe first message is a gentle way to say no to extra work, while the second is a draft reminder to the team about the deadline on Thursday."
+  },
+  {
+   "text": "id like to help, but im at capacity this week. could we look at it next week, or decide what to drop?: A gentle way to say no to extra work.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "id like to help, but im at capacity this week. could we look at it next week, or decide what to drop?"
+  },
+  {
+   "text": "text: text",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "text"
+  },
+  {
+   "text": "friendly reminder: our deadline is thursday. shout if anything is blocking you so we can sort it early.: A draft reminder to the team about the deadline on Thursday.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "friendly reminder: our deadline is thursday. shout if anything is blocking you so we can sort it early."
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce."
+  },
+  {
+   "text": "text_c6d5e71ad77189b2b2755373197430b6:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_c6d5e71ad77189b2b2755373197430b6"
+  },
+  {
+   "text": "work: between the lines, chapter and verse, quick weeknight dinner, stir-fry\nanimal: tofu\nStir-fry is a Quick weeknight dinner:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "work: between the lines, chapter and verse, quick weeknight dinner, stir-fry\nanimal: tofu\nStir-fry is a Quick weeknight dinner"
+  },
+  {
+   "text": "between the lines: A name for a book club",
+   "kind": "node",
+   "type": "Entity",
+   "name": "between the lines"
+  },
+  {
+   "text": "chapter and verse: A name for a book club",
+   "kind": "node",
+   "type": "Entity",
+   "name": "chapter and verse"
+  },
+  {
+   "text": "tofu: A cat adopted by the user",
+   "kind": "node",
+   "type": "Entity",
+   "name": "tofu"
+  },
+  {
+   "text": "animal: animal",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "animal"
+  },
+  {
+   "text": "quick weeknight dinner: A meal that does not need an oven",
+   "kind": "node",
+   "type": "Entity",
+   "name": "quick weeknight dinner"
+  },
+  {
+   "text": "stir-fry: A quick weeknight dinner that does not need an oven",
+   "kind": "node",
+   "type": "Entity",
+   "name": "stir-fry"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition."
+  },
+  {
+   "text": "text_bb7570687f5ea046f431b76dbd57a1dc:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_bb7570687f5ea046f431b76dbd57a1dc"
+  },
+  {
+   "text": "food: soft yolk, egg\naction: boiling\nsubstance: cold water\nmeasurement: cooking time\nduration: six and a half minutes\nAn egg requires boiling to achieve a soft yolk.\nBoiling takes six and a half minutes to achieve a soft yolk.\nAn egg is cooled in cold water after boiling.\nA soft yolk is cooled in cold water.\nAn egg results in a soft yolk when boiled for six and a half minutes.\nThe cooking time for a soft yolk is six and a half minutes.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "food: soft yolk, egg\naction: boiling\nsubstance: cold water\nmeasurement: cooking time\nduration: six and a half minutes\nAn egg requires boiling to achieve a soft yolk.\nBoiling takes six and a half minutes to achieve a soft yolk.\nAn egg is cooled in cold water after boiling.\nA soft yolk is cooled in cold water.\nAn egg results in a soft yolk when boiled for six and a half minutes.\nThe cooking time for a soft yolk is six and a half minutes."
+  },
+  {
+   "text": "soft yolk: The yolk of an egg that is cooked for a short time, resulting in a runny texture.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "soft yolk"
+  },
+  {
+   "text": "food: food",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "food"
+  },
+  {
+   "text": "cold water: Water at a temperature below room temperature.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "cold water"
+  },
+  {
+   "text": "boiling: The process of cooking food by submerging it in boiling water.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "boiling"
+  },
+  {
+   "text": "six and a half minutes: A time period of six minutes and thirty seconds.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "six and a half minutes"
+  },
+  {
+   "text": "egg: A nutrient-rich food item that can be prepared in various ways.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "egg"
+  },
+  {
+   "text": "cooking time: The duration required to cook a food item to the desired level of doneness.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "cooking time"
+  },
+  {
+   "text": "measurement: measurement",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "measurement"
+  },
+  {
+   "text": "user: Help me plan a picnic menu for six people.\nassistant: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.\nuser: How do I make my houseplants survive the summer heat?\nassistant: Water early in the morning, move them away from hot windows, and check the soil before watering again.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Help me plan a picnic menu for six people.\nassistant: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.\nuser: How do I make my houseplants survive the summer heat?\nassistant: Water early in the morning, move them away from hot windows, and check the soil before watering again."
+  },
+  {
+   "text": "text_6dbdd13aae19c5785a2ae5726cb86abd:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_6dbdd13aae19c5785a2ae5726cb86abd"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon."
+  },
+  {
+   "text": "text_98e3754bbcc3aec33d39ec631bee53d4:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_98e3754bbcc3aec33d39ec631bee53d4"
+  },
+  {
+   "text": "place: porto, graz\nperson: user\nThe user left Porto\nThe user arrived at Graz:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "place: porto, graz\nperson: user\nThe user left Porto\nThe user arrived at Graz"
+  },
+  {
+   "text": "graz: A city in Austria",
+   "kind": "node",
+   "type": "Entity",
+   "name": "graz"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes."
+  },
+  {
+   "text": "text_3e1fa171f8dc2ea0f3394dcb44a275fa:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_3e1fa171f8dc2ea0f3394dcb44a275fa"
+  },
+  {
+   "text": "message: heads-up\ndiet: vegetarian\ntopic: recipe ideas\naction: stay focused, glass of water\ncondition: afternoon slump\nactivity: short walk\ntask: small task\nduration: 20 minutes\nHeads-up mentions vegetarian.\nHeads-up adjusts recipe ideas.\nStay focused occurs during afternoon slump.\nStay focused suggests short walk.\nStay focused suggests glass of water.\nStay focused suggests small task.\nSmall task takes 20 minutes.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "message: heads-up\ndiet: vegetarian\ntopic: recipe ideas\naction: stay focused, glass of water\ncondition: afternoon slump\nactivity: short walk\ntask: small task\nduration: 20 minutes\nHeads-up mentions vegetarian.\nHeads-up adjusts recipe ideas.\nStay focused occurs during afternoon slump.\nStay focused suggests short walk.\nStay focused suggests glass of water.\nStay focused suggests small task.\nSmall task takes 20 minutes."
+  },
+  {
+   "text": "heads-up: A notification indicating a change in dietary preference.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "heads-up"
+  },
+  {
+   "text": "message: message",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "message"
+  },
+  {
+   "text": "vegetarian: A diet that excludes meat.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "vegetarian"
+  },
+  {
+   "text": "diet: diet",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "diet"
+  },
+  {
+   "text": "recipe ideas: Suggestions for preparing food.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "recipe ideas"
+  },
+  {
+   "text": "topic: topic",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "topic"
+  },
+  {
+   "text": "stay focused: Maintaining concentration during the afternoon slump.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "stay focused"
+  },
+  {
+   "text": "afternoon slump: A period of reduced energy and focus in the afternoon.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "afternoon slump"
+  },
+  {
+   "text": "condition: condition",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "condition"
+  },
+  {
+   "text": "short walk: A brief physical activity to refresh mental focus.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "short walk"
+  },
+  {
+   "text": "glass of water: Drinking water to rehydrate and refresh.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "glass of water"
+  },
+  {
+   "text": "small task: A minor task that can be completed quickly.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "small task"
+  },
+  {
+   "text": "task: task",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "task"
+  },
+  {
+   "text": "20 minutes: A time frame of twenty minutes.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "20 minutes"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil."
+  },
+  {
+   "text": "text_9e595fd95cf939649c06e14c9a8bb194:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_9e595fd95cf939649c06e14c9a8bb194"
+  },
+  {
+   "text": "activity: row\naction: clean, rinse, scrub, dry\nobject: cast-iron pan\nmaterial: salt, oil\nsurface: hob\nClean applies to Cast-Iron Pan.\nRinse applies to Cast-Iron Pan.\nScrub applies to Cast-Iron Pan.\nSalt is used with Scrub.\nDry applies to Cast-Iron Pan.\nDry is done on Hob.\nOil applies to Cast-Iron Pan.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "activity: row\naction: clean, rinse, scrub, dry\nobject: cast-iron pan\nmaterial: salt, oil\nsurface: hob\nClean applies to Cast-Iron Pan.\nRinse applies to Cast-Iron Pan.\nScrub applies to Cast-Iron Pan.\nSalt is used with Scrub.\nDry applies to Cast-Iron Pan.\nDry is done on Hob.\nOil applies to Cast-Iron Pan."
+  },
+  {
+   "text": "row: An activity involving the use of a rowing machine or boat, great for strength training and changing workout routines.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "row"
+  },
+  {
+   "text": "clean: The act of removing dirt or impurities, often used in the context of cleaning a cast-iron pan.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "clean"
+  },
+  {
+   "text": "rinse: To wash something with water to remove dirt or impurities.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "rinse"
+  },
+  {
+   "text": "scrub: To clean something by rubbing it with a brush or abrasive material to remove dirt or stains.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "scrub"
+  },
+  {
+   "text": "material: material",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "material"
+  },
+  {
+   "text": "dry: To remove moisture from something, often through the use of heat or air.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "dry"
+  },
+  {
+   "text": "hob: A flat, smooth surface, typically used in the context of drying a cast-iron pan.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "hob"
+  },
+  {
+   "text": "surface: surface",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "surface"
+  },
+  {
+   "text": "oil: A viscous liquid derived from plants or animals, used for lubrication or seasoning.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "oil"
+  },
+  {
+   "text": "user: I'm in Prague this week for a conference. Back home on Friday.\nassistant: Enjoy the conference, and safe travels home!\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: I'm in Prague this week for a conference. Back home on Friday.\nassistant: Enjoy the conference, and safe travels home!\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication."
+  },
+  {
+   "text": "text_f5b08bb065097be1832e97e3d3bbb539:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_f5b08bb065097be1832e97e3d3bbb539"
+  },
+  {
+   "text": "user: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.\nuser: These days I always order a chai latte instead of my old cappuccino.\nassistant: Ha, a good switch!:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.\nuser: These days I always order a chai latte instead of my old cappuccino.\nassistant: Ha, a good switch!"
+  },
+  {
+   "text": "text_a303df17a186a9a15f02f72ea407e7d5:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_a303df17a186a9a15f02f72ea407e7d5"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business."
+  },
+  {
+   "text": "text_1cfecd3a629e73297b9c212ece3a7621:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_1cfecd3a629e73297b9c212ece3a7621"
+  },
+  {
+   "text": "work: budget, hiring, offsites, aob\nbudget is part of agenda\nhiring is part of agenda\noffsites is part of agenda\nAOB is part of agenda:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "work: budget, hiring, offsites, aob\nbudget is part of agenda\nhiring is part of agenda\noffsites is part of agenda\nAOB is part of agenda"
+  },
+  {
+   "text": "offsites: offsites",
+   "kind": "node",
+   "type": "Entity",
+   "name": "offsites"
+  },
+  {
+   "text": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week."
+  },
+  {
+   "text": "text_44d5f7bcdbbb35dbf6b73cdeb45c59e4:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_44d5f7bcdbbb35dbf6b73cdeb45c59e4"
+  },
+  {
+   "text": "product: skoda octavia\nstate: car-free\ntool: sticky note\nSelling the Skoda Octavia leads to a car-free lifestyle.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "product: skoda octavia\nstate: car-free\ntool: sticky note\nSelling the Skoda Octavia leads to a car-free lifestyle."
+  },
+  {
+   "text": "product: product",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "product"
+  },
+  {
+   "text": "car-free: A state of not owning a car.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "car-free"
+  },
+  {
+   "text": "state: state",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "state"
+  },
+  {
+   "text": "sticky note: A tool used to remind oneself of keyboard shortcuts.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "sticky note"
+  },
+  {
+   "text": "tool: tool",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "tool"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce."
+  },
+  {
+   "text": "text_8ae0adc93b2c05b8723aca560a0bb142:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_8ae0adc93b2c05b8723aca560a0bb142"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for."
+  },
+  {
+   "text": "text_7fc58ae444da5b1775a78f88ffe9427a:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_7fc58ae444da5b1775a78f88ffe9427a"
+  },
+  {
+   "text": "person: morgan\nwork: team-lunch-idea, build-your-own-bowl-bar, journaling, simple-way-to-start-journaling, write-three-lines-each-evening\nMorgan is related to team-lunch-idea\nteam-lunch-idea is an instance of build-your-own-bowl-bar\njournaling is related to simple-way-to-start-journaling\nsimple-way-to-start-journaling is an instance of write-three-lines-each-evening:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "person: morgan\nwork: team-lunch-idea, build-your-own-bowl-bar, journaling, simple-way-to-start-journaling, write-three-lines-each-evening\nMorgan is related to team-lunch-idea\nteam-lunch-idea is an instance of build-your-own-bowl-bar\njournaling is related to simple-way-to-start-journaling\nsimple-way-to-start-journaling is an instance of write-three-lines-each-evening"
+  },
+  {
+   "text": "morgan: A colleague who is pescatarian",
+   "kind": "node",
+   "type": "Entity",
+   "name": "morgan"
+  },
+  {
+   "text": "team-lunch-idea: A team lunch idea that works for Morgan",
+   "kind": "node",
+   "type": "Entity",
+   "name": "team-lunch-idea"
+  },
+  {
+   "text": "build-your-own-bowl-bar: A build-your-own bowl bar",
+   "kind": "node",
+   "type": "Entity",
+   "name": "build-your-own-bowl-bar"
+  },
+  {
+   "text": "journaling: The act of journaling",
+   "kind": "node",
+   "type": "Entity",
+   "name": "journaling"
+  },
+  {
+   "text": "simple-way-to-start-journaling: A simple way to start journaling",
+   "kind": "node",
+   "type": "Entity",
+   "name": "simple-way-to-start-journaling"
+  },
+  {
+   "text": "write-three-lines-each-evening: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for",
+   "kind": "node",
+   "type": "Entity",
+   "name": "write-three-lines-each-evening"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\""
+  },
+  {
+   "text": "text_0821739df7ff4ad1be424430cd500d58:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_0821739df7ff4ad1be424430cd500d58"
+  },
+  {
+   "text": "request: send me the file by noon., could you send me the file by noon?\nexpression: thanks a lot!\nobject: file\ntimestamp: noon\nRequests the sending of a file.\nThe file is to be sent by noon.\nA response of gratitude to the request.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "request: send me the file by noon., could you send me the file by noon?\nexpression: thanks a lot!\nobject: file\ntimestamp: noon\nRequests the sending of a file.\nThe file is to be sent by noon.\nA response of gratitude to the request."
+  },
+  {
+   "text": "send me the file by noon.: A request for a file to be sent by noon.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "send me the file by noon."
+  },
+  {
+   "text": "request: request",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "request"
+  },
+  {
+   "text": "file: A document or data file.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "file"
+  },
+  {
+   "text": "noon: The time of day when the file is to be sent.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "noon"
+  },
+  {
+   "text": "could you send me the file by noon?: A polite request for a file to be sent by noon.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "could you send me the file by noon?"
+  },
+  {
+   "text": "thanks a lot!: An expression of gratitude.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "thanks a lot!"
+  },
+  {
+   "text": "expression: expression",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "expression"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes.:",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes."
+  },
+  {
+   "text": "text_3200e9ce2e7b8f555431c67b29c05b76:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_3200e9ce2e7b8f555431c67b29c05b76"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\":",
+   "kind": "node",
+   "type": "DocumentChunk",
+   "name": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\""
+  },
+  {
+   "text": "text_3f8c6641d92fda78fe39efc1558fa42b:",
+   "kind": "node",
+   "type": "TextDocument",
+   "name": "text_3f8c6641d92fda78fe39efc1558fa42b"
+  },
+  {
+   "text": "problem: red wine stain\nmaterial: cotton shirt\naction: blot, rinse, wash\nresource: cold water\nproduct: dish soap, white vinegar\nThe red wine stain affects the cotton shirt.\nThe red wine stain requires blotting to remove.\nThe red wine stain requires rinsing with cold water.\nThe red wine stain requires treatment with dish soap.\nThe red wine stain requires treatment with white vinegar.\nThe red wine stain requires washing after treatment.:",
+   "kind": "node",
+   "type": "TextSummary",
+   "name": "problem: red wine stain\nmaterial: cotton shirt\naction: blot, rinse, wash\nresource: cold water\nproduct: dish soap, white vinegar\nThe red wine stain affects the cotton shirt.\nThe red wine stain requires blotting to remove.\nThe red wine stain requires rinsing with cold water.\nThe red wine stain requires treatment with dish soap.\nThe red wine stain requires treatment with white vinegar.\nThe red wine stain requires washing after treatment."
+  },
+  {
+   "text": "red wine stain: A stain caused by red wine on a cotton shirt.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "red wine stain"
+  },
+  {
+   "text": "problem: problem",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "problem"
+  },
+  {
+   "text": "blot: To press a cloth or paper against a stain to remove it.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "blot"
+  },
+  {
+   "text": "dish soap: A cleaning agent used for washing dishes.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "dish soap"
+  },
+  {
+   "text": "white vinegar: A clear, sour liquid used for cleaning and preserving.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "white vinegar"
+  },
+  {
+   "text": "wash: To clean something by rubbing it with water and soap.",
+   "kind": "node",
+   "type": "Entity",
+   "name": "wash"
+  },
+  {
+   "text": "resource: resource",
+   "kind": "node",
+   "type": "EntityType",
+   "name": "resource"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. is_part_of text_87dc8d78997a369cf587125f81a9a331",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains porto",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains juniper works",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains journalist",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains stretching routine",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains neck rolls",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains shoulder circles",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains hamstring stretch",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains hip flexor lunge",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each. contains childs pose",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "place: porto\norganization: juniper works\noccupation: journalist\nactivity: stretching routine\nexercise: neck rolls, shoulder circles, hamstring stretch, hip flexor lunge, childs pose\nThe user is based in Porto.\nThe user works as a journalist at Juniper Works.\nNeck Rolls is part of the stretching routine.\nShoulder Circles is part of the stretching routine.\nHamstring Stretch is part of the stretching routine.\nHip Flexor Lunge is part of the stretching routine.\nChild's Pose is part of the stretching routine. made_from user: Hey, a bit about me first: Porto is home, and I work as a journalist at Juniper Works.\nassistant: Nice to meet you! I'm happy to help with anything, big or small.\nuser: Suggest a 20-minute stretching routine for after work.\nassistant: Neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose: about four minutes each.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "porto is_a place",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "porto located_in juniper works",
+   "kind": "edge",
+   "relation": "located_in"
+  },
+  {
+   "text": "juniper works is_a organization",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "juniper works employs journalist",
+   "kind": "edge",
+   "relation": "employs"
+  },
+  {
+   "text": "journalist is_a occupation",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stretching routine is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stretching routine includes neck rolls",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "stretching routine includes shoulder circles",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "stretching routine includes hamstring stretch",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "stretching routine includes hip flexor lunge",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "stretching routine includes childs pose",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "neck rolls is_a exercise",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "shoulder circles is_a exercise",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "hamstring stretch is_a exercise",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "hip flexor lunge is_a exercise",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "childs pose is_a exercise",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. is_part_of text_68035335d4aa59b33db78465eabcd320",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. contains mateo",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. contains lina",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. contains october",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. contains 7",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with. contains cotton shirt",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "person: mateo, lina\ntimestamp: october, 7\nwork: cotton shirt\nMateo has child Lina\nLina turns in October\nLina turns 7\ncotton shirt needs party ideas for October made_from user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: My partner Mateo and I have a daughter, Lina. Lina turns 7 in October, so I'll need party ideas.\nassistant: Lovely! Birthday party planning is one of my favourite things to help with.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "mateo is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "mateo has_child lina",
+   "kind": "edge",
+   "relation": "has_child"
+  },
+  {
+   "text": "lina is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "lina turns october",
+   "kind": "edge",
+   "relation": "turns"
+  },
+  {
+   "text": "lina turns 7",
+   "kind": "edge",
+   "relation": "turns"
+  },
+  {
+   "text": "lina celebrates_birthday_at november",
+   "kind": "edge",
+   "relation": "celebrates_birthday_at"
+  },
+  {
+   "text": "lina initially_thought_to_celebrate_birthday_at october",
+   "kind": "edge",
+   "relation": "initially_thought_to_celebrate_birthday_at"
+  },
+  {
+   "text": "october is_a timestamp",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "7 is_a timestamp",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cotton shirt is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cotton shirt party_ideas october",
+   "kind": "edge",
+   "relation": "party_ideas"
+  },
+  {
+   "text": "cotton shirt is_a material",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. is_part_of text_e083a467beb325d8ab483fe783067cc1",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains vegan",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains penicillin",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains cast-iron pan",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains hot water",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains salt",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains dry on the hob",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains rub in a little oil",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "person: vegan\nsubstance: penicillin, hot water, salt\nobject: cast-iron pan\naction: dry on the hob, rub in a little oil\nThe person is allergic to penicillin.\nThe cast-iron pan is rinsed with hot water.\nThe cast-iron pan is scrubbed with salt if needed.\nThe cast-iron pan is dried on the hob.\nThe cast-iron pan is rubbed with a little oil. made_from user: For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\nassistant: Thanks, I'll keep that in mind for any food suggestions.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "vegan is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "vegan allergic_to penicillin",
+   "kind": "edge",
+   "relation": "allergic_to"
+  },
+  {
+   "text": "penicillin is_a substance",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cast-iron pan is_a object",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cast-iron pan rinsed_with hot water",
+   "kind": "edge",
+   "relation": "rinsed_with"
+  },
+  {
+   "text": "cast-iron pan scrubbed_with salt",
+   "kind": "edge",
+   "relation": "scrubbed_with"
+  },
+  {
+   "text": "cast-iron pan dried_by dry on the hob",
+   "kind": "edge",
+   "relation": "dried_by"
+  },
+  {
+   "text": "cast-iron pan oiled_with rub in a little oil",
+   "kind": "edge",
+   "relation": "oiled_with"
+  },
+  {
+   "text": "hot water is_a substance",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "salt is_a substance",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "salt is_a material",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "salt used_with scrub",
+   "kind": "edge",
+   "relation": "used_with"
+  },
+  {
+   "text": "dry on the hob is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "rub in a little oil is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"? is_part_of text_e919ea2adefc4a163fc8c933ffc0b68b",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"? contains learning greek",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"? contains cappuccino order",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"? contains team quiz names",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "activity: learning greek\nhabit: cappuccino order\nconcept: team quiz names\nLearning Greek is related to the concept of team quiz names\nThe cappuccino order is related to the concept of team quiz names made_from user: I'm learning Greek at the moment, mostly with an app. Also, my usual coffee-shop order is a cappuccino.\nassistant: Nice combination! Good luck with the language practice.\nuser: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "learning greek is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "learning greek related_to team quiz names",
+   "kind": "edge",
+   "relation": "related_to"
+  },
+  {
+   "text": "team quiz names is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cappuccino order is_a habit",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cappuccino order related_to team quiz names",
+   "kind": "edge",
+   "relation": "related_to"
+  },
+  {
+   "text": "user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine. is_part_of text_9e84a1ad8b4e9443ce377eb2c89c5787",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine. contains skoda octavia",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine. contains running",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "vehicle: skoda octavia\nactivity: running\nThe Skoda Octavia is used for weekend trips, while running is done three times a week. made_from user: Write a birthday message for a coworker I don't know well.\nassistant: \"Happy birthday! Hope you have a lovely day and a great year ahead.\"\nuser: I drive a Skoda Octavia, mostly for weekend trips. And I go running three times a week.\nassistant: Sounds like a good routine.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "skoda octavia is_a vehicle",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "skoda octavia used_for running",
+   "kind": "edge",
+   "relation": "used_for"
+  },
+  {
+   "text": "skoda octavia is_a product",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "skoda octavia leads_to car-free",
+   "kind": "edge",
+   "relation": "leads_to"
+  },
+  {
+   "text": "running is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. is_part_of text_fe3f1bdd700c19767b10a6999965fdd5",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains priya",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains budget",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains hiring",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains offsite",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains aob",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "person: priya\nwork: budget, hiring, offsite, aob\nPriya wants a short status update on budget\nPriya wants a short status update on hiring\nPriya wants a short status update on offsite\nPriya wants a short status update on AOB made_from user: My manager, Priya, wants a short status update every Friday. Can you help me draft this week's?\nassistant: Of course. Start with what you finished, then what's next, then anything blocking you.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "priya is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "priya wants budget",
+   "kind": "edge",
+   "relation": "wants"
+  },
+  {
+   "text": "priya wants hiring",
+   "kind": "edge",
+   "relation": "wants"
+  },
+  {
+   "text": "priya wants offsite",
+   "kind": "edge",
+   "relation": "wants"
+  },
+  {
+   "text": "priya wants aob",
+   "kind": "edge",
+   "relation": "wants"
+  },
+  {
+   "text": "budget is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "budget is_part_of budget",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "hiring is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "hiring is_part_of hiring",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "offsite is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "aob is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "aob is_part_of aob",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\" is_part_of text_c0dc26429f951ceb8396874d99610007",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\" contains success_definition",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\" contains team_challenges",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\" contains feedback_mechanisms",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "concept: success_definition, team_challenges, feedback_mechanisms\nSuccess is defined as achieving the goals set after six months\nThe team's biggest challenge is overcoming internal coordination issues\nFeedback is given through regular one-on-one meetings and peer reviews made_from user: What are some good questions to ask at the end of an interview?\nassistant: Ask what success looks like after six months, what the team's biggest challenge is, and how feedback is given.\nuser: Write a short out-of-office message for next Monday.\nassistant: \"I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.\"",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "success_definition is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "success_definition described_by success_definition",
+   "kind": "edge",
+   "relation": "described_by"
+  },
+  {
+   "text": "team_challenges is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "team_challenges described_by team_challenges",
+   "kind": "edge",
+   "relation": "described_by"
+  },
+  {
+   "text": "feedback_mechanisms is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "feedback_mechanisms described_by feedback_mechanisms",
+   "kind": "edge",
+   "relation": "described_by"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms. is_part_of text_de15a19ab0421e5f6975e7b2ee3cf7e9",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms. contains lina",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms. contains november",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms. contains october",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "person: lina\ntimestamp: november, october\nLina celebrates her birthday in November.\nLina was initially thought to celebrate her birthday in October. made_from user: Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\nassistant: No problem, thanks for correcting it.\nuser: What should I check before signing a phone contract?\nassistant: Total cost over the term, data allowance, roaming fees, and the cancellation terms.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "november is_a timestamp",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" is_part_of text_c5ffe40423f868909b2bda1b9c7395a7",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains ironleaf",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains user",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "organization: ironleaf\nperson: user\nThe user is considering applying to Ironleaf but is unsure if they will. made_from user: What's a polite way to decline a meeting I don't need to attend?\nassistant: \"Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.\"\nuser: I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\nassistant: It doesn't hurt to keep an eye on openings.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\"",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "ironleaf is_a organization",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user considering_applying_to ironleaf",
+   "kind": "edge",
+   "relation": "considering_applying_to"
+  },
+  {
+   "text": "user left_at porto",
+   "kind": "edge",
+   "relation": "left_at"
+  },
+  {
+   "text": "user arrived_at graz",
+   "kind": "edge",
+   "relation": "arrived_at"
+  },
+  {
+   "text": "user: Sometimes I daydream about living in Malmo. Not a real plan, just a nice thought.\nassistant: It's fun to imagine! No rush on big decisions.\nuser: Make this sentence shorter: 'Due to the fact that we are running late, we will start at a later time.'\nassistant: \"We're running late, so we'll start later.\" is_part_of text_0b7f7df3e997295b90d78089766ff5c4",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers. is_part_of text_4b6c98e13e7e11961b090e1547e37685",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers. contains trim the stems",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers. contains keep in a glass of water",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers. contains counter",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers. contains basil",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "action: trim the stems, keep in a glass of water\nlocation: counter\nplant: basil\nBasil requires trimming the stems to stay fresh.\nBasil requires being kept in a glass of water to stay fresh.\nKeeping basil in a glass of water is located at the counter. made_from user: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"\nuser: How do I keep basil fresh longer?\nassistant: Trim the stems and keep it in a glass of water on the counter, like flowers.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "trim the stems is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "keep in a glass of water is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "keep in a glass of water located_at counter",
+   "kind": "edge",
+   "relation": "located_at"
+  },
+  {
+   "text": "counter is_a location",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "basil is_a plant",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "basil requires trim the stems",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "basil requires keep in a glass of water",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. is_part_of text_06cfcfc5c0228598559429bc1bcdc853",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains juniper works",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains vanarsdel",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains dmitri",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains marketing lead",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains reporting to",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains i",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains left",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains as of this week",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains rest",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains interval sprints",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains minutes",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains short sprints",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains sprint",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains two to three times as long as the sprint itself",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains packing a weekend bag",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains clothes for two days",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains toiletries",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains chargers",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains a book",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains a reusable bottle",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. contains any medication",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "organization: juniper works, vanarsdel\nperson: dmitri, i\nposition: marketing lead\nrelationship: reporting to, left\ntimestamp: as of this week\naction: rest\nactivity: interval sprints, short sprints, sprint, packing a weekend bag\nunit: minutes\nduration: two to three times as long as the sprint itself\nitem: clothes for two days, toiletries, chargers, a book, a reusable bottle, any medication\nI left Juniper Works\nI am reporting to Dmitri at VanArsdel\nI work at VanArsdel\nI report to Dmitri\nRest between interval sprints is two to three times as long as the sprint itself\nRest between short sprints is two to three times as long as the sprint itself\nThe duration of a sprint is two to three times as long as the sprint itself\nClothes for two days are included in packing a weekend bag\nToiletries are included in packing a weekend bag\nChargers are included in packing a weekend bag\nA book is included in packing a weekend bag\nA reusable bottle is included in packing a weekend bag\nAny medication is included in packing a weekend bag made_from user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\nassistant: Congratulations on the new role! Exciting times.\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "vanarsdel is_a organization",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "dmitri is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "marketing lead is_a position",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "reporting to is_a relationship",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "i is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "i left left",
+   "kind": "edge",
+   "relation": "left"
+  },
+  {
+   "text": "i work_at vanarsdel",
+   "kind": "edge",
+   "relation": "work_at"
+  },
+  {
+   "text": "i reporting_to dmitri",
+   "kind": "edge",
+   "relation": "reporting_to"
+  },
+  {
+   "text": "left is_a relationship",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "as of this week is_a timestamp",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "as of this week reporting_to i",
+   "kind": "edge",
+   "relation": "reporting_to"
+  },
+  {
+   "text": "rest is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "rest rest_between interval sprints",
+   "kind": "edge",
+   "relation": "rest_between"
+  },
+  {
+   "text": "interval sprints is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "minutes is_a unit",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "short sprints is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "short sprints rest_between rest",
+   "kind": "edge",
+   "relation": "rest_between"
+  },
+  {
+   "text": "sprint is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "sprint duration_of two to three times as long as the sprint itself",
+   "kind": "edge",
+   "relation": "duration_of"
+  },
+  {
+   "text": "two to three times as long as the sprint itself is_a duration",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "packing a weekend bag is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "packing a weekend bag include clothes for two days",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "packing a weekend bag include toiletries",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "packing a weekend bag include chargers",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "packing a weekend bag include a book",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "packing a weekend bag include a reusable bottle",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "packing a weekend bag include any medication",
+   "kind": "edge",
+   "relation": "include"
+  },
+  {
+   "text": "clothes for two days is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "toiletries is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "chargers is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "a book is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "a reusable bottle is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "any medication is_a item",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time. is_part_of text_c8ae7dc193f32a3b4aae2903edc3782a",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time. contains affect",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time. contains effect",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time. contains compound interest",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "concept: affect, effect, compound interest\nAffect is the action of influencing, while Effect is the result of an action.\nCompound Interest relies on the concept of Affect to influence the growth of capital.\nCompound Interest produces an Effect by increasing the balance through accumulated interest. made_from user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: Explain compound interest in one paragraph.\nassistant: Compound interest means you earn interest on your interest: each period's interest is added to the balance, so growth speeds up over time.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "affect is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "affect is_opposite_of effect",
+   "kind": "edge",
+   "relation": "is_opposite_of"
+  },
+  {
+   "text": "effect is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "compound interest is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "compound interest relies_on affect",
+   "kind": "edge",
+   "relation": "relies_on"
+  },
+  {
+   "text": "compound interest produces effect",
+   "kind": "edge",
+   "relation": "produces"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. is_part_of text_bbfd1d21387d2e24fb614d4d0589ef70",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains write three lines each evening",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains one thing that happened",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains one thing you felt",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains one thing youre grateful for",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains bring snacks",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains charged power bank",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains headphones",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains downloaded show",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning. contains layer for the air conditioning",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "action: write three lines each evening, bring snacks\nconcept: one thing that happened, one thing you felt, one thing youre grateful for\nobject: charged power bank, headphones, layer for the air conditioning\nmedia: downloaded show\nThe action of writing three lines each evening includes describing one thing that happened.\nThe action of writing three lines each evening includes describing one thing you felt.\nThe action of writing three lines each evening includes expressing gratitude for one thing.\nBringing snacks complements having a charged power bank for a long train journey.\nBringing snacks complements having headphones for entertainment during a long train journey.\nBringing snacks complements having a downloaded show for entertainment during a long train journey.\nBringing snacks complements having a layer for the air conditioning to stay comfortable during a long train journey. made_from user: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.\nuser: Any tips for a long train journey?\nassistant: Bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "write three lines each evening is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "write three lines each evening includes one thing that happened",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "write three lines each evening includes one thing you felt",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "write three lines each evening includes one thing youre grateful for",
+   "kind": "edge",
+   "relation": "includes"
+  },
+  {
+   "text": "one thing that happened is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "one thing you felt is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "one thing youre grateful for is_a concept",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "bring snacks is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "bring snacks complements charged power bank",
+   "kind": "edge",
+   "relation": "complements"
+  },
+  {
+   "text": "bring snacks complements headphones",
+   "kind": "edge",
+   "relation": "complements"
+  },
+  {
+   "text": "bring snacks complements downloaded show",
+   "kind": "edge",
+   "relation": "complements"
+  },
+  {
+   "text": "bring snacks complements layer for the air conditioning",
+   "kind": "edge",
+   "relation": "complements"
+  },
+  {
+   "text": "charged power bank is_a object",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "headphones is_a object",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "downloaded show is_a media",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "layer for the air conditioning is_a object",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\" is_part_of text_25519022f67495ccfc2d36fbd03596a9",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\" contains id like to help, but im at capacity this week. could we look at it next week, or decide what to drop?",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\" contains friendly reminder: our deadline is thursday. shout if anything is blocking you so we can sort it early.",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "text: id like to help, but im at capacity this week. could we look at it next week, or, friendly reminder: our deadline is thursday. shout if anything is blocking you s\nThe first message is a gentle way to say no to extra work, while the second is a draft reminder to the team about the deadline on Thursday. made_from user: Give me a gentle way to say no to extra work.\nassistant: \"I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?\"\nuser: Draft a reminder to my team about the deadline on Thursday.\nassistant: \"Friendly reminder: our deadline is Thursday. Shout if anything is blocking you so we can sort it early.\"",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "id like to help, but im at capacity this week. could we look at it next week, or decide what to drop? is_a text",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "id like to help, but im at capacity this week. could we look at it next week, or decide what to drop? related_to friendly reminder: our deadline is thursday. shout if anything is blocking you so we can sort it early.",
+   "kind": "edge",
+   "relation": "related_to"
+  },
+  {
+   "text": "friendly reminder: our deadline is thursday. shout if anything is blocking you so we can sort it early. is_a text",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. is_part_of text_c6d5e71ad77189b2b2755373197430b6",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. contains between the lines",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. contains chapter and verse",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. contains tofu",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. contains quick weeknight dinner",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. contains stir-fry",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "work: between the lines, chapter and verse, quick weeknight dinner, stir-fry\nanimal: tofu\nStir-fry is a Quick weeknight dinner made_from user: Suggest a name for a book club.\nassistant: \"Between the Lines\" or \"Chapter and Verse\".\nuser: We adopted a cat called Tofu! Any tips for the first weeks?\nassistant: Congratulations! Keep routines simple, give them a quiet space, and be patient for the first few weeks.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "between the lines is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "chapter and verse is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "tofu is_a animal",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "quick weeknight dinner is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stir-fry is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stir-fry is_a quick weeknight dinner",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. is_part_of text_bb7570687f5ea046f431b76dbd57a1dc",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains soft yolk",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains boiling",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains egg",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains cold water",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains cooking time",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition. contains six and a half minutes",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "food: soft yolk, egg\naction: boiling\nsubstance: cold water\nmeasurement: cooking time\nduration: six and a half minutes\nAn egg requires boiling to achieve a soft yolk.\nBoiling takes six and a half minutes to achieve a soft yolk.\nAn egg is cooled in cold water after boiling.\nA soft yolk is cooled in cold water.\nAn egg results in a soft yolk when boiled for six and a half minutes.\nThe cooking time for a soft yolk is six and a half minutes. made_from user: How long should I boil an egg for a soft yolk?\nassistant: About six and a half minutes from boiling, then cool it in cold water.\nuser: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "soft yolk is_a food",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "soft yolk cooled_in cold water",
+   "kind": "edge",
+   "relation": "cooled_in"
+  },
+  {
+   "text": "cold water is_a substance",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cold water is_a resource",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "boiling is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "boiling takes six and a half minutes",
+   "kind": "edge",
+   "relation": "takes"
+  },
+  {
+   "text": "six and a half minutes is_a duration",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "egg is_a food",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "egg requires boiling",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "egg cooled_in cold water",
+   "kind": "edge",
+   "relation": "cooled_in"
+  },
+  {
+   "text": "egg results_in soft yolk",
+   "kind": "edge",
+   "relation": "results_in"
+  },
+  {
+   "text": "cooking time is_a measurement",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "cooking time is six and a half minutes",
+   "kind": "edge",
+   "relation": "is"
+  },
+  {
+   "text": "user: Help me plan a picnic menu for six people.\nassistant: Sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water.\nuser: How do I make my houseplants survive the summer heat?\nassistant: Water early in the morning, move them away from hot windows, and check the soil before watering again. is_part_of text_6dbdd13aae19c5785a2ae5726cb86abd",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon. is_part_of text_98e3754bbcc3aec33d39ec631bee53d4",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon. contains porto",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon. contains graz",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon. contains user",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "place: porto, graz\nperson: user\nThe user left Porto\nThe user arrived at Graz made_from user: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.\nuser: We did it: we moved from Porto to Graz last weekend!\nassistant: Congratulations on the move! I hope the new place feels like home soon.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "graz is_a place",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. is_part_of text_3e1fa171f8dc2ea0f3394dcb44a275fa",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains heads-up",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains vegetarian",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains recipe ideas",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains stay focused",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains afternoon slump",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains short walk",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains glass of water",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains small task",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. contains 20 minutes",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "message: heads-up\ndiet: vegetarian\ntopic: recipe ideas\naction: stay focused, glass of water\ncondition: afternoon slump\nactivity: short walk\ntask: small task\nduration: 20 minutes\nHeads-up mentions vegetarian.\nHeads-up adjusts recipe ideas.\nStay focused occurs during afternoon slump.\nStay focused suggests short walk.\nStay focused suggests glass of water.\nStay focused suggests small task.\nSmall task takes 20 minutes. made_from user: Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\nassistant: Thanks for the update, I'll adjust my suggestions.\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "heads-up is_a message",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "heads-up mentions vegetarian",
+   "kind": "edge",
+   "relation": "mentions"
+  },
+  {
+   "text": "heads-up adjusts recipe ideas",
+   "kind": "edge",
+   "relation": "adjusts"
+  },
+  {
+   "text": "vegetarian is_a diet",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "recipe ideas is_a topic",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stay focused is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "stay focused occurs_during afternoon slump",
+   "kind": "edge",
+   "relation": "occurs_during"
+  },
+  {
+   "text": "stay focused suggests short walk",
+   "kind": "edge",
+   "relation": "suggests"
+  },
+  {
+   "text": "stay focused suggests glass of water",
+   "kind": "edge",
+   "relation": "suggests"
+  },
+  {
+   "text": "stay focused suggests small task",
+   "kind": "edge",
+   "relation": "suggests"
+  },
+  {
+   "text": "afternoon slump is_a condition",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "short walk is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "glass of water is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "small task is_a task",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "small task takes 20 minutes",
+   "kind": "edge",
+   "relation": "takes"
+  },
+  {
+   "text": "20 minutes is_a duration",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. is_part_of text_9e595fd95cf939649c06e14c9a8bb194",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains row",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains clean",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains cast-iron pan",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains rinse",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains scrub",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains salt",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains dry",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains hob",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil. contains oil",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "activity: row\naction: clean, rinse, scrub, dry\nobject: cast-iron pan\nmaterial: salt, oil\nsurface: hob\nClean applies to Cast-Iron Pan.\nRinse applies to Cast-Iron Pan.\nScrub applies to Cast-Iron Pan.\nSalt is used with Scrub.\nDry applies to Cast-Iron Pan.\nDry is done on Hob.\nOil applies to Cast-Iron Pan. made_from user: I'm a bit bored of my workouts lately. Any ideas?\nassistant: You could try rowing. It's great for strength and a nice change of routine.\nuser: Hmm, maybe. Not sure it's for me.\nuser: How do I clean a cast-iron pan?\nassistant: Rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "row is_a activity",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "clean is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "clean applies_to cast-iron pan",
+   "kind": "edge",
+   "relation": "applies_to"
+  },
+  {
+   "text": "rinse is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "rinse applies_to cast-iron pan",
+   "kind": "edge",
+   "relation": "applies_to"
+  },
+  {
+   "text": "scrub is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "scrub applies_to cast-iron pan",
+   "kind": "edge",
+   "relation": "applies_to"
+  },
+  {
+   "text": "dry is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "dry applies_to cast-iron pan",
+   "kind": "edge",
+   "relation": "applies_to"
+  },
+  {
+   "text": "hob is_a surface",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "hob done_on dry",
+   "kind": "edge",
+   "relation": "done_on"
+  },
+  {
+   "text": "oil is_a material",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "oil applies_to cast-iron pan",
+   "kind": "edge",
+   "relation": "applies_to"
+  },
+  {
+   "text": "user: I'm in Prague this week for a conference. Back home on Friday.\nassistant: Enjoy the conference, and safe travels home!\nuser: Give me a checklist for packing a weekend bag.\nassistant: Clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication. is_part_of text_f5b08bb065097be1832e97e3d3bbb539",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Suggest a board game for four adults who like strategy.\nassistant: Try a cooperative game for a relaxed night, or an engine-building game if you like competition.\nuser: These days I always order a chai latte instead of my old cappuccino.\nassistant: Ha, a good switch! is_part_of text_a303df17a186a9a15f02f72ea407e7d5",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. is_part_of text_1cfecd3a629e73297b9c212ece3a7621",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains budget",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains hiring",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains offsites",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business. contains aob",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "work: budget, hiring, offsites, aob\nbudget is part of agenda\nhiring is part of agenda\noffsites is part of agenda\nAOB is part of agenda made_from user: I quit running and took up tennis instead. Loving it so far.\nassistant: Nice! A new sport keeps things interesting.\nuser: Can you turn these notes into a tidy agenda: budget, hiring, offsite, AOB?\nassistant: Agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "offsites is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "offsites is_part_of offsites",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week. is_part_of text_44d5f7bcdbbb35dbf6b73cdeb45c59e4",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week. contains skoda octavia",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week. contains car-free",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week. contains sticky note",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "product: skoda octavia\nstate: car-free\ntool: sticky note\nSelling the Skoda Octavia leads to a car-free lifestyle. made_from user: We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\nassistant: Fewer things to maintain! Good luck being car-free.\nuser: What's the best way to learn keyboard shortcuts?\nassistant: Pick three you'd use daily, put them on a sticky note, and add one more each week.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "car-free is_a state",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "sticky note is_a tool",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: How many minutes should I rest between interval sprints?\nassistant: For short sprints, rest about two to three times as long as the sprint itself.\nuser: Can you suggest a quick weeknight dinner that doesn't need an oven?\nassistant: A stir-fry works well: slice whatever vegetables you have, cook them hot and fast, and finish with a sauce. is_part_of text_8ae0adc93b2c05b8723aca560a0bb142",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. is_part_of text_7fc58ae444da5b1775a78f88ffe9427a",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains morgan",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains team-lunch-idea",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains build-your-own-bowl-bar",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains journaling",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains simple-way-to-start-journaling",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for. contains write-three-lines-each-evening",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "person: morgan\nwork: team-lunch-idea, build-your-own-bowl-bar, journaling, simple-way-to-start-journaling, write-three-lines-each-evening\nMorgan is related to team-lunch-idea\nteam-lunch-idea is an instance of build-your-own-bowl-bar\njournaling is related to simple-way-to-start-journaling\nsimple-way-to-start-journaling is an instance of write-three-lines-each-evening made_from user: My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\nassistant: A build-your-own bowl bar works well, so Morgan and everyone else can choose.\nuser: What's a simple way to start journaling?\nassistant: Write three lines each evening: one thing that happened, one thing you felt, one thing you're grateful for.",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "morgan is_a person",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "morgan is_related_to team-lunch-idea",
+   "kind": "edge",
+   "relation": "is_related_to"
+  },
+  {
+   "text": "team-lunch-idea is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "team-lunch-idea is_instance_of build-your-own-bowl-bar",
+   "kind": "edge",
+   "relation": "is_instance_of"
+  },
+  {
+   "text": "build-your-own-bowl-bar is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "journaling is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "journaling is_related_to simple-way-to-start-journaling",
+   "kind": "edge",
+   "relation": "is_related_to"
+  },
+  {
+   "text": "simple-way-to-start-journaling is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "simple-way-to-start-journaling is_instance_of write-three-lines-each-evening",
+   "kind": "edge",
+   "relation": "is_instance_of"
+  },
+  {
+   "text": "write-three-lines-each-evening is_a work",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" is_part_of text_0821739df7ff4ad1be424430cd500d58",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" contains send me the file by noon.",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" contains could you send me the file by noon?",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" contains thanks a lot!",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" contains file",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\" contains noon",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "request: send me the file by noon., could you send me the file by noon?\nexpression: thanks a lot!\nobject: file\ntimestamp: noon\nRequests the sending of a file.\nThe file is to be sent by noon.\nA response of gratitude to the request. made_from user: Give me three fun names for a team quiz.\nassistant: How about \"Quizzly Bears\", \"The Know-It-Owls\" and \"Trivia Newton John\"?\nuser: Can you rephrase this to sound friendlier: 'Send me the file by noon.'\nassistant: \"Could you send me the file by noon? Thanks a lot!\"",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "send me the file by noon. is_a request",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "send me the file by noon. request_for file",
+   "kind": "edge",
+   "relation": "request_for"
+  },
+  {
+   "text": "send me the file by noon. by noon",
+   "kind": "edge",
+   "relation": "by"
+  },
+  {
+   "text": "file is_a object",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "noon is_a timestamp",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "could you send me the file by noon? is_a request",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "could you send me the file by noon? request_for file",
+   "kind": "edge",
+   "relation": "request_for"
+  },
+  {
+   "text": "could you send me the file by noon? by noon",
+   "kind": "edge",
+   "relation": "by"
+  },
+  {
+   "text": "thanks a lot! is_a expression",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "thanks a lot! response_to could you send me the file by noon?",
+   "kind": "edge",
+   "relation": "response_to"
+  },
+  {
+   "text": "user: Remind me of the difference between affect and effect.\nassistant: \"Affect\" is usually the verb (to influence); \"effect\" is usually the noun (the result).\nuser: What's a good way to stay focused in the afternoon slump?\nassistant: Try a short walk, a glass of water, and one small task you can finish in 20 minutes. is_part_of text_3200e9ce2e7b8f555431c67b29c05b76",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" is_part_of text_3f8c6641d92fda78fe39efc1558fa42b",
+   "kind": "edge",
+   "relation": "is_part_of"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains red wine stain",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains cotton shirt",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains blot",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains rinse",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains cold water",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains dish soap",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains white vinegar",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\" contains wash",
+   "kind": "edge",
+   "relation": "contains"
+  },
+  {
+   "text": "problem: red wine stain\nmaterial: cotton shirt\naction: blot, rinse, wash\nresource: cold water\nproduct: dish soap, white vinegar\nThe red wine stain affects the cotton shirt.\nThe red wine stain requires blotting to remove.\nThe red wine stain requires rinsing with cold water.\nThe red wine stain requires treatment with dish soap.\nThe red wine stain requires treatment with white vinegar.\nThe red wine stain requires washing after treatment. made_from user: How do I get a red wine stain out of a cotton shirt?\nassistant: Blot it, rinse from the back with cold water, then treat with dish soap and a little white vinegar before washing.\nuser: Help me write a two-line thank-you note to a neighbour who watered our plants.\nassistant: Here's one: \"Thank you so much for looking after our plants. They look happier than when we left!\"",
+   "kind": "edge",
+   "relation": "made_from"
+  },
+  {
+   "text": "red wine stain is_a problem",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "red wine stain affects cotton shirt",
+   "kind": "edge",
+   "relation": "affects"
+  },
+  {
+   "text": "red wine stain requires blot",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "red wine stain requires rinse",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "red wine stain requires dish soap",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "red wine stain requires white vinegar",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "red wine stain requires wash",
+   "kind": "edge",
+   "relation": "requires"
+  },
+  {
+   "text": "blot is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "dish soap is_a product",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "white vinegar is_a product",
+   "kind": "edge",
+   "relation": "is_a"
+  },
+  {
+   "text": "wash is_a action",
+   "kind": "edge",
+   "relation": "is_a"
+  }
+ ],
+ "s": 0.02,
+ "error": null
+}

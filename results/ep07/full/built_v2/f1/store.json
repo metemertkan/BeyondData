@@ -1,0 +1,179 @@
+{
+ "items": [
+  {
+   "text": "home_city: Ghent",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-03-02",
+   "to": "2026-06-12",
+   "current": false
+  },
+  {
+   "text": "home_city: Tallinn",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-06-12",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "employer: Relecloud",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-03-02",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "job_title: data engineer",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-03-02",
+   "to": "2026-05-07",
+   "current": false
+  },
+  {
+   "text": "job_title: secondary school teacher",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-05-07",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "partner: Sofia",
+   "kind": "profile",
+   "key": "partner",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "child_birthday: September",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-03-08",
+   "to": "2026-04-25",
+   "current": false
+  },
+  {
+   "text": "child_birthday: May",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-04-25",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "diet: pescatarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-03-14",
+   "to": "2026-05-13",
+   "current": false
+  },
+  {
+   "text": "diet: vegetarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-05-13",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "allergies: latex",
+   "kind": "profile",
+   "key": "allergies",
+   "from": "2026-03-14",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "usual_drink: cappuccino",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-03-20",
+   "to": "2026-05-31",
+   "current": false
+  },
+  {
+   "text": "usual_drink: chai latte",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-05-31",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "languages: Italian",
+   "kind": "profile",
+   "key": "languages",
+   "from": "2026-03-20",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "car: Volvo V60",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-03-26",
+   "to": "2026-06-18",
+   "current": false
+  },
+  {
+   "text": "car: none (Volvo V60 ended)",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-06-18",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "sport: swimming",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-03-26",
+   "to": "2026-07-06",
+   "current": false
+  },
+  {
+   "text": "sport: cycling",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-07-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "pets: dog",
+   "kind": "profile",
+   "key": "pets",
+   "from": "2026-05-25",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "sport: workouts (current, no change word, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Utrecht (temporary, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "considering: Adatum (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Budapest (current, no change word, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "manager: Farah",
+   "kind": "rejected",
+   "why": "quote not in the user's messages"
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

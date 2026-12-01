@@ -1,0 +1,46 @@
+Error in generating LLM response: Expecting ',' delimiter: line 1 column 4207 (char 4206)
+graphiti p1 session  0  2437.6s
+graphiti p1 session  1   339.1s
+graphiti p1 session  2   316.3s
+graphiti p1 session  3   397.1s
+graphiti p1 session  4   370.9s
+graphiti p1 session  5   809.8s
+graphiti p1 session  6   481.9s
+Materialized 1 dangling edge endpoint node(s) for group_id=pilot-p1
+graphiti p1 session  7   328.7s
+graphiti p1 session  8   768.8s
+graphiti p1 session  9   184.7s
+Error in generating LLM response: Expecting value: line 1 column 12142 (char 12141)
+graphiti p1 session 10  3019.0s
+Error in generating LLM response: Expecting value: line 1 column 12151 (char 12150)
+graphiti p1 session 11  3829.7s
+graphiti p1 session 12   509.5s
+graphiti p1 session 13   427.0s
+graphiti p1 session 14   453.1s
+graphiti p1 session 15   468.4s
+graphiti p1 session 16   365.9s
+graphiti p1 session 17   447.0s
+graphiti p1 session 18   602.7s
+graphiti p1 session 19   266.6s
+Materialized 2 dangling edge endpoint node(s) for group_id=pilot-p1
+LLM returned invalid duplicate_facts idx values [1] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [1] (valid range: 0--1 for EXISTING FACTS)
+graphiti p1 session 20   541.4s
+LLM returned invalid duplicate_facts idx values [2] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [0] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [1] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [9] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [4] (valid range: 0--1 for EXISTING FACTS)
+LLM returned invalid duplicate_facts idx values [1] (valid range: 0--1 for EXISTING FACTS)
+graphiti p1 session 21  1591.5s
+graphiti p1 session 22   471.6s
+Materialized 3 dangling edge endpoint node(s) for group_id=pilot-p1
+graphiti p1 session 23   816.7s
+graphiti p1 session 24   580.3s
+graphiti p1 session 25   661.7s
+graphiti p1 session 26   675.3s
+graphiti p1 session 27   326.3s
+graphiti p1 session 28   537.3s
+graphiti p1 session 29   666.9s
+graphiti p1 done: 152 items

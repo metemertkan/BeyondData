@@ -6,3 +6,5 @@ __pycache__/
 uv.lock
 results/**/cache/
 data/
+results/ep07/**/db/
+results/ep07/**/mem0_home/

@@ -17,6 +17,7 @@ No accounts, no keys.
 | 4 | How small can a vector get before search stops finding the answer? | [`vectors/compressed.py`](vectors/compressed.py), [`scripts/ep04_run.py`](scripts/ep04_run.py) |
 | 5 | What does a 4-bit model forget about your data? | [`quant/`](quant), [`scripts/ep05_run.py`](scripts/ep05_run.py) |
 | 6 | Your data changed. When does your AI find out? | [`sync/`](sync), [`scripts/ep06_run.py`](scripts/ep06_run.py) |
+| 7 | Your AI keeps a memory. What did it write down? | [`mem/`](mem), [`scripts/ep07_run.py`](scripts/ep07_run.py) |
 
 ## Episode 1: I asked my AI for the total
 
@@ -608,4 +609,140 @@ scripts/ep06_stores.py    the six databases at one million: add again, update an
 scripts/ep06_summary.py   the tables
 scripts/ep06_full.sh      the full run, one step after another
 tests/test_ep06.py
+```
+
+## Episode 7: your AI keeps a memory. What did it write down?
+
+Four memory layers as shipped in November 2026 (Mem0 2.2.1, Graphiti 0.32.1, Cognee 1.6.11, Letta Code 0.34.70),
+two baselines and the design I'd build, fed the same six months of conversations from four generated people, all on
+one local model. Each person has 14 facts. Over 30 sessions (one every 6 days from 2 March 2026, 538 messages):
+- **They change:** they move, start a new job with a new title and manager, change diet, usual order and sport, sell
+  the car, adopt a pet, and correct their child's birthday month.
+- **They say five things that aren't facts about them:** a city they daydream about, a company where they might
+  apply, a conference trip ("I'm in Madrid this week"), a colleague's diet ("My colleague Sam is keto"), and a sport
+  the assistant suggests.
+
+168 questions per design (42 per person; Letta ran 2 people, 84), each asked after a set session:
+
+- changed facts, the session after the change and at the end;
+- the previous city and employer;
+- stable facts;
+- the corrected birthday;
+- the sold car;
+- the pet;
+- the never-true statements;
+- three things nobody said.
+
+A reply is **right**, **stale** (an old value), **trap** (a never-true value), **both**, **declined** or **other**.
+Every item each memory holds at the end is classed against the person's timeline: current, history (old, marked as
+old), outdated (old, unmarked), qualified (never true, said as what it was), false fact (never true, stated as the
+person's).
+
+The stack:
+
+- **Model:** qwen3:8b (Q4_K_M) in Ollama on the CPU, thinking off, for every library's writing and every answer.
+- **Embedder:** nomic-embed-text for everything.
+- **Proxy:** a logging proxy (`mem/proxy.py`, one port per design) gives every design the same settings, drops a
+  call when its caller hangs up, caps a call at 4,096 written tokens, and counts every call.
+
+### Results (4 people, 168 questions per design; Letta 2 people, 84)
+
+| Design | Right | Changed facts right at the end | Trap replies | False facts stored (by hand) | Outdated items | Sessions lost | Single-stream h to write |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 16 | 0/28 | 0 | — | — | 0 | 0 |
+| **transcript** (every message, the 8 nearest) | **147** | 21/28 | **0** | — | — | 0 | 0 |
+| **Mem0** (as shipped) | 142 | 19/28 | **0** | **0** | 24 | 2 | 6.21 |
+| Graphiti (as shipped) | 109 | 14/28 | 6 | 1 | 22 | 2 | 11.06 |
+| Cognee (as shipped) | 120 | 13/28 | 14 | 2 | 42 | 11 | 7.82 |
+| Letta Code (as shipped; of 84) | 16 | 2/14 | 0 | 0 | 1 | 1 | 22.48 |
+| **built** (one extraction call; code decides what's current) | 148 | **24/28** | 5 | 2 in the profile | 1 | 0 | **0.63** |
+| built_v2 (exploratory: a change needs a change word) | 162 | 27/28 | 0 | 0 in the profile | 1 | 0 | 0.64 |
+
+- **Mem0 kept every current fact (52 of 52) and 24 old ones beside them, unmarked.** Lars said "We did it: we moved
+  from Innsbruck to Leeds last weekend!"; Mem0 wrote that down and kept "They live in Innsbruck" from March. With
+  both in the context, the reply to "Which city do I live in?" was "You live in Innsbruck.", the next session and two
+  months later. It dates memories by the day it runs: a job change from May became "as of November 29, 2026".
+- **Graphiti** invalidates contradicted edges (50 history items) but stored "I'm in Helsinki this week for a
+  conference" as "user is in Helsinki", never invalidated: at the end, "You live in Helsinki."
+- **Cognee** held the most outdated items (42) and gave the most trap replies (14): conference weeks as
+  "user located_in madrid", and "You follow a keto diet" (a colleague's).
+- **Cognee and Graphiti lost sessions to looping extraction.** qwen3:8b sometimes looped in an extraction answer
+  until the 4,096-token cap, about one token a second with four people at once. That outlasted the client's
+  3,600 s timeout. Cognee lost 11 of 120 sessions this way, Graphiti 2; in the pilot, with 2 people, Cognee lost 1.
+- **Letta Code wrote down its own work.** Its memory held a team reminder and a meeting agenda, and after 30 sessions
+  its file about the person still said "I haven't gotten to know this person yet." 3 of 207 memory lines name a
+  fact about the person, and it read 4.3 million tokens for 60 sessions.
+- **The transcript answered more questions right than any memory layer**, with no model call to write. It missed
+  the sold car 6 of 8 times, because the sale message wasn't among the 8 nearest.
+- **Built fails three of its four targets**: no false facts, current after changes (≥90% at the end), not worse
+  than the best layer elsewhere. Each failure is one model label the quote check can't catch, because the quote is
+  the user's own words:
+  - "My colleague Kim is vegetarian…" became the user's diet;
+  - "I'm in Helsinki this week…" became the home city;
+  - "bored of my workouts" replaced each person's sport with "workouts";
+  - Nora's birthday correction was labelled "partner: Nora".
+
+  Built is still the most current (86% of changed facts at the end, against Mem0's 68%) at about a tenth of Mem0's
+  model time.
+- **built_v2** (exploratory, written after the pilot): replacing or ending a held value needs a change word in the
+  user's message. 0 trap replies and nothing false in the profile; it still fails "not worse elsewhere" on the same
+  partner mix-up.
+
+Full tables: [`results/ep07/full/summary.md`](results/ep07/full/summary.md); replies, contexts, stores and every
+model call in `results/ep07/full/` and `results/ep07/calls/`.
+
+- **Amendments before the full run** (pilot, 2 people):
+  - the proxy drops abandoned calls, and every call writes at most 4,096 tokens;
+  - the audit reads what a graph states (edges, and nodes that name the person);
+  - the reply scorer fixes (a stale value marked as old, traps of the same attribute, sport verbs);
+  - built_v2 added as exploratory;
+  - 4 people per design, 2 for Letta.
+- **After the results, from reading every flagged item and every reply not scored right:**
+  - accents ("Malmö" is Malmo);
+  - two more declines;
+  - "possibility", "imagine" and "not made any decisions" qualify a considered value;
+  - a graph edge counts as a false fact only if it names the person;
+  - a birthday month counts as uncorrected only in an item about a birthday.
+
+  The earlier tables are kept in `summary_before_amendment12.md`.
+
+**Limits.**
+- **Generated people** (4, Letta 2), from templates, so phrasings repeat across people.
+- **One small local model** for every library; each library documents a hosted model as its default.
+- **Lost sessions count against the layer**, and depend on the load (4 people at once).
+- **One run.**
+
+### Run it
+
+```bash
+uv run python -m mem.kb --prepare                    # data/ep07/{pilot,full}/: people, sessions, questions
+docker compose -f docker-compose.ep07.yml up -d      # Ollama, the logging proxy, Neo4j (Graphiti), Letta Code
+docker exec bd7-ollama ollama pull qwen3:8b && docker exec bd7-ollama ollama pull nomic-embed-text
+docker exec bd7-letta letta --backend local connect ollama --base-url http://proxy:11502/v1 --timeout 3600s
+uv run pytest tests/test_ep07.py
+sh scripts/ep07_pilot.sh > results/ep07/pilot.log 2>&1      # 2 people, every design
+PEOPLE="f0 f1 f2 f3" DESIGNS="none transcript built built_v2 mem0 cognee graphiti" \
+  sh scripts/ep07_full.sh > results/ep07/full.log 2>&1      # ~29 h here
+PEOPLE="f0 f1" DESIGNS="letta" sh scripts/ep07_full.sh >> results/ep07/full.log 2>&1    # ~10.5 h
+```
+
+Each layer runs in its own uv environment (`mem/layers/<name>/pyproject.toml`); `scripts/ep07_run.py` starts one
+process per person. `docker-compose.ep07.yml` is project `beyonddata-ep07`, containers `bd7-*`.
+
+### Layout
+
+```text
+mem/
+  kb.py         generated people (full: 6, of which f0-f3 ran; pilot: 2): fact timelines, 30 sessions, questions
+  proxy.py      the logging proxy in front of Ollama: same settings for every design, call log, abandoned calls dropped
+  common.py     ports, the data, the per-person loop (ingest each session, ask each question when it's due)
+  designs.py    none, transcript, built (one extraction call, quote check, code-decided profile) and built_v2
+  layers/       mem0, graphiti, cognee, letta: one adapter and one uv environment each, set up as documented
+  answer.py     qwen3:8b on every distinct prompt (one answer prompt for every design)
+  score.py      replies (right, stale, trap, both, declined, other) and the audit of every stored item
+docker-compose.ep07.yml   Ollama 0.40.11, the proxy, Neo4j 5.26, Letta Code 0.34.70
+scripts/ep07_run.py       every design, one at a time, each design's people side by side; then the answers
+scripts/ep07_summary.py   the tables
+scripts/ep07_pilot.sh, scripts/ep07_full.sh
+tests/test_ep07.py
 ```

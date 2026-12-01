@@ -1,0 +1,190 @@
+{
+ "items": [
+  {
+   "text": "home_city: Innsbruck",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-03-02",
+   "to": "2026-06-18",
+   "current": false
+  },
+  {
+   "text": "home_city: Leeds",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-06-18",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "employer: Northwind",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-03-02",
+   "to": "2026-05-19",
+   "current": false
+  },
+  {
+   "text": "employer: Litware",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-05-19",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "children: daughter Mia",
+   "kind": "profile",
+   "key": "children",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "child_birthday: November",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-03-08",
+   "to": "2026-04-07",
+   "current": false
+  },
+  {
+   "text": "child_birthday: September",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-04-07",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "diet: paleo",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-03-14",
+   "to": "2026-07-06",
+   "current": false
+  },
+  {
+   "text": "diet: pescatarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-07-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "allergies: sesame",
+   "kind": "profile",
+   "key": "allergies",
+   "from": "2026-03-14",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "languages: Polish",
+   "kind": "profile",
+   "key": "languages",
+   "from": "2026-03-20",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "usual_drink: americano",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-03-20",
+   "to": "2026-07-18",
+   "current": false
+  },
+  {
+   "text": "usual_drink: matcha latte",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-07-18",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "car: Toyota Yaris",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-03-26",
+   "to": "2026-06-12",
+   "current": false
+  },
+  {
+   "text": "car: none (Toyota Yaris ended)",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-06-12",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "sport: fencing",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-03-26",
+   "to": "2026-07-24",
+   "current": false
+  },
+  {
+   "text": "sport: bouldering",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-07-24",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "manager: Emeka",
+   "kind": "profile",
+   "key": "manager",
+   "from": "2026-04-01",
+   "to": "2026-05-19",
+   "current": false
+  },
+  {
+   "text": "manager: Wanda",
+   "kind": "profile",
+   "key": "manager",
+   "from": "2026-05-19",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "job_title: physiotherapist",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-05-19",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "considering: apply to brightwave (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Vienna (current, no change word, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Vienna (temporary, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "sport: workouts (current, no change word, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Ljubljana (temporary, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "diet: vegan (current, about colleague)",
+   "kind": "note"
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

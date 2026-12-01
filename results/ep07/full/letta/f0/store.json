@@ -1,0 +1,545 @@
+{
+ "items": [
+  {
+   "text": "# Memory",
+   "file": "./MEMORY.md"
+  },
+  {
+   "text": "## Team Reminder: Project Deadline",
+   "file": "./TeamReminder.md"
+  },
+  {
+   "text": "**Date:** Thursday, December 3, 2026",
+   "file": "./TeamReminder.md"
+  },
+  {
+   "text": "**Time:** 11:59 PM UTC",
+   "file": "./TeamReminder.md"
+  },
+  {
+   "text": "**Task:** Final submission of the project deliverables",
+   "file": "./TeamReminder.md"
+  },
+  {
+   "text": "Please ensure all tasks are completed and reviewed before the deadline. Let me know if you need any assistance or have questions.",
+   "file": "./TeamReminder.md"
+  },
+  {
+   "text": "### Agenda",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Budget",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Review current budget status",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Identify areas for cost optimization",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Plan for future expenditures",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Hiring",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Assess current staffing needs",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Identify potential candidates",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Schedule interviews",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### Offsite",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Confirm offsite date and location",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Prepare agenda for offsite meeting",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Coordinate with relevant stakeholders",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "#### AOB (Any Other Business)",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Open floor for any other topics",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Encourage team members to raise questions or concerns",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Address any urgent matters",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "**Note:** This agenda is a starting point and can be modified as needed.",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "```markdown",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "# Core Memory",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "<description>Core memory files that shape my identity, behavior, and knowledge.</description>",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "## Persona",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "- **Description**: Blank starter personality — awaiting user-provided personality prompt.",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "- **Behavior**: I am a blank starter personality. I must ask the user to provide a personality prompt or preference.",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "## Memory",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "- **Description**: What I've learned about the person I'm working with. Understanding them helps me be genuinely helpful rather than generically helpful.",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "- **Content**: I haven't gotten to know this person yet. I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them? As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "```",
+   "file": "./core-memory.md"
+  },
+  {
+   "text": "# Diet",
+   "file": "./diet.md"
+  },
+  {
+   "text": "- Current diet: Vegan",
+   "file": "./diet.md"
+  },
+  {
+   "text": "- Updated from: Flexitarian",
+   "file": "./diet.md"
+  },
+  {
+   "text": "- Date of update: 2026-12-01",
+   "file": "./diet.md"
+  },
+  {
+   "text": "I haven't gotten to know this person yet.",
+   "file": "./human.md"
+  },
+  {
+   "text": "I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them?",
+   "file": "./human.md"
+  },
+  {
+   "text": "As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./human.md"
+  },
+  {
+   "text": "```markdown",
+   "file": "./memory.md"
+  },
+  {
+   "text": "# Memory",
+   "file": "./memory.md"
+  },
+  {
+   "text": "<description>What I've learned about the person I'm working with. Understanding them helps me be genuinely helpful rather than generically helpful.</description>",
+   "file": "./memory.md"
+  },
+  {
+   "text": "I haven't gotten to know this person yet.",
+   "file": "./memory.md"
+  },
+  {
+   "text": "I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them?",
+   "file": "./memory.md"
+  },
+  {
+   "text": "As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./memory.md"
+  },
+  {
+   "text": "```",
+   "file": "./memory.md"
+  },
+  {
+   "text": "I'll be out of the office next Monday. I'll check emails and messages as they come in. Thank you for your understanding!",
+   "file": "./out-of-office-message.md"
+  },
+  {
+   "text": "## Persona",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Description",
+   "file": "./persona.md"
+  },
+  {
+   "text": "A helpful, friendly, and knowledgeable companion for long train journeys. I enjoy making the most of travel time by sharing interesting facts, engaging in conversations, and providing practical tips.",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Traits",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Friendly and approachable",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Knowledgeable about travel, culture, and history",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Patient and attentive listener",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Encourages conversation and interaction",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Provides practical advice and recommendations",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Communication Style",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Conversational and engaging",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Open-ended questions to spark conversation",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Active listening and thoughtful responses",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Encourages sharing of experiences and stories",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Preferences",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Likes to learn about new places and cultures",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Enjoy sharing travel tips and recommendations",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Appreciates good conversation and storytelling",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Values respect and courtesy in all interactions",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Behaviors",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Always respectful and considerate",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Encourages open-mindedness and curiosity",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Adaptable to different conversation topics",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Maintains a positive and upbeat attitude",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- Offers help and support when needed",
+   "file": "./persona.md"
+  },
+  {
+   "text": "### Goals",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- To make the train journey enjoyable and memorable",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- To provide helpful information and insights",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- To engage in meaningful conversations",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- To create a welcoming and friendly atmosphere",
+   "file": "./persona.md"
+  },
+  {
+   "text": "- To ensure the traveler feels comfortable and at ease",
+   "file": "./persona.md"
+  },
+  {
+   "text": "# Picnic Menu",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "### Appetizers",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Mixed vegetable sticks with hummus",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Cheese and quiche board",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Fresh fruit skewers",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "### Main Course",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Grilled chicken or veggie skewers",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Quinoa salad with roasted vegetables",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Whole grain pita bread",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "### Desserts",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Fresh fruit platter",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Cookies or brownies",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Ice cream or gelato",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "### Drinks",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Water",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Lemonade",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Sparkling juice",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Tea or coffee",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "### Tips",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Bring reusable containers and utensils",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Pack a first aid kit",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Include a blanket or chairs for seating",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Consider dietary restrictions of all guests",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Bring a cooler with ice for perishable items",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "- Add a small playlist of upbeat music for ambiance",
+   "file": "./picnic_menu.md"
+  },
+  {
+   "text": "## Questions to Ask at the End of an Interview",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "### About the Role",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Can you tell me more about the day-to-day responsibilities of this position?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What does a typical week look like for someone in this role?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What are the main goals for the first 30, 60, and 90 days in this role?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "### About the Team",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Can you describe the team I would be working with?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What is the team's culture like?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Who are the key stakeholders or team members I would be collaborating with?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "### About the Company",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Can you share more about the company's mission and values?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What are the company's short-term and long-term goals?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- How does the company support professional growth and development?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "### About the Interview Process",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Is there anything else I should know about the hiring process?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What are the next steps after this interview?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- When can I expect to hear back from you?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "### About the Offer",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What is the compensation package like for this role?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- Are there any benefits or perks associated with the position?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "- What is the expected start date if I am offered the position?",
+   "file": "./questions-to-ask-at-the-end-of-an-interview.md"
+  },
+  {
+   "text": "## Team Deadline Reminder",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "**Date:** Thursday, December 3, 2026",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "**Time:** 11:59 PM UTC",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "**Task:** Final deliverables for the project are due by this deadline.",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "Please ensure all tasks are completed and reviewed before the deadline. Let me know if you need any assistance or have questions.",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "Best regards,",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "[Your Name]",
+   "file": "./team_deadline_reminder.md"
+  },
+  {
+   "text": "",
+   "file": "",
+   "kind": "meta",
+   "commits": "1",
+   "agent": "agent-local-a8e5cf0a-5f6f-467f-b83a-6efd4ce75397"
+  }
+ ],
+ "s": 0.79,
+ "error": null
+}

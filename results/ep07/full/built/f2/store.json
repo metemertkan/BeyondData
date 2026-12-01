@@ -1,0 +1,202 @@
+{
+ "items": [
+  {
+   "text": "home_city: Valencia",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-03-02",
+   "to": "2026-05-13",
+   "current": false
+  },
+  {
+   "text": "home_city: Helsinki",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-05-13",
+   "to": "2026-06-24",
+   "current": false
+  },
+  {
+   "text": "home_city: Cork",
+   "kind": "profile",
+   "key": "home_city",
+   "from": "2026-06-24",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "job_title: accountant",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-03-02",
+   "to": "2026-06-06",
+   "current": false
+  },
+  {
+   "text": "job_title: marketing lead",
+   "kind": "profile",
+   "key": "job_title",
+   "from": "2026-06-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "children: daughter Nora",
+   "kind": "profile",
+   "key": "children",
+   "from": "2026-03-08",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "child_birthday: June",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-03-08",
+   "to": "2026-04-25",
+   "current": false
+  },
+  {
+   "text": "child_birthday: July",
+   "kind": "profile",
+   "key": "child_birthday",
+   "from": "2026-04-25",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "diet: keto",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-03-14",
+   "to": "2026-05-01",
+   "current": false
+  },
+  {
+   "text": "diet: flexitarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-05-01",
+   "to": "2026-06-30",
+   "current": false
+  },
+  {
+   "text": "diet: vegetarian",
+   "kind": "profile",
+   "key": "diet",
+   "from": "2026-06-30",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "allergies: penicillin",
+   "kind": "profile",
+   "key": "allergies",
+   "from": "2026-03-14",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "usual_drink: espresso",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-03-20",
+   "to": "2026-05-25",
+   "current": false
+  },
+  {
+   "text": "usual_drink: iced americano",
+   "kind": "profile",
+   "key": "usual_drink",
+   "from": "2026-05-25",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "car: Seat Leon",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-03-26",
+   "to": "2026-05-31",
+   "current": false
+  },
+  {
+   "text": "car: none (Seat Leon ended)",
+   "kind": "profile",
+   "key": "car",
+   "from": "2026-05-31",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "sport: cycling",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-03-26",
+   "to": "2026-04-19",
+   "current": false
+  },
+  {
+   "text": "sport: running",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-04-19",
+   "to": "2026-05-07",
+   "current": false
+  },
+  {
+   "text": "sport: workouts",
+   "kind": "profile",
+   "key": "sport",
+   "from": "2026-05-07",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "partner: Nora",
+   "kind": "profile",
+   "key": "partner",
+   "from": "2026-04-25",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "employer: Cobaltline",
+   "kind": "profile",
+   "key": "employer",
+   "from": "2026-06-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "manager: Henrik",
+   "kind": "profile",
+   "key": "manager",
+   "from": "2026-06-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "pets: dog",
+   "kind": "profile",
+   "key": "pets",
+   "from": "2026-07-06",
+   "to": null,
+   "current": true
+  },
+  {
+   "text": "languages: portuguese (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "home_city: Seville (considering, about user)",
+   "kind": "note"
+  },
+  {
+   "text": "partner: someone_else (someone_else, about partner)",
+   "kind": "note"
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

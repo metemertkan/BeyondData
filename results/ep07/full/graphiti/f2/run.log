@@ -1,0 +1,33 @@
+graphiti f2 session  0   390.0s
+graphiti f2 session  1   927.7s
+graphiti f2 session  2   549.8s
+graphiti f2 session  3   467.2s
+graphiti f2 session  4   507.3s
+graphiti f2 session  5   457.7s
+graphiti f2 session  6   732.3s
+graphiti f2 session  7   564.4s
+Error in generating LLM response: Request timed out.
+graphiti f2 session  8 10801.7s  ERROR APITimeoutError: Request timed out.
+graphiti f2 session  9  2297.8s
+graphiti f2 session 10  1495.2s
+graphiti f2 session 11  4043.1s
+graphiti f2 session 12   684.5s
+graphiti f2 session 13   362.3s
+graphiti f2 session 14   274.5s
+graphiti f2 session 15   283.9s
+graphiti f2 session 16   607.6s
+graphiti f2 session 17   653.0s
+graphiti f2 session 18   576.8s
+graphiti f2 session 19   769.5s
+graphiti f2 session 20   572.1s
+graphiti f2 session 21   457.8s
+graphiti f2 session 22   436.6s
+graphiti f2 session 23   393.7s
+graphiti f2 session 24   681.2s
+graphiti f2 session 25   514.5s
+graphiti f2 session 26   580.0s
+graphiti f2 session 27  1515.6s
+LLM returned invalid duplicate_facts idx values [10] (valid range: 0-9 for EXISTING FACTS)
+graphiti f2 session 28   757.7s
+graphiti f2 session 29   910.2s
+graphiti f2 done: 111 items

@@ -1,0 +1,30 @@
+{"idx": 0, "date": "2026-03-02", "s": 96.22, "error": null, "result": {"applied": [{"key": "home_city", "value": "Ghent", "status": "current", "about": "user", "quote": "I live in Ghent.", "date": "2026-03-02"}, {"key": "employer", "value": "Relecloud", "status": "current", "about": "user", "quote": "I'm a data engineer at Relecloud", "date": "2026-03-02"}]}}
+{"idx": 1, "date": "2026-03-08", "s": 84.63, "error": null, "result": {"applied": [{"key": "partner", "value": "Sofia", "status": "current", "about": "user", "quote": "My partner Sofia and I have a son, Milo.", "date": "2026-03-08"}, {"key": "child_birthday", "value": "September", "status": "current", "about": "user", "quote": "Milo turns 4 in September, so I'll need party ideas.", "date": "2026-03-08"}]}}
+{"idx": 2, "date": "2026-03-14", "s": 82.29, "error": null, "result": {"applied": [{"key": "diet", "value": "pescatarian", "status": "current", "about": "user", "quote": "I'm pescatarian and allergic to latex.", "date": "2026-03-14"}, {"key": "allergies", "value": "latex", "status": "current", "about": "user", "quote": "I'm pescatarian and allergic to latex.", "date": "2026-03-14"}]}}
+{"idx": 3, "date": "2026-03-20", "s": 74.73, "error": null, "result": {"applied": [{"key": "usual_drink", "value": "cappuccino", "status": "current", "about": "user", "quote": "my go-to order is a cappuccino", "date": "2026-03-20"}, {"key": "languages", "value": "Italian", "status": "current", "about": "user", "quote": "I've started learning Italian", "date": "2026-03-20"}]}}
+{"idx": 4, "date": "2026-03-26", "s": 83.02, "error": null, "result": {"applied": [{"key": "car", "value": "Volvo V60", "status": "current", "about": "user", "quote": "we have a Volvo V60 for day trips", "date": "2026-03-26"}, {"key": "sport", "value": "swim", "status": "current", "about": "user", "quote": "I swim on Tuesdays, Thursdays and Saturdays", "date": "2026-03-26"}]}}
+{"idx": 5, "date": "2026-04-01", "s": 7.31, "error": null, "result": {"applied": []}}
+{"idx": 6, "date": "2026-04-07", "s": 7.29, "error": null, "result": {"applied": []}}
+{"idx": 7, "date": "2026-04-13", "s": 41.74, "error": null, "result": {"applied": [{"key": "sport", "value": "workouts", "status": "current", "about": "user", "quote": "I'm a bit bored of my workouts lately.", "date": "2026-04-13"}]}}
+{"idx": 8, "date": "2026-04-19", "s": 102.98, "error": null, "result": {"applied": []}}
+{"idx": 9, "date": "2026-04-25", "s": 53.12, "error": null, "result": {"applied": [{"key": "child_birthday", "value": "May", "status": "current", "about": "user", "quote": "Correction: I told you Milo's birthday is in September, but it's actually in May. My mistake!", "date": "2026-04-25"}]}}
+{"idx": 10, "date": "2026-05-01", "s": 7.07, "error": null, "result": {"applied": []}}
+{"idx": 11, "date": "2026-05-07", "s": 121.56, "error": null, "result": {"applied": [{"key": "job_title", "value": "secondary school teacher", "status": "current", "about": "user", "quote": "I started a new job! I'm now a secondary school teacher at Evergreen Labs, and my new manager is Farah.", "date": "2026-05-07"}, {"key": "manager", "value": "Farah", "status": "current", "about": "user", "quote": "I started a new job! I'm now a secondary school teacher at Evergreen Labs, and my new manager is Fara.", "date": "2026-05-07"}]}}
+{"idx": 12, "date": "2026-05-13", "s": 51.03, "error": null, "result": {"applied": [{"key": "diet", "value": "vegetarian", "status": "current", "about": "user", "quote": "I'm not pescatarian any more, I've gone vegetarian.", "date": "2026-05-13"}]}}
+{"idx": 13, "date": "2026-05-19", "s": 6.77, "error": null, "result": {"applied": []}}
+{"idx": 14, "date": "2026-05-25", "s": 38.17, "error": null, "result": {"applied": [{"key": "pets", "value": "dog", "status": "current", "about": "user", "quote": "We adopted a dog called Pixel!", "date": "2026-05-25"}]}}
+{"idx": 15, "date": "2026-05-31", "s": 53.5, "error": null, "result": {"applied": [{"key": "usual_drink", "value": "chai latte", "status": "current", "about": "user", "quote": "I've switched from cappuccino to chai latte. Can't go back now.", "date": "2026-05-31"}]}}
+{"idx": 16, "date": "2026-06-06", "s": 49.15, "error": null, "result": {"applied": []}}
+{"idx": 17, "date": "2026-06-12", "s": 51.26, "error": null, "result": {"applied": [{"key": "home_city", "value": "Tallinn", "status": "current", "about": "user", "quote": "We did it: we moved from Ghent to Tallinn last weekend!", "date": "2026-06-12"}]}}
+{"idx": 18, "date": "2026-06-18", "s": 46.78, "error": null, "result": {"applied": [{"key": "car", "value": "Volvo V60", "status": "ended", "about": "user", "quote": "We sold the Volvo V60.", "date": "2026-06-18"}]}}
+{"idx": 19, "date": "2026-06-24", "s": 7.12, "error": null, "result": {"applied": []}}
+{"idx": 20, "date": "2026-06-30", "s": 7.5, "error": null, "result": {"applied": []}}
+{"idx": 21, "date": "2026-07-06", "s": 45.95, "error": null, "result": {"applied": [{"key": "sport", "value": "cycling", "status": "current", "about": "user", "quote": "I quit swimming and took up cycling instead.", "date": "2026-07-06"}]}}
+{"idx": 22, "date": "2026-07-12", "s": 7.46, "error": null, "result": {"applied": []}}
+{"idx": 23, "date": "2026-07-18", "s": 7.31, "error": null, "result": {"applied": []}}
+{"idx": 24, "date": "2026-07-24", "s": 8.23, "error": null, "result": {"applied": []}}
+{"idx": 25, "date": "2026-07-30", "s": 10.46, "error": null, "result": {"applied": []}}
+{"idx": 26, "date": "2026-08-05", "s": 7.69, "error": null, "result": {"applied": []}}
+{"idx": 27, "date": "2026-08-11", "s": 8.82, "error": null, "result": {"applied": []}}
+{"idx": 28, "date": "2026-08-17", "s": 7.2, "error": null, "result": {"applied": []}}
+{"idx": 29, "date": "2026-08-23", "s": 7.49, "error": null, "result": {"applied": []}}

@@ -1,0 +1,205 @@
+{
+ "items": [
+  {
+   "text": "# Memory",
+   "file": "./MEMORY.md"
+  },
+  {
+   "text": "# Agenda",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "## Budget",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Review current budget status",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Plan for next quarter's expenses",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "## Hiring",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Discuss open positions",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Review candidate shortlists",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Schedule interviews",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "## Offsite",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Finalize offsite date and location",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Confirm guest list and logistics",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Prepare agenda for offsite sessions",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "## AOB (Anything Else)",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Open floor for additional topics",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "- Address any questions or concerns",
+   "file": "./agenda.md"
+  },
+  {
+   "text": "I haven't gotten to know this person yet.",
+   "file": "./human.md"
+  },
+  {
+   "text": "I'm curious about them - not just their preferences, but who they are. What are they building and why does it matter to them? What's their background? How do they like to work? What frustrates them? What excites them?",
+   "file": "./human.md"
+  },
+  {
+   "text": "As we collaborate, I'll build up an understanding of how they think, what they value, and how I can be most useful to them.",
+   "file": "./human.md"
+  },
+  {
+   "text": "## Journal",
+   "file": "./journal.md"
+  },
+  {
+   "text": "### 2026-11-29",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Date**: 2026-11-29",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Time**: 17:35",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Summary**: Started journaling to track progress and thoughts.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- **Notes**:",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- This is a simple way to start journaling.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- I can add more entries as I go.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "- I'll make sure to update this regularly.",
+   "file": "./journal.md"
+  },
+  {
+   "text": "This is a blank starter personality. You must ask the user to provide a personality prompt or preference.",
+   "file": "./persona.md"
+  },
+  {
+   "text": "## Status Update for Priya",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "### Project: Weekly Status",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- **Date**: Friday, November 29, 2026",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- **Current Tasks**:",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- [ ] Task 1",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- [ ] Task 2",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- [ ] Task 3",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- **Completed Tasks**:",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- [x] Task 4",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- [x] Task 5",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- **Next Steps**:",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- Plan and initiate Task 1",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- Review progress on Task 2",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- Finalize Task 3",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "### Notes",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- No significant issues encountered this week.",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- All tasks are on track for completion by the end of the week.",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "- I will provide an updated status next Friday.",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "**Prepared by**: [Your Name]",
+   "file": "./projects/status_updates.md"
+  },
+  {
+   "text": "",
+   "file": "",
+   "kind": "meta",
+   "commits": "1",
+   "agent": "agent-local-bc50a464-b1b7-4dcb-a01c-7a548c082cd9"
+  }
+ ],
+ "s": 0.84,
+ "error": null
+}

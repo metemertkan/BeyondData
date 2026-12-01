@@ -1,0 +1,34 @@
+Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+fastembed not installed - BM25 keyword search disabled. Install it with: pip install "mem0ai[extras]"
+Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+mem0 p1 session  0   579.4s
+mem0 p1 session  1   146.2s
+mem0 p1 session  2   104.5s
+mem0 p1 session  3   108.8s  ERROR AttributeError: 'str' object has no attribute 'get'
+mem0 p1 session  4   120.2s
+mem0 p1 session  5   178.8s
+mem0 p1 session  6   132.8s
+mem0 p1 session  7    99.5s
+mem0 p1 session  8   188.5s
+mem0 p1 session  9   126.0s
+mem0 p1 session 10   104.8s
+mem0 p1 session 11   183.2s
+mem0 p1 session 12   173.1s
+mem0 p1 session 13   139.0s
+mem0 p1 session 14   128.9s
+mem0 p1 session 15   155.2s
+mem0 p1 session 16   136.0s
+mem0 p1 session 17   113.9s
+mem0 p1 session 18   125.0s
+mem0 p1 session 19   121.8s
+mem0 p1 session 20   173.4s
+mem0 p1 session 21   126.5s
+mem0 p1 session 22   119.9s
+mem0 p1 session 23   134.6s
+mem0 p1 session 24   127.5s
+mem0 p1 session 25    97.5s
+mem0 p1 session 26   120.4s
+mem0 p1 session 27   169.1s
+mem0 p1 session 28   128.8s
+mem0 p1 session 29   136.5s
+mem0 p1 done: 60 items

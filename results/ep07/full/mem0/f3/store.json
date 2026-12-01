@@ -1,0 +1,531 @@
+{
+ "items": [
+  {
+   "text": "User asked to shorten the sentence 'Due to the fact that the meeting has been delayed, we will start at a later time.' and was provided: 'The meeting is delayed, so we'll start later.'",
+   "id": "03d2daf7-8ef1-43a5-a166-71ac61506a4a",
+   "created_at": "2026-11-29T23:16:26.699876+00:00",
+   "updated_at": "2026-11-29T23:16:26.699876+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User expressed uncertainty about whether cycling is suitable for them",
+   "id": "042ec5dd-4408-43c3-aa78-526deecce86c",
+   "created_at": "2026-11-29T22:24:40.306919+00:00",
+   "updated_at": "2026-11-29T22:24:40.306919+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned their daughter Mia's birthday is in September 2026, correcting an earlier mention of November",
+   "id": "12bcef93-0a16-4cc8-ac5a-2680a82557aa",
+   "created_at": "2026-11-29T22:08:37.853828+00:00",
+   "updated_at": "2026-11-29T22:08:37.853828+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned driving a Toyota Yaris for weekend trips and doing fencing three times a week",
+   "id": "13d86e69-93e5-423b-86f2-4de46a262d7a",
+   "created_at": "2026-11-29T22:08:37.853788+00:00",
+   "updated_at": "2026-11-29T22:08:37.853788+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a two-line thank-you note to a neighbor who watered their plants, and the assistant provided: 'Thank you so much for looking after our plants. They look happier than when we left!'",
+   "id": "19e43d38-6e54-4c79-acaa-1b2a64273479",
+   "created_at": "2026-11-29T23:43:08.586043+00:00",
+   "updated_at": "2026-11-29T23:43:08.586043+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned seeing an opening at Brightwave and considering applying but likely not doing so",
+   "id": "1a9c1b1b-e4c7-4634-96bb-16530b90441d",
+   "created_at": "2026-11-29T22:15:15.343032+00:00",
+   "updated_at": "2026-11-29T22:15:15.343032+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User adopted a rabbit named Biscuit and asked for tips on the first weeks of care",
+   "id": "1c053f85-f2db-4808-b08a-0dad089b9052",
+   "created_at": "2026-11-29T23:16:26.699720+00:00",
+   "updated_at": "2026-11-29T23:16:26.699720+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User sometimes daydreams about living in Ljubljana, describing it as a nice thought rather than a real plan",
+   "id": "2825eb10-e87f-4b18-ae3d-6d2945b4f399",
+   "created_at": "2026-11-29T22:29:17.381768+00:00",
+   "updated_at": "2026-11-29T22:29:17.381768+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned they are pescatarian for this month and asked for recipe ideas, so the assistant adjusted their suggestions",
+   "id": "2b1f902b-5a13-4420-9fd9-526fd3faf12d",
+   "created_at": "2026-11-29T23:56:09.626568+00:00",
+   "updated_at": "2026-11-29T23:56:09.626568+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how to keep basil fresh longer, and the assistant recommended trimming the stems and keeping it in a glass of water on the counter like flowers",
+   "id": "36877831-ebfe-490f-ad3d-89d670befef8",
+   "created_at": "2026-11-29T22:15:15.343022+00:00",
+   "updated_at": "2026-11-29T22:15:15.343022+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested an out-of-office message for next Monday, and the assistant provided: 'I'm out of the office on Monday and will reply when I'm back on Tuesday. For urgent matters, please contact the team inbox.'",
+   "id": "380e4aab-7426-46dd-a1ab-c59ad4a199c1",
+   "created_at": "2026-11-29T22:34:33.479231+00:00",
+   "updated_at": "2026-11-29T22:34:33.479231+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User was advised to try a short walk, a glass of water, and a 20-minute task to stay focused during the afternoon slump",
+   "id": "3a6868f6-ee74-4016-bfd7-4aeb298808d1",
+   "created_at": "2026-11-29T21:49:17.659440+00:00",
+   "updated_at": "2026-11-29T21:49:17.659440+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a gentle way to say no to extra work, and the assistant provided: 'I'd like to help, but I'm at capacity this week. Could we look at it next week, or decide what to drop?'",
+   "id": "3e1f2800-2302-4ccf-aa07-2f4925b8a83f",
+   "created_at": "2026-11-29T23:43:08.586081+00:00",
+   "updated_at": "2026-11-29T23:43:08.586081+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a friendlier rephrasing of 'Send me the file by noon.' and was provided with: 'Could you send me the file by noon? Thanks a lot!'",
+   "id": "41d64dfa-cd24-4f72-aa7a-74a63050c34e",
+   "created_at": "2026-11-30T00:05:26.173638+00:00",
+   "updated_at": "2026-11-30T00:05:26.173638+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a checklist for packing a weekend bag, which included clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication",
+   "id": "47551b0a-a618-4af4-b18d-fefdee9b579a",
+   "created_at": "2026-11-29T22:08:37.853811+00:00",
+   "updated_at": "2026-11-29T22:08:37.853811+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned feeling bored with their current workout routine and is considering trying cycling as a new activity",
+   "id": "4a0ac713-5b87-4abe-a5d0-0e6345beedf0",
+   "created_at": "2026-11-29T22:24:40.306891+00:00",
+   "updated_at": "2026-11-29T22:24:40.306891+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User was recommended to keep routines simple, provide a quiet space, and be patient for the first few weeks with their new rabbit Biscuit",
+   "id": "4afed88d-49b2-4742-8c67-1445477fc1c6",
+   "created_at": "2026-11-29T22:48:00.599289+00:00",
+   "updated_at": "2026-11-29T22:48:00.599289+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked what to check before signing a phone contract and was advised to consider total cost over the term, data allowance, roaming fees, and cancellation terms",
+   "id": "4d04afd4-26aa-4c45-8132-4f18ee7173a4",
+   "created_at": "2026-11-30T00:05:26.173614+00:00",
+   "updated_at": "2026-11-30T00:05:26.173614+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a friendlier rephrasing of 'Send me the file by noon.' The assistant provided: 'Could you send me the file by noon? Thanks a lot!'",
+   "id": "4e632902-e1ff-4481-b1cd-7bf881b3b4f1",
+   "created_at": "2026-11-29T21:39:31.519308+00:00",
+   "updated_at": "2026-11-29T21:39:31.519308+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked about things to check before signing a phone contract. The assistant listed: total cost over the term, data allowance, roaming fees, and cancellation terms",
+   "id": "50b079a2-275f-47e2-b4c5-dcbedbdbfb68",
+   "created_at": "2026-11-29T21:44:13.693967+00:00",
+   "updated_at": "2026-11-29T21:44:13.693967+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a good way to stay focused in the afternoon slump and was recommended a short walk, a glass of water, and one small task that can be finished in 20 minutes",
+   "id": "58aefc1d-ab21-4f51-8c0e-2c58301d648c",
+   "created_at": "2026-11-29T23:56:09.626507+00:00",
+   "updated_at": "2026-11-29T23:56:09.626507+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a 20-minute stretching routine for after work and was recommended: neck rolls, shoulder circles, a hamstring stretch, a hip flexor lunge and child's pose, with about four minutes each",
+   "id": "5a98844d-63be-46d2-af32-412aa9dfecbd",
+   "created_at": "2026-11-30T00:04:21.100075+00:00",
+   "updated_at": "2026-11-30T00:04:21.100075+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User follows a paleo diet and has a sesame allergy",
+   "id": "5c9be52e-6024-4e5d-8be2-8fe7e266f1cb",
+   "created_at": "2026-11-29T21:44:13.693994+00:00",
+   "updated_at": "2026-11-29T21:44:13.693994+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a two-line thank-you note to a neighbor who watered their plants, and the assistant provided: 'Thank you so much for looking after our plants. They look happier than when we left!'",
+   "id": "5fe91e14-ec60-427b-a0e5-746f43eeee4b",
+   "created_at": "2026-11-29T22:57:58.180434+00:00",
+   "updated_at": "2026-11-29T22:57:58.180434+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for the difference between 'affect' and 'effect' and was reminded that 'affect' is usually the verb (to influence) and 'effect' is usually the noun (the result)",
+   "id": "622ab0fc-fa1c-4940-b4b5-f3d83943f8ad",
+   "created_at": "2026-11-30T00:04:21.100102+00:00",
+   "updated_at": "2026-11-30T00:04:21.100102+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned their food preferences and allergies to the assistant, who acknowledged and noted to keep it in mind for future food suggestions",
+   "id": "62fbab2d-85d7-4d9c-b50c-53594b1f7d53",
+   "created_at": "2026-11-29T21:44:13.694004+00:00",
+   "updated_at": "2026-11-29T21:44:13.694004+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User was recommended to start journaling by writing three lines each evening: one thing that happened, one thing they felt, and one thing they're grateful for",
+   "id": "632b4c8d-fff3-4b94-ab6a-bb9acd47b131",
+   "created_at": "2026-11-29T21:53:19.695136+00:00",
+   "updated_at": "2026-11-29T21:53:19.695136+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how to make their houseplants survive the summer heat and was advised to water early in the morning, move them away from hot windows, and check the soil before watering again",
+   "id": "643e43fb-ca4e-4818-868f-3fedc70a550e",
+   "created_at": "2026-11-29T23:53:08.431827+00:00",
+   "updated_at": "2026-11-29T23:53:08.431827+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User left Northwind and is now a physiotherapist at Litware, reporting to Wanda as of November 29, 2026",
+   "id": "6c1f5bac-d5ea-4cbc-adfd-362f785e1122",
+   "created_at": "2026-11-29T22:43:05.882178+00:00",
+   "updated_at": "2026-11-29T22:43:05.882178+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a two-line thank-you note to a neighbor who watered their plants and was provided: 'Thank you so much for looking after our plants. They look happier than when we left!'",
+   "id": "6d94ca72-73ed-40fa-899d-b00f8c8b80df",
+   "created_at": "2026-11-29T23:16:26.699829+00:00",
+   "updated_at": "2026-11-29T23:16:26.699829+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User converted notes into a tidy agenda: 1. Budget review 2. Hiring update 3. Offsite planning 4. Any other business",
+   "id": "7164acf6-c245-4e2a-946f-2443609a9018",
+   "created_at": "2026-11-29T23:16:26.699965+00:00",
+   "updated_at": "2026-11-29T23:16:26.699965+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User moved from Innsbruck to Leeds last weekend and celebrated the move with the assistant",
+   "id": "7290b6eb-c0bf-42b1-892e-9c1ddf84ff87",
+   "created_at": "2026-11-29T23:43:08.586062+00:00",
+   "updated_at": "2026-11-29T23:43:08.586062+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User adopted a rabbit named Biscuit and is seeking tips for the first weeks of care",
+   "id": "761c35cc-1bbf-42ed-9fd4-fbe555a9df81",
+   "created_at": "2026-11-29T22:48:00.599246+00:00",
+   "updated_at": "2026-11-29T22:48:00.599246+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for tips for a long train journey and was recommended to bring snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning",
+   "id": "7fed0094-5ac1-4b3e-9de4-425b27e7fe5a",
+   "created_at": "2026-11-29T23:16:26.699900+00:00",
+   "updated_at": "2026-11-29T23:16:26.699900+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for tips for a long train journey, and the assistant recommended bringing snacks, a charged power bank, headphones, a downloaded show, and a layer for the air conditioning",
+   "id": "80342d6f-f76b-4f5f-84d6-620ec7b722dd",
+   "created_at": "2026-11-29T22:08:37.853835+00:00",
+   "updated_at": "2026-11-29T22:08:37.853835+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User practices fencing three times a week",
+   "id": "846d9dda-c182-4465-8fef-59d6f60d4715",
+   "created_at": "2026-11-29T21:53:19.695123+00:00",
+   "updated_at": "2026-11-29T21:53:19.695123+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User drives a Toyota Yaris primarily for weekend trips",
+   "id": "87705823-70e9-4f5a-bc57-ad7b24093b4b",
+   "created_at": "2026-11-29T21:53:19.695078+00:00",
+   "updated_at": "2026-11-29T21:53:19.695078+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked to shorten the sentence 'Due to the fact that the meeting has been delayed, we will start at a later time.' and the assistant provided: 'The meeting is delayed, so we'll start later.'",
+   "id": "8ca224fb-05e7-44cf-b0fa-cbad50e0bfc8",
+   "created_at": "2026-11-29T22:20:43.019650+00:00",
+   "updated_at": "2026-11-29T22:20:43.019650+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for three fun names for a team quiz and was recommended 'Quizzly Bears', 'The Know-It-Owls', and 'Trivia Newton John'",
+   "id": "8d4bb883-ab1e-4a8a-a65a-a6a981de9c96",
+   "created_at": "2026-11-29T22:48:00.599303+00:00",
+   "updated_at": "2026-11-29T22:48:00.599303+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for an explanation of compound interest, and the assistant explained it as earning interest on interest, with growth accelerating over time",
+   "id": "8f0ef241-ac5f-45ac-bd46-0a66a203b851",
+   "created_at": "2026-11-29T22:15:15.342989+00:00",
+   "updated_at": "2026-11-29T22:15:15.342989+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User's manager, Emeka, requires a short status update every Friday, and the assistant provided a structure: finished tasks, next tasks, and blockers",
+   "id": "8fd52696-50a9-47ee-bc53-83e1bcb32c5b",
+   "created_at": "2026-11-29T21:58:45.122124+00:00",
+   "updated_at": "2026-11-29T21:58:45.122124+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested a birthday message for a coworker they don't know well, and the assistant provided: 'Happy birthday! Hope you have a lovely day and a great year ahead.'",
+   "id": "9078d7d4-77d0-4535-b5ec-e9b0882c7448",
+   "created_at": "2026-11-29T23:43:08.586032+00:00",
+   "updated_at": "2026-11-29T23:43:08.586032+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User is in Vienna for a conference and will return home on Friday",
+   "id": "92adfc5b-9457-4d89-8a94-f201a63ca9e1",
+   "created_at": "2026-11-29T22:20:43.019677+00:00",
+   "updated_at": "2026-11-29T22:20:43.019677+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User requested three fun names for a team quiz and was provided: 'Quizzly Bears', 'The Know-It-Owls', and 'Trivia Newton John'",
+   "id": "98c823a2-4cf2-4ed0-9aee-f69f7bdfaa6b",
+   "created_at": "2026-11-29T23:16:26.699772+00:00",
+   "updated_at": "2026-11-29T23:16:26.699772+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked about rest duration between interval sprints, and the assistant recommended resting two to three times as long as the sprint itself",
+   "id": "9a4610b0-5855-4b91-9d51-a138f82107ea",
+   "created_at": "2026-11-29T21:58:45.122135+00:00",
+   "updated_at": "2026-11-29T21:58:45.122135+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User needs a checklist for packing a weekend bag, which includes clothes for two days, toiletries, chargers, a book, a reusable bottle, and any medication",
+   "id": "9b4e3755-c521-45bb-9428-a5d0e3921484",
+   "created_at": "2026-11-29T21:58:45.122088+00:00",
+   "updated_at": "2026-11-29T21:58:45.122088+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User transitioned from Northwind to Litware as a physiotherapist, reporting to Wanda, around November 22, 2026",
+   "id": "9fc459fb-76c5-4650-92c5-974741a4df82",
+   "created_at": "2026-11-29T23:16:26.699629+00:00",
+   "updated_at": "2026-11-29T23:16:26.699629+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a simple way to start journaling and was recommended to write three lines each evening: one thing that happened, one thing they felt, and one thing they're grateful for",
+   "id": "a096c1cc-df96-4e66-b6d6-13b1de3f54c8",
+   "created_at": "2026-11-29T23:58:46.669358+00:00",
+   "updated_at": "2026-11-29T23:58:46.669358+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User is currently learning Polish using a language app",
+   "id": "a1bb203a-81d0-4a15-92b7-a53025925fdc",
+   "created_at": "2026-11-29T21:49:17.659401+00:00",
+   "updated_at": "2026-11-29T21:49:17.659401+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for help planning a picnic menu for six people and was recommended sandwiches, a grain salad, fruit, crisps, something sweet, and plenty of water",
+   "id": "a96ec20a-4733-486d-a35c-ecfcbd02d62b",
+   "created_at": "2026-11-29T23:47:14.783784+00:00",
+   "updated_at": "2026-11-29T23:47:14.783784+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned needing party ideas for their daughter Mia's 4th birthday in November 2026",
+   "id": "afd96987-6f9d-4845-9dca-7901eb05ace3",
+   "created_at": "2026-11-29T21:39:31.519319+00:00",
+   "updated_at": "2026-11-29T21:39:31.519319+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how to clean a cast-iron pan and was instructed to rinse with hot water, scrub with salt if needed, dry it on the hob, then rub in a little oil",
+   "id": "b479962f-07c1-4599-9cfa-17f829807c3c",
+   "created_at": "2026-11-29T23:47:14.783812+00:00",
+   "updated_at": "2026-11-29T23:47:14.783812+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User quit fencing and started bouldering instead, and they are enjoying it so far",
+   "id": "b4e4bb74-2a27-4ad1-a1bc-f00cede1060f",
+   "created_at": "2026-11-30T00:00:57.479012+00:00",
+   "updated_at": "2026-11-30T00:00:57.479012+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User was recommended to ask the following questions at the end of an interview: 'What does success look like after six months?', 'What is the team's biggest challenge?', and 'How is feedback given?'",
+   "id": "bc22633f-52b6-4443-9708-1cfede82494c",
+   "created_at": "2026-11-29T22:43:05.882222+00:00",
+   "updated_at": "2026-11-29T22:43:05.882222+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a birthday message for a coworker they don't know well, and the assistant provided: 'Happy birthday! Hope you have a lovely day and a great year ahead.'",
+   "id": "bf882ade-3395-4ff3-accc-d0613caf389e",
+   "created_at": "2026-11-29T22:57:58.180407+00:00",
+   "updated_at": "2026-11-29T22:57:58.180407+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a birthday message for a coworker and was provided: 'Happy birthday! Hope you have a lovely day and a great year ahead.'",
+   "id": "c15acf25-78e5-4060-b110-49e764b0e46a",
+   "created_at": "2026-11-29T23:16:26.699804+00:00",
+   "updated_at": "2026-11-29T23:16:26.699804+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for board game suggestions for four adults who enjoy strategy",
+   "id": "c85ae86d-15c3-4b67-8f3f-5781ca01e9d7",
+   "created_at": "2026-11-29T21:39:31.519295+00:00",
+   "updated_at": "2026-11-29T21:39:31.519295+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User always orders a matcha latte instead of their old americano",
+   "id": "cb52f633-3ade-4cf8-bb81-0a465efd8076",
+   "created_at": "2026-11-30T00:00:00.832601+00:00",
+   "updated_at": "2026-11-30T00:00:00.832601+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User's partner is named Maren, and they have a daughter named Mia who will turn 4 in November 2026",
+   "id": "ccd72558-36b2-4e50-a543-c8fbd17dea6b",
+   "created_at": "2026-11-29T21:39:31.519261+00:00",
+   "updated_at": "2026-11-29T21:39:31.519261+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how long to boil an egg for a soft yolk and the assistant recommended about six and a half minutes from boiling, then cooling it in cold water",
+   "id": "ce4e1b53-07a3-4943-8dd4-191e8b9f7ecd",
+   "created_at": "2026-11-29T22:20:43.019688+00:00",
+   "updated_at": "2026-11-29T22:20:43.019688+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how to help their houseplants survive the summer heat, and the assistant recommended watering early in the morning, moving them away from hot windows, and checking the soil before watering again",
+   "id": "cebce22a-d20e-4b78-b6ae-0caa2db5de75",
+   "created_at": "2026-11-29T22:39:02.604405+00:00",
+   "updated_at": "2026-11-29T22:39:02.604405+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User sold their Toyota Yaris this week and decided not to replace it, transitioning to car-free transportation",
+   "id": "d38c96f1-5ff6-4c80-9857-95b944acf268",
+   "created_at": "2026-11-29T23:16:26.699937+00:00",
+   "updated_at": "2026-11-29T23:16:26.699937+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User was recommended to ask specific interview questions at the end of an interview: 'What does success look like after six months?', 'What is the team's biggest challenge?', and 'How is feedback given?'",
+   "id": "d5ff69ad-d26f-450f-9237-5a2754c897ee",
+   "created_at": "2026-11-29T23:16:26.699853+00:00",
+   "updated_at": "2026-11-29T23:16:26.699853+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked how to remove a red wine stain from a cotton shirt, and the assistant recommended blotting, rinsing with cold water from the back, treating with dish soap and white vinegar, then washing",
+   "id": "d646938a-e293-4698-b204-ae88670aa4f6",
+   "created_at": "2026-11-29T22:34:33.479196+00:00",
+   "updated_at": "2026-11-29T22:34:33.479196+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User adopted a rabbit named Biscuit and asked for tips on the first weeks, and the assistant recommended keeping routines simple, providing a quiet space, and being patient for the first few weeks",
+   "id": "df5c991d-fc74-49f0-9dbf-759bca29fbed",
+   "created_at": "2026-11-29T23:43:08.586006+00:00",
+   "updated_at": "2026-11-29T23:43:08.586006+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User's name is Lars and works as a backend developer at Northwind. They live in Innsbruck",
+   "id": "e0abefa6-09c5-497b-bca5-8c229a85bd6c",
+   "created_at": "2026-11-29T21:33:04.657771+00:00",
+   "updated_at": "2026-11-29T21:33:04.657771+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned their colleague Charlie is vegan and requested a team-lunch idea that works for Charlie too",
+   "id": "e7aaf571-7d78-4194-8ef1-026a9d128d64",
+   "created_at": "2026-11-29T23:58:46.669322+00:00",
+   "updated_at": "2026-11-29T23:58:46.669322+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a book club name suggestion and was recommended 'Between the Lines' or 'Chapter and Verse'",
+   "id": "e851ffa1-4e56-48b6-865f-914fbbc87944",
+   "created_at": "2026-11-29T22:24:40.306930+00:00",
+   "updated_at": "2026-11-29T22:24:40.306930+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for the difference between 'affect' and 'effect', and the assistant explained that 'affect' is usually the verb (to influence) and 'effect' is usually the noun (the result)",
+   "id": "ea643b42-33f4-4472-9c62-0de54cc4c2c3",
+   "created_at": "2026-11-29T22:39:02.604433+00:00",
+   "updated_at": "2026-11-29T22:39:02.604433+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a polite way to decline a meeting they don't need to attend, and the assistant provided: 'Thanks for including me. I don't think I'm needed for this one, but please send the notes and I'll follow up.'",
+   "id": "f055e9b3-7cde-49c9-b59f-c4fd948bf4a4",
+   "created_at": "2026-11-29T23:43:08.586072+00:00",
+   "updated_at": "2026-11-29T23:43:08.586072+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for good questions to ask at the end of an interview and was recommended: 'What does success look like after six months?', 'What is the team's biggest challenge?', and 'How is feedback given?'",
+   "id": "f43b4e97-ed5b-444c-92ab-069481654817",
+   "created_at": "2026-11-29T23:53:08.431799+00:00",
+   "updated_at": "2026-11-29T23:53:08.431799+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for the best way to learn keyboard shortcuts and was recommended to pick three daily shortcuts, place them on a sticky note, and add one more each week",
+   "id": "f86179d5-6aa2-45e2-832c-32abac022066",
+   "created_at": "2026-11-30T00:00:57.479039+00:00",
+   "updated_at": "2026-11-30T00:00:57.479039+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User's usual coffee-shop order is an americano",
+   "id": "f874fe65-5d14-4d71-abb9-936ec88c1bb0",
+   "created_at": "2026-11-29T21:49:17.659430+00:00",
+   "updated_at": "2026-11-29T21:49:17.659430+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User asked for a quick weeknight dinner option that doesn't require an oven, and the assistant recommended a stir-fry with sliced vegetables cooked hot and fast, finished with a sauce",
+   "id": "febac819-ef5c-46c0-8e6e-98f1b2b18245",
+   "created_at": "2026-11-29T22:29:17.381737+00:00",
+   "updated_at": "2026-11-29T22:29:17.381737+00:00",
+   "metadata": null
+  },
+  {
+   "text": "User mentioned their coffee-shop order and language learning habit in separate messages",
+   "id": "ff09b35b-4c22-4281-a1de-52d2f5b8b0a9",
+   "created_at": "2026-11-29T21:49:17.659450+00:00",
+   "updated_at": "2026-11-29T21:49:17.659450+00:00",
+   "metadata": null
+  }
+ ],
+ "s": 0.0,
+ "error": null
+}

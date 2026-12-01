@@ -1,0 +1,30 @@
+{"idx": 0, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Porto\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"Porto is home\"}, {\"key\": \"job_title\", \"value\": \"journalist\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"work as a journalist at Juniper Works\"}]}"}
+{"idx": 1, "raw": "{\"statements\": [{\"key\": \"child_birthday\", \"value\": \"October\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"Lina turns 7 in October, so I'll need party ideas.\"}]}"}
+{"idx": 2, "raw": "{\"statements\": [{\"key\": \"diet\", \"value\": \"vegan\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\"}, {\"key\": \"allergies\", \"value\": \"penicillin\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"For meal ideas, keep in mind that I'm vegan and allergic to penicillin.\"}]}"}
+{"idx": 3, "raw": "{\"statements\": [{\"key\": \"languages\", \"value\": \"Greek\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm learning Greek at the moment, mostly with an app.\"}, {\"key\": \"usual_drink\", \"value\": \"cappuccino\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"my usual coffee-shop order is a cappuccino.\"}]}"}
+{"idx": 4, "raw": "{\"statements\": [{\"key\": \"car\", \"value\": \"Skoda Octavia\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I drive a Skoda Octavia, mostly for weekend trips.\"}, {\"key\": \"sport\", \"value\": \"running\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I go running three times a week.\"}]}"}
+{"idx": 5, "raw": "{\"statements\": []}"}
+{"idx": 6, "raw": "{\"statements\": []}"}
+{"idx": 7, "raw": "{\"statements\": [{\"key\": \"correction\", \"value\": \"Lina's birthday\", \"status\": \"correction\", \"about\": \"someone_else\", \"quote\": \"Oops, I got it wrong earlier: Lina's birthday isn't in October, it's in November.\"}]}"}
+{"idx": 8, "raw": "{\"statements\": [{\"key\": \"considering\", \"value\": \"apply to Ironleaf\", \"status\": \"considering\", \"about\": \"user\", \"quote\": \"I saw an opening at Ironleaf. I might apply, but honestly I probably won't.\"}]}"}
+{"idx": 9, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Malmo\", \"status\": \"considering\", \"about\": \"user\", \"quote\": \"Sometimes I daydream about living in Malmo. Not a real plan, just a nice thought.\"}]}"}
+{"idx": 10, "raw": "{\"statements\": []}"}
+{"idx": 11, "raw": "{\"statements\": [{\"key\": \"employer\", \"value\": \"VanArsdel\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\"}, {\"key\": \"job_title\", \"value\": \"marketing lead\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.\"}, {\"key\": \"manager\", \"value\": \"Dmitri\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmit,ri.\"}]}"}
+{"idx": 12, "raw": "{\"statements\": []}"}
+{"idx": 13, "raw": "{\"statements\": []}"}
+{"idx": 14, "raw": "{\"statements\": []}"}
+{"idx": 15, "raw": "{\"statements\": []}"}
+{"idx": 16, "raw": "{\"statements\": []}"}
+{"idx": 17, "raw": "{\"statements\": []}"}
+{"idx": 18, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Graz\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"We did it: we moved from Porto to Graz last weekend!\"}]}"}
+{"idx": 19, "raw": "{\"statements\": [{\"key\": \"diet\", \"value\": \"vegetarian\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.\"}]}"}
+{"idx": 20, "raw": "{\"statements\": [{\"key\": \"sport\", \"value\": \"workouts\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm a bit bored of my workouts lately.\"}]}"}
+{"idx": 21, "raw": "{\"statements\": [{\"key\": \"home_city\", \"value\": \"Prague\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I'm in Prague this week for a conference. Back home on Friday.\"}]}"}
+{"idx": 22, "raw": "{\"statements\": [{\"key\": \"usual_drink\", \"value\": \"chai latte\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"These days I always order a chai latte instead of my old cappuccino.\"}]}"}
+{"idx": 23, "raw": "{\"statements\": [{\"key\": \"sport\", \"value\": \"tennis\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"I quit running and took up tennis instead.\"}]}"}
+{"idx": 24, "raw": "{\"statements\": [{\"key\": \"car\", \"value\": \"car-free\", \"status\": \"current\", \"about\": \"user\", \"quote\": \"We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.\"}]}"}
+{"idx": 25, "raw": "{\"statements\": []}"}
+{"idx": 26, "raw": "{\"statements\": [{\"key\": \"diet\", \"value\": \"pescatarian\", \"status\": \"someone_else\", \"about\": \"morgan\", \"quote\": \"My colleague Morgan is pescatarian, so I need a team-lunch idea that works for Morgan too.\"}]}"}
+{"idx": 27, "raw": "{\"statements\": []}"}
+{"idx": 28, "raw": "{\"statements\": []}"}
+{"idx": 29, "raw": "{\"statements\": []}"}

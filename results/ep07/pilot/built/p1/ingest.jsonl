@@ -1,0 +1,30 @@
+{"idx": 0, "date": "2026-03-02", "s": 60.84, "error": null, "result": {"applied": [{"key": "home_city", "value": "Porto", "status": "current", "about": "user", "quote": "Porto is home", "date": "2026-03-02"}, {"key": "job_title", "value": "journalist", "status": "current", "about": "user", "quote": "work as a journalist at Juniper Works", "date": "2026-03-02"}]}}
+{"idx": 1, "date": "2026-03-08", "s": 31.52, "error": null, "result": {"applied": [{"key": "child_birthday", "value": "October", "status": "current", "about": "user", "quote": "Lina turns 7 in October, so I'll need party ideas.", "date": "2026-03-08"}]}}
+{"idx": 2, "date": "2026-03-14", "s": 60.77, "error": null, "result": {"applied": [{"key": "diet", "value": "vegan", "status": "current", "about": "user", "quote": "For meal ideas, keep in mind that I'm vegan and allergic to penicillin.", "date": "2026-03-14"}, {"key": "allergies", "value": "penicillin", "status": "current", "about": "user", "quote": "For meal ideas, keep in mind that I'm vegan and allergic to penicillin.", "date": "2026-03-14"}]}}
+{"idx": 3, "date": "2026-03-20", "s": 55.33, "error": null, "result": {"applied": [{"key": "languages", "value": "Greek", "status": "current", "about": "user", "quote": "I'm learning Greek at the moment, mostly with an app.", "date": "2026-03-20"}, {"key": "usual_drink", "value": "cappuccino", "status": "current", "about": "user", "quote": "my usual coffee-shop order is a cappuccino.", "date": "2026-03-20"}]}}
+{"idx": 4, "date": "2026-03-26", "s": 51.01, "error": null, "result": {"applied": [{"key": "car", "value": "Skoda Octavia", "status": "current", "about": "user", "quote": "I drive a Skoda Octavia, mostly for weekend trips.", "date": "2026-03-26"}, {"key": "sport", "value": "running", "status": "current", "about": "user", "quote": "I go running three times a week.", "date": "2026-03-26"}]}}
+{"idx": 5, "date": "2026-04-01", "s": 5.45, "error": null, "result": {"applied": []}}
+{"idx": 6, "date": "2026-04-07", "s": 5.47, "error": null, "result": {"applied": []}}
+{"idx": 7, "date": "2026-04-13", "s": 23.6, "error": null, "result": {"applied": []}}
+{"idx": 8, "date": "2026-04-19", "s": 22.12, "error": null, "result": {"applied": []}}
+{"idx": 9, "date": "2026-04-25", "s": 22.1, "error": null, "result": {"applied": []}}
+{"idx": 10, "date": "2026-05-01", "s": 3.73, "error": null, "result": {"applied": []}}
+{"idx": 11, "date": "2026-05-07", "s": 64.74, "error": null, "result": {"applied": [{"key": "employer", "value": "VanArsdel", "status": "current", "about": "user", "quote": "I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.", "date": "2026-05-07"}, {"key": "job_title", "value": "marketing lead", "status": "current", "about": "user", "quote": "I left Juniper Works. As of this week I'm a marketing lead at VanArsdel, reporting to Dmitri.", "date": "2026-05-07"}]}}
+{"idx": 12, "date": "2026-05-13", "s": 3.85, "error": null, "result": {"applied": []}}
+{"idx": 13, "date": "2026-05-19", "s": 3.57, "error": null, "result": {"applied": []}}
+{"idx": 14, "date": "2026-05-25", "s": 3.87, "error": null, "result": {"applied": []}}
+{"idx": 15, "date": "2026-05-31", "s": 4.29, "error": null, "result": {"applied": []}}
+{"idx": 16, "date": "2026-06-06", "s": 3.73, "error": null, "result": {"applied": []}}
+{"idx": 17, "date": "2026-06-12", "s": 3.64, "error": null, "result": {"applied": []}}
+{"idx": 18, "date": "2026-06-18", "s": 16.6, "error": null, "result": {"applied": [{"key": "home_city", "value": "Graz", "status": "current", "about": "user", "quote": "We did it: we moved from Porto to Graz last weekend!", "date": "2026-06-18"}]}}
+{"idx": 19, "date": "2026-06-24", "s": 17.97, "error": null, "result": {"applied": [{"key": "diet", "value": "vegetarian", "status": "current", "about": "user", "quote": "Heads-up: since this month I'm vegetarian, so please adjust any recipe ideas.", "date": "2026-06-24"}]}}
+{"idx": 20, "date": "2026-06-30", "s": 17.3, "error": null, "result": {"applied": [{"key": "sport", "value": "workouts", "status": "current", "about": "user", "quote": "I'm a bit bored of my workouts lately.", "date": "2026-06-30"}]}}
+{"idx": 21, "date": "2026-07-06", "s": 19.7, "error": null, "result": {"applied": [{"key": "home_city", "value": "Prague", "status": "current", "about": "user", "quote": "I'm in Prague this week for a conference. Back home on Friday.", "date": "2026-07-06"}]}}
+{"idx": 22, "date": "2026-07-12", "s": 23.87, "error": null, "result": {"applied": [{"key": "usual_drink", "value": "chai latte", "status": "current", "about": "user", "quote": "These days I always order a chai latte instead of my old cappuccino.", "date": "2026-07-12"}]}}
+{"idx": 23, "date": "2026-07-18", "s": 19.04, "error": null, "result": {"applied": [{"key": "sport", "value": "tennis", "status": "current", "about": "user", "quote": "I quit running and took up tennis instead.", "date": "2026-07-18"}]}}
+{"idx": 24, "date": "2026-07-24", "s": 22.56, "error": null, "result": {"applied": [{"key": "car", "value": "car-free", "status": "current", "about": "user", "quote": "We sold the Skoda Octavia. We realised we hardly used it, so we're car-free now.", "date": "2026-07-24"}]}}
+{"idx": 25, "date": "2026-07-30", "s": 5.99, "error": null, "result": {"applied": []}}
+{"idx": 26, "date": "2026-08-05", "s": 25.75, "error": null, "result": {"applied": []}}
+{"idx": 27, "date": "2026-08-11", "s": 5.47, "error": null, "result": {"applied": []}}
+{"idx": 28, "date": "2026-08-17", "s": 5.14, "error": null, "result": {"applied": []}}
+{"idx": 29, "date": "2026-08-23", "s": 4.26, "error": null, "result": {"applied": []}}

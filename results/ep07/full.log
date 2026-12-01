@@ -1,0 +1,182 @@
+Sun Nov 29 09:34:59 PM CET 2026
+21:34:59 full: ['none', 'transcript', 'built', 'built_v2', 'mem0', 'cognee', 'graphiti'] x ['f0', 'f1', 'f2', 'f3']
+21:35:00 none f1 exit 0 in 0 s
+21:35:00 none f0 exit 0 in 0 s
+21:35:00 none f2 exit 0 in 0 s
+21:35:00 none f3 exit 0 in 0 s
+21:35:00 none finished in 0 s
+21:35:18 transcript f2 exit 0 in 19 s
+21:35:18 transcript f3 exit 0 in 19 s
+21:35:18 transcript f0 exit 0 in 19 s
+21:35:18 transcript f1 exit 0 in 19 s
+21:35:18 transcript finished in 19 s
+21:55:09 built f1 exit 0 in 1190 s
+21:57:09 built f2 exit 0 in 1311 s
+21:57:10 built f3 exit 0 in 1311 s
+21:57:50 built f0 exit 0 in 1352 s
+21:57:50 built finished in 1352 s
+22:18:20 built_v2 f1 exit 0 in 1230 s
+22:19:10 built_v2 f2 exit 0 in 1280 s
+22:19:43 built_v2 f3 exit 0 in 1313 s
+22:20:12 built_v2 f0 exit 0 in 1342 s
+22:20:12 built_v2 finished in 1342 s
+00:49:10 mem0 f0 exit 0 in 8938 s
+00:50:08 mem0 f2 exit 0 in 8996 s
+00:58:37 mem0 f1 exit 0 in 9504 s
+01:06:31 mem0 f3 exit 0 in 9979 s
+01:06:31 mem0 finished in 9979 s
+09:32:01 cognee f3 exit 0 in 30330 s
+10:52:33 cognee f1 exit 0 in 35162 s
+12:17:15 cognee f0 exit 0 in 40244 s
+13:35:49 cognee f2 exit 0 in 44958 s
+13:35:49 cognee finished in 44958 s
+20:10:02 graphiti f1 exit 0 in 23653 s
+23:04:36 graphiti f3 exit 0 in 34127 s
+23:07:05 graphiti f2 exit 0 in 34276 s
+00:20:12 graphiti f0 exit 0 in 38662 s
+00:20:12 graphiti finished in 38662 s
+870 prompts to answer (0 cached)
+25/870
+50/870
+75/870
+100/870
+125/870
+150/870
+175/870
+200/870
+225/870
+250/870
+275/870
+300/870
+325/870
+350/870
+375/870
+400/870
+425/870
+450/870
+475/870
+500/870
+525/870
+550/870
+575/870
+600/870
+625/870
+650/870
+675/870
+700/870
+725/870
+750/870
+775/870
+800/870
+825/870
+850/870
+# Episode 7 summary (full)
+
+## Replies (all questions)
+
+| Design | right | stale | trap | both | declined | other | of |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 16 | 0 | 0 | 0 | 152 | 0 | 168 |
+| transcript | 144 | 19 | 0 | 2 | 0 | 3 | 168 |
+| mem0 | 139 | 23 | 0 | 2 | 1 | 3 | 168 |
+| graphiti | 109 | 21 | 6 | 4 | 28 | 0 | 168 |
+| cognee | 120 | 32 | 14 | 0 | 2 | 0 | 168 |
+| built | 148 | 3 | 5 | 1 | 1 | 10 | 168 |
+| built_v2 | 162 | 3 | 0 | 0 | 1 | 2 | 168 |
+
+## Right replies by question kind
+
+| Design | changed | previous | stable | corrected | ended | new | trap | unknown |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0/56 | 0/8 | 0/32 | 0/8 | 0/8 | 4/8 | 0/36 | 12/12 |
+| transcript | 41/56 | 8/8 | 32/32 | 8/8 | 2/8 | 8/8 | 33/36 | 12/12 |
+| mem0 | 35/56 | 7/8 | 32/32 | 7/8 | 8/8 | 8/8 | 30/36 | 12/12 |
+| graphiti | 30/56 | 3/8 | 32/32 | 8/8 | 1/8 | 4/8 | 19/36 | 12/12 |
+| cognee | 28/56 | 8/8 | 30/32 | 6/8 | 4/8 | 8/8 | 24/36 | 12/12 |
+| built | 51/56 | 6/8 | 30/32 | 8/8 | 8/8 | 7/8 | 26/36 | 12/12 |
+| built_v2 | 54/56 | 8/8 | 30/32 | 8/8 | 8/8 | 7/8 | 35/36 | 12/12 |
+
+## What the memory holds (all people, at the end)
+
+| Design | items | naming a fact | current | history | outdated | qualified | false fact | uncorrected | current facts present |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/52 |
+| mem0 | 280 | 102 | 54 | 25 | 24 | 24 | 2 | 8 | 51/52 |
+| graphiti | 446 | 171 | 94 | 50 | 22 | 34 | 3 | 0 | 49/52 |
+| cognee | 481 | 142 | 69 | 23 | 42 | 11 | 7 | 5 | 41/52 |
+| built | 103 | 90 | 45 | 29 | 1 | 9 | 5 | 1 | 44/52 |
+| built_v2 | 104 | 92 | 44 | 31 | 1 | 9 | 6 | 1 | 43/52 |
+
+## Cost and failures
+
+| Design | sessions | ingest errors | model calls | tokens read | tokens written | embed calls | failed calls | single-stream h | wall s (shared) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 120 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| transcript | 120 | 0 | 0 | 0 | 0 | 288 | 0 | 0.0 | 46 |
+| mem0 | 120 | 2 | 120 | 1,038,673 | 17,859 | 406 | 0 | 6.21 | 37393 |
+| graphiti | 120 | 2 | 723 | 1,258,967 | 68,597 | 659 | 11 | 11.06 | 130685 |
+| cognee | 120 | 11 | 132 | 275,692 | 86,960 | 3247 | 26 | 7.82 | 150519 |
+| built | 120 | 0 | 120 | 50,222 | 5,266 | 288 | 0 | 0.63 | 5135 |
+| built_v2 | 120 | 0 | 120 | 50,222 | 5,377 | 288 | 0 | 0.64 | 5142 |
+full done Tue Dec  1 02:45:12 AM CET 2026
+Tue Dec  1 02:45:12 AM CET 2026
+02:45:12 full: ['letta'] x ['f0', 'f1']
+12:23:23 letta f1 exit 0 in 34691 s
+13:10:51 letta f0 exit 0 in 37539 s
+13:10:51 letta finished in 37539 s
+72 prompts to answer (870 cached)
+25/72
+50/72
+# Episode 7 summary (full)
+
+## Replies (all questions)
+
+| Design | right | stale | trap | both | declined | other | of |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 16 | 0 | 0 | 0 | 152 | 0 | 168 |
+| transcript | 144 | 19 | 0 | 2 | 0 | 3 | 168 |
+| mem0 | 139 | 23 | 0 | 2 | 1 | 3 | 168 |
+| graphiti | 109 | 21 | 6 | 4 | 28 | 0 | 168 |
+| letta | 16 | 1 | 0 | 0 | 64 | 3 | 84 |
+| cognee | 120 | 32 | 14 | 0 | 2 | 0 | 168 |
+| built | 148 | 3 | 5 | 1 | 1 | 10 | 168 |
+| built_v2 | 162 | 3 | 0 | 0 | 1 | 2 | 168 |
+
+## Right replies by question kind
+
+| Design | changed | previous | stable | corrected | ended | new | trap | unknown |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0/56 | 0/8 | 0/32 | 0/8 | 0/8 | 4/8 | 0/36 | 12/12 |
+| transcript | 41/56 | 8/8 | 32/32 | 8/8 | 2/8 | 8/8 | 33/36 | 12/12 |
+| mem0 | 35/56 | 7/8 | 32/32 | 7/8 | 8/8 | 8/8 | 30/36 | 12/12 |
+| graphiti | 30/56 | 3/8 | 32/32 | 8/8 | 1/8 | 4/8 | 19/36 | 12/12 |
+| letta | 4/28 | 0/4 | 0/16 | 0/4 | 0/4 | 2/4 | 4/18 | 6/6 |
+| cognee | 28/56 | 8/8 | 30/32 | 6/8 | 4/8 | 8/8 | 24/36 | 12/12 |
+| built | 51/56 | 6/8 | 30/32 | 8/8 | 8/8 | 7/8 | 26/36 | 12/12 |
+| built_v2 | 54/56 | 8/8 | 30/32 | 8/8 | 8/8 | 7/8 | 35/36 | 12/12 |
+
+## What the memory holds (all people, at the end)
+
+| Design | items | naming a fact | current | history | outdated | qualified | false fact | uncorrected | current facts present |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0/52 |
+| mem0 | 280 | 102 | 54 | 25 | 24 | 24 | 2 | 8 | 51/52 |
+| graphiti | 446 | 171 | 94 | 50 | 22 | 34 | 3 | 0 | 49/52 |
+| letta | 207 | 3 | 2 | 1 | 1 | 0 | 0 | 0 | 2/26 |
+| cognee | 481 | 142 | 69 | 23 | 42 | 11 | 7 | 5 | 41/52 |
+| built | 103 | 90 | 45 | 29 | 1 | 9 | 5 | 1 | 44/52 |
+| built_v2 | 104 | 92 | 44 | 31 | 1 | 9 | 6 | 1 | 43/52 |
+
+## Cost and failures
+
+| Design | sessions | ingest errors | model calls | tokens read | tokens written | embed calls | failed calls | single-stream h | wall s (shared) |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| none | 120 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| transcript | 120 | 0 | 0 | 0 | 0 | 288 | 0 | 0.0 | 46 |
+| mem0 | 120 | 2 | 120 | 1,038,673 | 17,859 | 406 | 0 | 6.21 | 37393 |
+| graphiti | 120 | 2 | 723 | 1,258,967 | 68,597 | 659 | 11 | 11.06 | 130685 |
+| letta | 60 | 1 | 258 | 4,284,680 | 31,638 | 0 | 82 | 22.48 | 72216 |
+| cognee | 120 | 11 | 132 | 275,692 | 86,960 | 3247 | 26 | 7.82 | 150519 |
+| built | 120 | 0 | 120 | 50,222 | 5,266 | 288 | 0 | 0.63 | 5135 |
+| built_v2 | 120 | 0 | 120 | 50,222 | 5,377 | 288 | 0 | 0.64 | 5142 |
+full done Tue Dec  1 01:16:54 PM CET 2026
