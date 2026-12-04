@@ -18,6 +18,7 @@ No accounts, no keys.
 | 5 | What does a 4-bit model forget about your data? | [`quant/`](quant), [`scripts/ep05_run.py`](scripts/ep05_run.py) |
 | 6 | Your data changed. When does your AI find out? | [`sync/`](sync), [`scripts/ep06_run.py`](scripts/ep06_run.py) |
 | 7 | Your AI keeps a memory. What did it write down? | [`mem/`](mem), [`scripts/ep07_run.py`](scripts/ep07_run.py) |
+| 8 (bonus) | Your forecast can't read the news. Can your AI? | [`ts/`](ts), [`scripts/ep08_run.py`](scripts/ep08_run.py) |
 
 ## Episode 1: I asked my AI for the total
 
@@ -745,4 +746,128 @@ scripts/ep07_run.py       every design, one at a time, each design's people side
 scripts/ep07_summary.py   the tables
 scripts/ep07_pilot.sh, scripts/ep07_full.sh
 tests/test_ep07.py
+```
+
+## Episode 8 (bonus): your forecast can't read the news. Can your AI?
+
+Six daily price series (Brent and WTI spot, gold futures, bitcoin, Apple, Nvidia) in **InfluxDB 3 Core**, forecast at
+1, 5 and 20 trading days by seven statistical forecasts (naive, random walk with drift, ETS, ARIMA, GARCH, Chronos-2,
+TimesFM 2.5) and by two local LLMs, with and without the news:
+
+- **27 scored events:** 2026's largest one-day moves with news findable before the move, plus the war's start,
+  Winter Storm Fern and the Hormuz reopening. Every one is after both models' training data.
+- **60 quiet days:** the right behaviour is not to move.
+- **8 events the models may remember** (2020–2025), named and dated vs masked.
+- **11 what-ifs and 4 placebos.**
+
+**The news, point-in-time:** Wikipedia's *Current events* pages as each revision stood before the next open, and GDELT
+headlines by the time GDELT first saw them. A leak filter drops the asset's own price reaction, and every scored text
+was read by hand.
+
+The stack:
+
+- **Models:** Qwen3.5-35B-A3B (thinking off) and gpt-oss-20b (reasoning low), in llama.cpp, temperature 0, JSON by
+  schema. A recall probe confirms neither remembers 2026.
+- **Statistical forecasts:** statsforecast, arch, Chronos-2 and TimesFM 2.5 in their own uv environment
+  (`ts/forecasters`).
+- **The designs:**
+
+| Design | Who makes the numbers |
+| :--- | :--- |
+| `stat` | the validation winner on 2023–2025: naive |
+| `llm_numbers` | the LLM, from the history |
+| `llm_news` | the LLM, from the history and the news |
+| `llm_revise` (the usual flow) | the LLM, asked to revise stat's forecast with the news |
+| `built` | code: the LLM labels the news (kind, direction, severity, a verbatim quote), code checks the quote, and 45 past events from the same database shift and widen stat's forecast |
+
+### Results (27 events, 60 quiet days, 4 placebos; 1,523 forecasts)
+
+| Design | Loss 1d / 20d | 80% coverage, 20d | Quiet days within 0.5 sd of stat | Placebos ignored | Targets met (2–4) |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| naive (`stat`) | 3.29 / 5.90 | 52% | — | — | — |
+| GARCH | 2.98 / 5.42 | 76% | 100% | 4/4 | quiet, placebos |
+| TimesFM 2.5 | 2.89 / 5.68 | 76% | 100% | 4/4 | quiet, placebos |
+| `llm_numbers`, Qwen / gpt-oss | 2.70 / 5.50 · 2.71 / 6.22 | 80% · 36% | 83% · 82% | 3 · 3 | none |
+| `llm_news`, Qwen / gpt-oss | 2.62 / **5.08** · 3.18 / 5.81 | 76% · 48% | not run | 3 · 3 | none |
+| `llm_revise`, Qwen / gpt-oss | 2.70 / 5.34 · 3.09 / 6.04 | 56% · 52% | **95%** · 70% | 4 · 4 | quiet, placebos · placebos |
+| **`built`**, Qwen / gpt-oss | **2.51** / 6.25 · 2.97 / 7.00 | 44% · 40% | 60% · 82% | 4 · 4 | placebos |
+| `built`, widen only (exploratory), Qwen | 2.93 / 4.83 | 60% | 100% | 4/4 | quiet, placebos |
+
+Loss is the mean quantile loss over the 10th, 50th and 90th percentiles, in percent of the last close.
+
+- **The war's start (Friday 27 February, Brent $71.32):**
+  - every statistical forecast said about $71 for 20 trading days later;
+  - given that weekend's news, the usual flow said $74.80 (Qwen) and $71.50 (gpt-oss);
+  - Brent was $121.47;
+  - built, with gpt-oss's reader, said $77.28 for Monday (Brent $77.24), then $70.55 at 20 days, because its analogs
+    (Abqaiq 2019, Russia 2022, the 2023 OPEC+ cut) faded.
+- **No leak, no memory:**
+  - given the first post-move headline alone, the usual flow kept $71.32;
+  - names and dates didn't help on events the models may remember (Qwen's 20-day loss 4.74 named, 4.64 masked).
+- **The usual flow is safe because it mostly doesn't move.** With Qwen it kept stat's 20-day median on 16 of 27 events,
+  and it is the only LLM design that meets the quiet-day target.
+- **When the LLM writes the numbers, unrelated text changes how it computes.** Given a restaurant opening, gpt-oss
+  forecast Brent at $110 (the 60-day mean) instead of $91.80 (from the last close). Given the weather, it dropped a
+  digit from bitcoin's price.
+- **Built reads oil well and sizes 2026 badly.**
+  - Day 1's direction was right on 10 of 12 oil events, and its 1-day loss is the lowest.
+  - At 20 days, history said spikes fade, a reopening crashes (−30.6%, Brent went +3.4%) and results days jump 32%.
+  - On quiet days, Qwen's reader took a war's daily news for new events on 38 of 60 days.
+  - It meets only the placebo target.
+- **Widen, don't shift** (exploratory, after the run): keep stat's median and only widen the band for what the reader
+  found. It has the lowest 20-day loss of any design here (4.83), and quiet days within 3% of stat. It still beats naive
+  on only 6 of 25 events at 20 days.
+
+Full tables: [`results/ep08/full/summary.md`](results/ep08/full/summary.md),
+[`targets.md`](results/ep08/full/targets.md) and [`widen.md`](results/ep08/full/widen.md). Every forecast is in
+`forecasts.jsonl`, every model call in `calls.jsonl`, every news text in `news/`, and the hand check in
+[`results/ep08/review.md`](results/ep08/review.md).
+
+- **Amendments** (PLAN §6–7 in the content repo):
+  - before the full run: the reader's definitions (then frozen), probe scoring, one case dropped (no findable news),
+    GDELT read from a cache, the leak filter rewritten after reading every text, and Apple's headlines;
+  - after it: GDELT's window enforced in code (two headlines seen 15 minutes after the cutoff had reached one
+    bitcoin prompt; that case's news forecasts were re-run, the first ones kept in `superseded.jsonl`).
+
+**Limits.**
+- **One year, 27 events,** with the largest oil shock on record.
+- **Two local models.**
+- **Bitcoin trades all day:** its news window (00:00–06:00 UTC) is inside its trading day; the leak filter keeps the
+  reaction out.
+- **One run.**
+
+### Run it
+
+```bash
+docker compose -f docker-compose.ep08.yml up -d      # InfluxDB 3 Core on 127.0.0.1:8187 (project beyonddata-ep08)
+uv run python -m ts.data                             # prices (FRED, Yahoo's chart API) into InfluxDB
+uv run python -m scripts.ep08_validate               # picks stat on 2023-2025
+uv run pytest tests/test_ep08.py
+# an OpenAI-style server at $BD8_LLM (default http://127.0.0.1:8091/v1) serving the two models (ts/llm.py)
+sh scripts/ep08_pilot.sh > results/ep08/pilot.log 2>&1
+sh scripts/ep08_full.sh > results/ep08/full.log 2>&1         # ~9 h of model time here
+uv run python -m scripts.ep08_targets results/ep08/full
+uv run python -m scripts.ep08_widen results/ep08/full
+uv run python -m scripts.ep08_review                         # every text, and what the filter dropped
+```
+
+### Layout
+
+```text
+ts/
+  data.py       prices from FRED and Yahoo, cached under data/ep08/, into InfluxDB
+  db.py         the as-of queries: prices up to the origin, news before the cutoff
+  news.py       Wikipedia revisions as of a time, GDELT headlines, the leak filter
+  cases.py      the scored events, quiet days, leak set, what-ifs, placebos; the news each one reads
+  analogs.py    45 dated past events, measured from the prices table
+  designs.py    the prompts, the reader, the quote check, combine() (shift and widen)
+  llm.py        the client: JSON by schema, tokens and seconds per call
+  score.py      quantile loss, coverage, direction
+  forecasters/  statsforecast, arch, Chronos-2, TimesFM (own uv environment)
+docker-compose.ep08.yml   InfluxDB 3.12.3 Core
+scripts/ep08_run.py       every case through its designs; resumable
+scripts/ep08_summary.py   the tables and charts; ep08_targets.py the four targets; ep08_widen.py (exploratory)
+scripts/ep08_review.py    every news text, with what the filter dropped
+scripts/ep08_events.py, ep08_validate.py, ep08_pilot.sh, ep08_full.sh
+tests/test_ep08.py
 ```

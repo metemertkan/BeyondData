@@ -21,6 +21,7 @@ dependencies = [
     "langchain-classic>=1.1.0",
     "fastembed>=0.9.1",
     "sqlalchemy[asyncio]>=2.1",
+    "matplotlib>=3.11.2",
 ]
 
 [dependency-groups]

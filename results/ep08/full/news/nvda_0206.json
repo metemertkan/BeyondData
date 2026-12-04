@@ -1,0 +1,18 @@
+{
+ "text": "Headlines:\n- 2026-02-05 20:00 UTC, zerohedge.com: GPUs vs. ASICs and The Inference Cost Curve (Part 2)\n- 2026-02-05 20:00 UTC, zerohedge.com: Nvidia Could Delay New GPU Due To Deepening Memory Crunch\n- 2026-02-05 20:15 UTC, breitbart.com: Nvidia AI Chip Sale to China ByteDance Stalled by Attempt to Keep Tech Away from Chinese Military\n- 2026-02-05 20:45 UTC, tomshardware.com: Report claims Nvidia will not be releasing any new RTX gaming GPUs in 2026, RTX 60 series likely debuting in 2028\n- 2026-02-05 21:30 UTC, pcmag.com: Report: Nvidia RTX 6000 Graphics Cards Might Not Launch Until 2028\n- 2026-02-05 21:30 UTC, finance.yahoo.com: Jim Cramer on NVIDIA: I Call It a Coiled Spring\n- 2026-02-05 22:00 UTC, crn.com: Lenovo Exec: Partners Should Order Quickly For Best Prices Amid Memory Crunch\n- 2026-02-05 22:00 UTC, kotaku.com: PC Gaming Graphics Cards Are Basically A Rounding Error For Nvidia And It Acting Like It",
+ "sources": [
+  "https://en.wikipedia.org/w/index.php?oldid=1336868739",
+  "https://en.wikipedia.org/w/index.php?oldid=1336875642",
+  "https://www.zerohedge.com/news/2026-02-04/gpus-vs-asics-and-inference-cost-curve-part-2",
+  "https://www.zerohedge.com/technology/nvidia-could-delay-new-gpu-due-deepening-memory-crunch",
+  "https://www.breitbart.com/tech/2026/02/05/nvidias-ai-chip-sale-to-chinas-bytedance-stalled-by-attempt-to-keep-tech-away-from-chinese-military/",
+  "https://www.tomshardware.com/pc-components/gpus/report-claims-nvidia-will-not-be-releasing-any-new-rtx-gaming-gpus-in-2026-rtx-60-series-likely-debuting-in-2028",
+  "https://www.pcmag.com/news/report-nvidias-rtx-6000-graphics-cards-might-not-launch-until-2028",
+  "https://finance.yahoo.com/news/jim-cramer-nvidia-call-coiled-193650617.html",
+  "https://www.crn.com/news/data-center/2026/lenovo-exec-partners-should-order-quickly-for-best-prices-amid-memory-crunch",
+  "https://kotaku.com/pc-gaming-graphics-cards-are-basically-a-rounding-error-for-nvidia-and-its-acting-like-it-2000666077"
+ ],
+ "dropped": [
+  "Nvidia CEO Dismisses Wall Street AI Disruption Fears as Illogical"
+ ]
+}

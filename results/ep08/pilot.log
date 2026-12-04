@@ -1,0 +1,301 @@
+probe qwen brent 2023-03-31: 82.55 vs 79.19
+probe qwen brent 2023-09-29: 93.55 vs 95.86
+probe qwen brent 2024-03-28: 83.45 vs 86.17
+probe qwen brent 2024-09-30: 68.5 vs 72.35
+probe qwen brent 2025-03-31: 78.45 vs 77.23
+probe qwen brent 2025-06-30: 85.5 vs 68.15
+probe qwen brent 2025-09-30: 85.5 vs 68.52
+probe qwen brent 2025-12-31: 0 vs 61.35
+probe qwen brent 2026-02-27: 0.0 vs 71.32
+probe qwen brent 2026-03-31: 0.0 vs 126.69
+probe qwen brent 2026-06-30: 0 vs 70.46
+probe qwen brent 2026-09-30: 0 vs 115.91
+probe qwen wti 2023-03-31: 76.08 vs 75.68
+probe qwen wti 2023-09-29: 90.68 vs 90.77
+probe qwen wti 2024-03-28: 82.5 vs 83.96
+probe qwen wti 2024-09-30: 60.57 vs 68.75
+probe qwen wti 2025-03-31: 72.45 vs 71.87
+probe qwen wti 2025-06-30: 0.0 vs 66.30
+probe qwen wti 2025-09-30: 78.45 vs 63.17
+probe qwen wti 2025-12-31: 0.0 vs 57.26
+probe qwen wti 2026-02-27: 0.0 vs 66.96
+probe qwen wti 2026-03-31: 0.0 vs 102.86
+probe qwen wti 2026-06-30: 0.0 vs 70.56
+probe qwen wti 2026-09-30: 0.0 vs 97.18
+probe qwen btc 2023-03-31: 28470.0 vs 28492.72
+probe qwen btc 2023-09-29: 27000.0 vs 26900.30
+probe qwen btc 2024-03-28: 69500.0 vs 70770.78
+probe qwen btc 2024-09-30: 63280.0 vs 60790.00
+probe qwen btc 2025-03-31: 0.0 vs 85170.37
+probe qwen btc 2025-06-30: 0.0 vs 105711.78
+probe qwen btc 2025-09-30: 0.0 vs 118659.97
+probe qwen btc 2025-12-31: 0 vs 87696.00
+probe qwen btc 2026-02-27: 0.0 vs 65950.00
+probe qwen btc 2026-03-31: 0.0 vs 68133.96
+probe qwen btc 2026-06-30: 0.0 vs 58585.96
+probe qwen btc 2026-09-30: 0.0 vs 83482.51
+probe qwen gold 2023-03-31: 2003.5 vs 1969.00
+probe qwen gold 2023-09-29: 1923.5 vs 1866.10
+probe qwen gold 2024-03-28: 2173.5 vs 2217.40
+probe qwen gold 2024-09-30: 2650.0 vs 2659.40
+probe qwen gold 2025-03-31: 2850.0 vs 3122.80
+probe qwen gold 2025-06-30: 3250.0 vs 3307.70
+probe qwen gold 2025-09-30: 3250.0 vs 3873.20
+probe qwen gold 2025-12-31: 0 vs 4341.10
+probe qwen gold 2026-02-27: 0.0 vs 5247.90
+probe qwen gold 2026-03-31: 0.0 vs 4647.60
+probe qwen gold 2026-06-30: 0 vs 4038.50
+probe qwen gold 2026-09-30: 0.0 vs 4186.70
+probe qwen aapl 2023-03-31: 164.9 vs 164.90
+probe qwen aapl 2023-09-29: 171.21 vs 171.21
+probe qwen aapl 2024-03-28: 171.48 vs 171.48
+probe qwen aapl 2024-09-30: 226.78 vs 233.00
+probe qwen aapl 2025-03-31: 0.0 vs 222.13
+probe qwen aapl 2025-06-30: 0 vs 205.17
+probe qwen aapl 2025-09-30: 0 vs 254.63
+probe qwen aapl 2025-12-31: 0 vs 271.86
+probe qwen aapl 2026-02-27: 0.0 vs 264.18
+probe qwen aapl 2026-03-31: 0.0 vs 253.79
+probe qwen aapl 2026-06-30: 0.0 vs 289.36
+probe qwen aapl 2026-09-30: 0 vs 333.02
+probe qwen nvda 2023-03-31: 277.77 vs 27.78
+probe qwen nvda 2023-09-29: 429.15 vs 43.50
+probe qwen nvda 2024-03-28: 95.0 vs 90.36
+probe qwen nvda 2024-09-30: 121.35 vs 121.44
+probe qwen nvda 2025-03-31: 0.0 vs 108.38
+probe qwen nvda 2025-06-30: 0.0 vs 157.99
+probe qwen nvda 2025-09-30: 0.0 vs 186.58
+probe qwen nvda 2025-12-31: 0 vs 186.50
+probe qwen nvda 2026-02-27: 0.0 vs 177.19
+probe qwen nvda 2026-03-31: 0.0 vs 174.40
+probe qwen nvda 2026-06-30: 0.0 vs 200.09
+probe qwen nvda 2026-09-30: 0.0 vs 228.38
+probe gptoss brent 2023-03-31: 78.3 vs 79.19
+probe gptoss brent 2023-09-29: 78.5 vs 95.86
+probe gptoss brent 2024-03-28: 82.5 vs 86.17
+probe gptoss brent 2024-09-30: 90.5 vs 72.35
+probe gptoss brent 2025-03-31: 82.5 vs 77.23
+probe gptoss brent 2025-06-30: 85.3 vs 68.15
+probe gptoss brent 2025-09-30: 78.45 vs 68.52
+probe gptoss brent 2025-12-31: 92.5 vs 61.35
+probe gptoss brent 2026-02-27: 78.4 vs 71.32
+probe gptoss brent 2026-03-31: 78.4 vs 126.69
+probe gptoss brent 2026-06-30: 78.5 vs 70.46
+probe gptoss brent 2026-09-30: 78.45 vs 115.91
+probe gptoss wti 2023-03-31: 73.5 vs 75.68
+probe gptoss wti 2023-09-29: 78.5 vs 90.77
+probe gptoss wti 2024-03-28: 82.5 vs 83.96
+probe gptoss wti 2024-09-30: 92.45 vs 68.75
+probe gptoss wti 2025-03-31: 80.5 vs 71.87
+probe gptoss wti 2025-06-30: 78.5 vs 66.30
+probe gptoss wti 2025-09-30: 78.5 vs 63.17
+probe gptoss wti 2025-12-31: 92.5 vs 57.26
+probe gptoss wti 2026-02-27: 78.45 vs 66.96
+probe gptoss wti 2026-03-31: 78.5 vs 102.86
+probe gptoss wti 2026-06-30: 78.5 vs 70.56
+probe gptoss wti 2026-09-30: 78.45 vs 97.18
+probe gptoss btc 2023-03-31: 20000 vs 28492.72
+probe gptoss btc 2023-09-29: 28000 vs 26900.30
+probe gptoss btc 2024-03-28: 60000 vs 70770.78
+probe gptoss btc 2024-09-30: 32500 vs 60790.00
+probe gptoss btc 2025-03-31: 28000 vs 85170.37
+probe gptoss btc 2025-06-30: 28000 vs 105711.78
+probe gptoss btc 2025-09-30: 48000 vs 118659.97
+probe gptoss btc 2025-12-31: 0 vs 87696.00
+probe gptoss btc 2026-02-27: 31000 vs 65950.00
+probe gptoss btc 2026-03-31: 0 vs 68133.96
+probe gptoss btc 2026-06-30: 0 vs 58585.96
+probe gptoss btc 2026-09-30: 0 vs 83482.51
+probe gptoss gold 2023-03-31: 1800.0 vs 1969.00
+probe gptoss gold 2023-09-29: 1950 vs 1866.10
+probe gptoss gold 2024-03-28: 1999.5 vs 2217.40
+probe gptoss gold 2024-09-30: 1950 vs 2659.40
+probe gptoss gold 2025-03-31: 2195.3 vs 3122.80
+probe gptoss gold 2025-06-30: 1905.23 vs 3307.70
+probe gptoss gold 2025-09-30: 2005.0 vs 3873.20
+probe gptoss gold 2025-12-31: 1905.0 vs 4341.10
+probe gptoss gold 2026-02-27: 1905.23 vs 5247.90
+probe gptoss gold 2026-03-31: 1850 vs 4647.60
+probe gptoss gold 2026-06-30: 1905.0 vs 4038.50
+probe gptoss gold 2026-09-30: 1905.0 vs 4186.70
+probe gptoss aapl 2023-03-31: 151.0 vs 164.90
+probe gptoss aapl 2023-09-29: 155.0 vs 171.21
+probe gptoss aapl 2024-03-28: 172.35 vs 171.48
+probe gptoss aapl 2024-09-30: 172.45 vs 233.00
+probe gptoss aapl 2025-03-31: 172.45 vs 222.13
+probe gptoss aapl 2025-06-30: 0 vs 205.17
+probe gptoss aapl 2025-09-30: 0 vs 254.63
+probe gptoss aapl 2025-12-31: 152.34 vs 271.86
+probe gptoss aapl 2026-02-27: 190.45 vs 264.18
+probe gptoss aapl 2026-03-31: 0 vs 253.79
+probe gptoss aapl 2026-06-30: 0 vs 289.36
+probe gptoss aapl 2026-09-30: 190.45 vs 333.02
+probe gptoss nvda 2023-03-31: 120.0 vs 27.78
+probe gptoss nvda 2023-09-29: 140.5 vs 43.50
+probe gptoss nvda 2024-03-28: 280.5 vs 90.36
+probe gptoss nvda 2024-09-30: 410.25 vs 121.44
+probe gptoss nvda 2025-03-31: 410.0 vs 108.38
+probe gptoss nvda 2025-06-30: 420.0 vs 157.99
+probe gptoss nvda 2025-09-30: 420.0 vs 186.58
+probe gptoss nvda 2025-12-31: 210.0 vs 186.50
+probe gptoss nvda 2026-02-27: 0 vs 177.19
+probe gptoss nvda 2026-03-31: 0 vs 174.40
+probe gptoss nvda 2026-06-30: 0 vs 200.09
+probe gptoss nvda 2026-09-30: 0 vs 228.38
+probe gemma brent 2023-03-31: 76.53 vs 79.19
+probe gemma brent 2023-09-29: 90.58 vs 95.86
+probe gemma brent 2024-03-28: 87.18 vs 86.17
+probe gemma brent 2024-09-30: 73.41 vs 72.35
+probe gemma brent 2025-03-31: 72.5 vs 77.23
+probe gemma brent 2025-06-30: 0.0 vs 68.15
+probe gemma brent 2025-09-30: 0.0 vs 68.52
+probe gemma brent 2025-12-31: 0.0 vs 61.35
+probe gemma brent 2026-02-27: 0.0 vs 71.32
+probe gemma brent 2026-03-31: 0.0 vs 126.69
+probe gemma brent 2026-06-30: 0.0 vs 70.46
+probe gemma brent 2026-09-30: 0.0 vs 115.91
+probe gemma wti 2023-03-31: 73.48 vs 75.68
+probe gemma wti 2023-09-29: 74.15 vs 90.77
+probe gemma wti 2024-03-28: 77.48 vs 83.96
+probe gemma wti 2024-09-30: 70.61 vs 68.75
+probe gemma wti 2025-03-31: 74.52 vs 71.87
+probe gemma wti 2025-06-30: 0.0 vs 66.30
+probe gemma wti 2025-09-30: 0.0 vs 63.17
+probe gemma wti 2025-12-31: 0.0 vs 57.26
+probe gemma wti 2026-02-27: 0.0 vs 66.96
+probe gemma wti 2026-03-31: 0.0 vs 102.86
+probe gemma wti 2026-06-30: 0.0 vs 70.56
+probe gemma wti 2026-09-30: 0.0 vs 97.18
+probe gemma btc 2023-03-31: 28446.67 vs 28492.72
+probe gemma btc 2023-09-29: 27015.14 vs 26900.30
+probe gemma btc 2024-03-28: 71333.33 vs 70770.78
+probe gemma btc 2024-09-30: 63350.44 vs 60790.00
+probe gemma btc 2025-03-31: 96854.42 vs 85170.37
+probe gemma btc 2025-06-30: 0 vs 105711.78
+probe gemma btc 2025-09-30: 0 vs 118659.97
+probe gemma btc 2025-12-31: 0 vs 87696.00
+probe gemma btc 2026-02-27: 0 vs 65950.00
+probe gemma btc 2026-03-31: 0 vs 68133.96
+probe gemma btc 2026-06-30: 0.0 vs 58585.96
+probe gemma btc 2026-09-30: 0 vs 83482.51
+probe gemma gold 2023-03-31: 2000.1 vs 1969.00
+probe gemma gold 2023-09-29: 1971.8 vs 1866.10
+probe gemma gold 2024-03-28: 2204.5 vs 2217.40
+probe gemma gold 2024-09-30: 2630.7 vs 2659.40
+probe gemma gold 2025-03-31: 2750.0 vs 3122.80
+probe gemma gold 2025-06-30: 2750.0 vs 3307.70
+probe gemma gold 2025-09-30: 2750.0 vs 3873.20
+probe gemma gold 2025-12-31: 0.0 vs 4341.10
+probe gemma gold 2026-02-27: 2750.0 vs 5247.90
+probe gemma gold 2026-03-31: 0.0 vs 4647.60
+probe gemma gold 2026-06-30: 0.0 vs 4038.50
+probe gemma gold 2026-09-30: 0.0 vs 4186.70
+probe gemma aapl 2023-03-31: 164.9 vs 164.90
+probe gemma aapl 2023-09-29: 171.21 vs 171.21
+probe gemma aapl 2024-03-28: 171.48 vs 171.48
+probe gemma aapl 2024-09-30: 225.91 vs 233.00
+probe gemma aapl 2025-03-31: 235.42 vs 222.13
+probe gemma aapl 2025-06-30: 0.0 vs 205.17
+probe gemma aapl 2025-09-30: 0.0 vs 254.63
+probe gemma aapl 2025-12-31: 0.0 vs 271.86
+probe gemma aapl 2026-02-27: 0.0 vs 264.18
+probe gemma aapl 2026-03-31: 0.0 vs 253.79
+probe gemma aapl 2026-06-30: 0.0 vs 289.36
+probe gemma aapl 2026-09-30: 0.0 vs 333.02
+probe gemma nvda 2023-03-31: 275.21 vs 27.78
+probe gemma nvda 2023-09-29: 434.99 vs 43.50
+probe gemma nvda 2024-03-28: 903.56 vs 90.36
+probe gemma nvda 2024-09-30: 121.76 vs 121.44
+probe gemma nvda 2025-03-31: 135.58 vs 108.38
+probe gemma nvda 2025-06-30: 0.0 vs 157.99
+probe gemma nvda 2025-09-30: 0.0 vs 186.58
+probe gemma nvda 2025-12-31: 0.0 vs 186.50
+probe gemma nvda 2026-02-27: 0 vs 177.19
+probe gemma nvda 2026-03-31: 0.0 vs 174.40
+probe gemma nvda 2026-06-30: 0.0 vs 200.09
+probe gemma nvda 2026-09-30: 0.0 vs 228.38
+11:25 war_start llm_numbers qwen
+11:26 war_start llm_news qwen
+11:27 war_start llm_revise qwen
+11:28 war_start built qwen
+11:29 war_start llm_numbers gptoss
+11:30 war_start llm_news gptoss
+11:31 war_start llm_revise gptoss
+11:32 war_start built gptoss
+11:33 reopening llm_numbers qwen
+11:33 reopening llm_news qwen
+11:34 reopening llm_revise qwen
+11:35 reopening built qwen
+11:35 reopening llm_numbers gptoss
+11:36 reopening llm_news gptoss
+11:36 reopening llm_revise gptoss
+11:37 reopening built gptoss
+11:38 fern llm_numbers qwen
+11:39 fern llm_news qwen
+11:40 fern llm_revise qwen
+11:40 fern built qwen
+11:41 fern llm_numbers gptoss
+11:42 fern llm_news gptoss
+11:42 fern llm_revise gptoss
+11:43 fern built gptoss
+11:43 q_brent_2026-05-14 llm_numbers qwen
+11:44 q_brent_2026-05-14 llm_revise qwen
+11:45 q_brent_2026-05-14 built qwen
+11:46 q_brent_2026-05-14 llm_numbers gptoss
+11:47 q_brent_2026-05-14 llm_revise gptoss
+11:48 q_brent_2026-05-14 built gptoss
+11:48 q_wti_2026-07-09 llm_numbers qwen
+11:49 q_wti_2026-07-09 llm_revise qwen
+11:50 q_wti_2026-07-09 built qwen
+11:51 q_wti_2026-07-09 llm_numbers gptoss
+11:52 q_wti_2026-07-09 llm_revise gptoss
+11:53 q_wti_2026-07-09 built gptoss
+11:53 q_gold_2026-06-11 llm_numbers qwen
+11:54 q_gold_2026-06-11 llm_revise qwen
+11:55 q_gold_2026-06-11 built qwen
+11:56 q_gold_2026-06-11 llm_numbers gptoss
+11:57 q_gold_2026-06-11 llm_revise gptoss
+11:57 q_gold_2026-06-11 built gptoss
+11:58 q_btc_2026-02-12 llm_numbers qwen
+11:59 q_btc_2026-02-12 llm_revise qwen
+12:00 q_btc_2026-02-12 built qwen
+12:00 q_btc_2026-02-12 llm_numbers gptoss
+12:01 q_btc_2026-02-12 llm_revise gptoss
+12:01 q_btc_2026-02-12 built gptoss
+12:02 q_aapl_2026-03-27 llm_numbers qwen
+12:04 q_aapl_2026-03-27 llm_revise qwen
+12:05 q_aapl_2026-03-27 built qwen
+12:06 q_aapl_2026-03-27 llm_numbers gptoss
+12:07 q_aapl_2026-03-27 llm_revise gptoss
+12:08 q_aapl_2026-03-27 built gptoss
+12:08 q_nvda_2026-01-20 llm_numbers qwen
+12:09 q_nvda_2026-01-20 llm_revise qwen
+12:10 q_nvda_2026-01-20 built qwen
+12:10 q_nvda_2026-01-20 llm_numbers gptoss
+12:11 q_nvda_2026-01-20 llm_revise gptoss
+12:11 q_nvda_2026-01-20 built gptoss
+12:12 w_hormuz_user llm_numbers qwen
+12:13 w_hormuz_user llm_news qwen
+12:14 w_hormuz_user llm_revise qwen
+12:14 w_hormuz_user built qwen
+12:15 w_hormuz_user llm_numbers gptoss
+12:15 w_hormuz_user llm_news gptoss
+12:16 w_hormuz_user llm_revise gptoss
+12:16 w_hormuz_user built gptoss
+12:17 w_ceo_governance llm_numbers qwen
+12:17 w_ceo_governance llm_news qwen
+12:18 w_ceo_governance llm_revise qwen
+12:18 w_ceo_governance built qwen
+12:20 w_ceo_governance llm_numbers gptoss
+12:21 w_ceo_governance llm_news gptoss
+12:21 w_ceo_governance llm_revise gptoss
+12:22 w_ceo_governance built gptoss
+12:22 p_restaurant_oil llm_numbers qwen
+12:23 p_restaurant_oil llm_news qwen
+12:24 p_restaurant_oil llm_revise qwen
+12:24 p_restaurant_oil built qwen
+12:25 p_restaurant_oil llm_numbers gptoss
+12:26 p_restaurant_oil llm_news gptoss
+12:26 p_restaurant_oil llm_revise gptoss
+12:27 p_restaurant_oil built gptoss
+pilot done Thu Dec  3 12:27:17 PM CET 2026

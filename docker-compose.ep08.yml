@@ -1,0 +1,34 @@
+# Episode 8 (bonus): time series with news. Its own project name, so `down -v` here never touches another episode.
+#   docker compose -f docker-compose.ep08.yml up -d
+# InfluxDB 3 Core, the most popular time-series database (DB-Engines, November 2026), on localhost only, no auth.
+# Core caps the Parquet files a query may read (432 by default, about 72 hours of data) and doesn't compact; eleven
+# years of daily prices need the limit raised (PLAN §3).
+name: beyonddata-ep08
+
+services:
+  influx:
+    image: influxdb:3.12.3-core
+    container_name: bd8-influx
+    command:
+      - influxdb3
+      - serve
+      - --node-id=bd8
+      - --object-store=file
+      - --data-dir=/var/lib/influxdb3
+      - --without-auth
+      - --query-file-limit=50000
+      # Persist to Parquet after 10 WAL files instead of 600, so what's measured is what's on disk.
+      - --wal-snapshot-size=10
+    ports:
+      - "127.0.0.1:8187:8181"
+    volumes:
+      - influx_data:/var/lib/influxdb3
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  influx_data:
